@@ -1,4 +1,4 @@
-Our lab subscription supports a directory at /ufrc/juliemeyer/.
+Our lab's research computing subscription supports a directory at /ufrc/juliemeyer/.
 Each lab member will have a home directory at /ufrc/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
@@ -11,7 +11,7 @@ Shows the IDs for all jobs run by the **entire lab** as denoted by the -A flag (
       
      squeue -u [user]
 
-Shows the job IDs for an **individual** user as denoted by the -u flag, replace user with your own username
+Shows the job IDs for an **individual** user as denoted by the -u flag, replace [user] with your own username
 
 ### Cancel a job
      scancel [jobid]
