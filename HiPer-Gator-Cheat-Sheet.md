@@ -1,5 +1,5 @@
 Our lab subscription supports a directory at /ufrc/juliemeyer/.
-Each lab member will have a home directory at /ufrc/juliemeyer/[user]
+Each lab member will have a home directory at /ufrc/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
 ### Running a script
