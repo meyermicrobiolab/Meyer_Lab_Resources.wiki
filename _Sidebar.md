@@ -10,3 +10,5 @@
 ### HiPer Gator
 
 * [Cheat Sheet](https://github.com/meyermicrobiolab/Lab-Resources/wiki/HiPer-Gator-Cheat-Sheet)
+
+### GitHub Cheat Sheet
