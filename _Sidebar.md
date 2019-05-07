@@ -12,4 +12,4 @@
 * [Cheat Sheet](https://github.com/meyermicrobiolab/Lab-Resources/wiki/HiPer-Gator-Cheat-Sheet)
 
 ### GitHub Cheat Sheet
-* [Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
+* [Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
