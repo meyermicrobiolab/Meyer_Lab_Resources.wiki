@@ -21,10 +21,8 @@
 * Stay home when you are sick. 
 * You are employed for 12 months of the year and all UF holidays are days off for you. In addition to UF holidays, you are encouraged to take occasional vacations (up to 2 weeks a year), but clear it with me in advance first. 
 * Regularly update me on your progress and seek help when you need it. 
-* Deal with research challenges in the following order:
-1. Sit down and think about solutions yourself
-2. Look for answers in the literature
-3. Solicit advice from lab mates
-4. Seek advice of the PI
-
+* Deal with research challenges in the following order: Sit down and think about solutions yourself; Look for answers in the literature; Solicit advice from lab mates; Seek advice of the PI
+* Include the PI on all communications (email or otherwise) regarding any lab research. Basic science is a competitive environment, involving valuable intellectual property (ideas and techniques), and intense competition for funding. Members of the lab are expected to exercise discretion in revealing details of our work. This doesn't mean we will not be open with our work among colleagues, just make sure that the PI is aware of the communication beforehand. If you are unsure about what level of detail to use with whom, ask the PI.
+* In addition to departmental guidelines, I expect PhD students to produce at least 3 first-author publications during their PhD and Master's students to produce 1 first-author publication.
+* Apply for fellowships and travel grants for which you are eligible.
 
