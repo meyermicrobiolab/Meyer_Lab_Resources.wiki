@@ -19,6 +19,7 @@
 * Develop and maintain clear R scripts and other code in github. Just like with the lab notebook, your scripts in github should allow anyone else to reproduce your analysis and figures when given the raw data and the scripts. This makes our work reproducible and our processes transparent, but we also have the added benefit of learning from each other's scripts (so we are not all independently re-inventing the wheel). 
 * Put in the time to excel academically. As a graduate student, your coursework is chosen to complement your research project and will help you become an expert in your field of study.
 * Work the amount of hours stipulated in your contract for your research assistantship. Your hours should overlap at least partially with my time at the university (roughly 8 to 4). While you will most likely work primarily on your own thesis/dissertation project, you may also be expected to occasionally work on projects that I assign that may fall outside of your area of interest. 
+* Lab experiments and/or fieldwork may require flexibility in your work schedule - in other words, you may need to work nights and weekends as dictated by the research. 
 * Stay home when you are sick. 
 * You are employed for 12 months of the year and all UF holidays are days off for you. In addition to UF holidays, you are encouraged to take occasional vacations (up to 2 weeks a year), but clear it with me in advance first. 
 * Regularly update me on your progress and seek help when you need it. 
