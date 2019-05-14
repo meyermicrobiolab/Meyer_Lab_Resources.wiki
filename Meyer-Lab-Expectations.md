@@ -1,4 +1,4 @@
-As the **PI**, my role is to provide a supportive environment for the professional development of all lab members. What you can expect from me:
+# As the **PI**, my role is to provide a supportive environment for the professional development of all lab members. What you can expect from me:
 * Obtain external funding to support salaries, projects, and maintenance of the lab.
 * Support student travel to conferences and other professional development opportunities. 
 * Provide baseline technical training for lab procedures and bioinformatics analysis.
@@ -7,11 +7,24 @@ As the **PI**, my role is to provide a supportive environment for the profession
 * Ensure the overall integrity, quality, and rigor of the work produced in the Meyer lab.
 * Cultivate an inclusive, safe, and supportive environment for all lab members, as evidenced by a lab culture that values creativity, teamwork, intellectual rigor, optimism, and equity.
 
-As a **graduate student**, I expect from you:
+# As a **graduate student**, I expect from you:
 * Be actively invested in your own development. (I can lead you to water, but I can't make you drink.) I will provide opportunities, but you will need to follow through and take advantage of these opportunities.
 * Become an expert in the literature associated with your project. Sign up for email alerts of the table of contents for journals in your field. For microbial ecology, you should be aware of what papers are coming out in ISME, Applied and Environmental Microbiology, Frontiers in Microbiology, Microbial Ecology.
 * Treat all lab members with respect. 
 * Clean up after yourself and respect other lab member's spaces. (I have spent 2 years cleaning up the messes left by previous lab occupants. Don't be the person who leaves a mess behind.)
+* Maintain and treat all lab equipment with care.
 * Stay up to date with all lab safety training and follow lab safety rules.
+* Maintain legible and organized lab notebooks. Your lab notebook must include enough detail for you or anyone else to be able to reproduce your experiments. You will thank yourself later for always including more details than you think are absolutely necessary. 
+* Develop and maintain clear R scripts and other code in github. Just like with the lab notebook, your scripts in github should allow anyone else to reproduce your analysis and figures when given the raw data and the scripts. This makes our work reproducible and our processes transparent, but we also have the added benefit of learning from each other's scripts (so we are not all independently re-inventing the wheel). 
 * Put in the time to excel academically. As a graduate student, your coursework is chosen to complement your research project and will help you become an expert in your field of study.
-* Regularly update me on your progress and seek help when you need it.
+* Work the amount of hours stipulated in your contract for your research assistantship. Your hours should overlap at least partially with my time at the university (roughly 8 to 4). While you will most likely work primarily on your own thesis/dissertation project, you may also be expected to occasionally work on projects that I assign that may fall outside of your area of interest. 
+* Stay home when you are sick. 
+* You are employed for 12 months of the year and all UF holidays are days off for you. In addition to UF holidays, you are encouraged to take occasional vacations (up to 2 weeks a year), but clear it with me in advance first. 
+* Regularly update me on your progress and seek help when you need it. 
+* Deal with research challenges in the following order:
+1. Sit down and think about solutions yourself
+2. Look for answers in the literature
+3. Solicit advice from lab mates
+4. Seek advice of the PI
+
+
