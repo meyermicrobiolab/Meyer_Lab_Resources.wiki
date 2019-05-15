@@ -64,13 +64,13 @@ do
 done
 
 module load fastqc
-fastqc *cut.fastq.gz```
-
-
-***
+fastqc *cut.fastq.gz
+```
 
 # Step 2 Assembly
 My current favorite assembler is megahit, but I have also used IDBA and metaSPAdes. Here is an example script for megahit. A decent sized metagenome (ex. 4Gb each for R1 and R2 quality-filtered and cutadapt processed fastq files) will probably take a few days to assemble, so write separate scripts for each metagenome library (you will timeout if you put all the assemblies in one script). Follow the assembly with "quast" to get an idea of how well the assembly worked. You are looking for fewer, longer contigs rather than tons of little contigs (< 5Kbp). A good metagenome assembly will have the longest contig in the hundreds of thousands of basepairs.
+
+## Sample script for assembly, followed by quast.
 
 ```#!/bin/bash
 #SBATCH --job-name=metag_%j
@@ -91,4 +91,5 @@ module load megahit
 module load quast
 
 megahit -1 McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 McAH-QUALITY_PASSED_R2_cut.fastq.gz -o McAH_megahit_out/ --min-contig-len 1000
-quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa```
+quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa
+```
