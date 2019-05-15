@@ -12,7 +12,7 @@
 * Be actively invested in your own development. (I can lead you to water, but I can't make you drink.) I will provide opportunities, but you will need to follow through and take advantage of these opportunities.
 * Become an expert in the literature associated with your project. Sign up for email alerts of the table of contents for journals in your field. For microbial ecology, you should be aware of what papers are coming out in ISME, Applied and Environmental Microbiology, Frontiers in Microbiology, Microbial Ecology, etc.
 * Treat all lab members with respect. 
-* Clean up after yourself and respect other lab member's spaces. (I have spent 2 years cleaning up the messes left by previous lab occupants. Don't be the person who leaves a mess behind.)
+* Clean up after yourself **daily** and respect other lab member's spaces. This means not just washing the dishes, but also autoclaving and putting things back in the cabinet. 
 * Maintain and treat all lab equipment with care, especially the most sensitive and expensive pieces like the Denovix, the plate reader, and the fluorescent microscope. The nanodrop, microscope, and concentrator are occasionally used by members of other labs. For use of all other equipment, researchers outside of this lab need permission of the PI first. Report any misuse to the PI.
 * Stay up to date with all lab safety training and follow lab safety rules.
 * Maintain legible, organized, and fully updated lab notebooks. Your lab notebook must include enough detail for you or anyone else to be able to reproduce your experiments. You will thank yourself later for always including more details than you think are absolutely necessary. 
@@ -31,7 +31,7 @@
 ## As an undergraduate student, I expect from you:
 * Put in the time to excel academically. Your highest priority is your academic career. This research experience should enhance that education, but should not interfere with your coursework.
 * Treat all lab members with respect. 
-* Clean up after yourself and respect other lab member's spaces. 
+* Clean up after yourself daily and respect other lab member's spaces. 
 * Maintain and treat all lab equipment with care, especially the most sensitive and expensive pieces like the Denovix, the plate reader, and the fluorescent microscope. The nanodrop, microscope, and concentrator are occasionally used by members of other labs. For use of all other equipment, researchers outside of this lab need permission of the PI first. Report any misuse to the PI.
 * Stay up to date with all lab safety training and follow lab safety rules.
 * Maintain legible, organized, and fully updated lab notebooks. Your lab notebook must include enough detail for you or anyone else to be able to reproduce your experiments. You will thank yourself later for always including more details than you think are absolutely necessary. 
