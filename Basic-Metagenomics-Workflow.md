@@ -68,7 +68,7 @@ fastqc *cut.fastq.gz
 ```
 
 # Step 2 Assembly
-My current favorite assembler is megahit, but I have also used IDBA and metaSPAdes. Here is an example script for megahit. A decent sized metagenome (ex. 4Gb each for R1 and R2 quality-filtered and cutadapt processed fastq files) will probably take a few days to assemble, so write separate scripts for each metagenome library (you will timeout if you put all the assemblies in one script). Follow the assembly with "quast" to get an idea of how well the assembly worked. You are looking for fewer, longer contigs rather than tons of little contigs (< 5Kbp). A good metagenome assembly will have the longest contig in the hundreds of thousands of basepairs.
+My current favorite assembler is megahit, but I have also used IDBA and metaSPAdes. Here is an example script for megahit. A decent sized metagenome sequencing reads (ex. ~3GB each for R1 and R2 quality-filtered and cutadapt processed fastq files or ~40 million reads) will probably take a few days to assemble, so write separate scripts for each metagenome library (you will timeout if you put all the assemblies in one script). Follow the assembly with "quast" to get an idea of how well the assembly worked. You are looking for fewer, longer contigs rather than tons of little contigs (< 5Kbp). A good metagenome assembly will have the longest contig in the hundreds of thousands of basepairs. 
 
 ## Sample script for assembly, followed by quast.
 
@@ -92,4 +92,47 @@ module load quast
 
 megahit -1 McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 McAH-QUALITY_PASSED_R2_cut.fastq.gz -o McAH_megahit_out/ --min-contig-len 1000
 quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa
+```
+
+Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project, in order to get the best Metagenome-Assembled Genomes (MAGs) possible. The first step will be to concatenate all of the fasta files from the different assemblies.
+
+## Sample script for merging assemblies.
+
+```#!/bin/bash
+#SBATCH --job-name=minimus_%j
+#SBATCH --output=minimus_%j.log
+#SBATCH --error=minimus_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user juliemeyer@ufl.edu
+#SBATCH --nodes 1
+#SBATCH --mem-per-cpu=60gb
+#SBATCH --time=120:00:00
+
+#
+pwd; hostname; date
+
+cd $SLURM_SUBMIT_DIR
+
+# combine assemblies by seagrass species
+cat S*_final.contigs.fa > Syringodium_primary_contigs.fasta
+
+# remove contigs that have complete overlaps
+module load cdhit
+cd-hit-est -i Syringodium_primary_contigs.fasta -o Syringodium_primary_contigs.99.fasta -T 90 -M 500000 -c 0.99 -n 10
+
+# simplify the definition lines of the fasta file
+module load binsanity
+simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringodium_primary_contigs.99.fasta -o /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringodium_primary_simple.fasta
+
+# merging assemblies with minimus2
+module load amos
+toAmos -s Syringodium_primary_simple.fasta -o Syringodium_primary_simple.afg
+
+minimus2 Syringodium_primary_simple -D OVERLAP=100 MINID=95
+
+cat Syringodium_primary_simple.fasta Syringodium_primary_simple.singletons.seq > Syringodium_secondary_contigs.fasta
+
+# assess quality of merged assembly
+module load quast
+quast.py -o quast_Syringodium_secondary_contigs Syringodium_secondary_contigs.fasta
 ```
