@@ -15,6 +15,7 @@ pair_2 = McAH_S14_L001_R2_001.fastq.gz, McAH_S14_L002_R2_001.fastq.gz, McAH_S14_
 
 
 ## Sample script with minoche filtering, followed by cutadapt.
+The memory per cpu and the wall time in this example are the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on cutadapt processed reads at the end. Cutadapt, as used here, only trims adaptors off of the reads, so the read count won't change. (To see how many reads were trimmed with cutadapt, the data will be reported in the job's .err file.) Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
 ```#!/bin/bash
 #SBATCH --job-name=metag_%j
@@ -136,3 +137,7 @@ cat Syringodium_primary_simple.fasta Syringodium_primary_simple.singletons.seq >
 module load quast
 quast.py -o quast_Syringodium_secondary_contigs Syringodium_secondary_contigs.fasta
 ```
+
+# Step 3 Pull genomes (MAGs) out of assembled metagenomes
+There are many ways to analyze metagenomic data, but the most likely first thing you will want to do with the assemblies is pull out MAGs. This will complement analysis of assembled metagenomes. Hopefully you will get a few high quality MAGs for each metagenome, from the most dominant organisms in your sample.
+
