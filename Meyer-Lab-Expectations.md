@@ -10,7 +10,7 @@
 
 ## As a graduate student, I expect from you:
 * Be actively invested in your own development. (I can lead you to water, but I can't make you drink.) I will provide opportunities, but you will need to follow through and take advantage of these opportunities.
-* Become an expert in the literature associated with your project. Sign up for email alerts of the table of contents for journals in your field. For microbial ecology, you should be aware of what papers are coming out in ISME, Applied and Environmental Microbiology, Frontiers in Microbiology, Microbial Ecology, etc.
+* Become an expert in the literature associated with your project (and store/share references via paperpile). Sign up for email alerts of the table of contents for journals in your field. For microbial ecology, you should be aware of what papers are coming out in ISME, Applied and Environmental Microbiology, Frontiers in Microbiology, Microbial Ecology, etc.
 * Treat all lab members with respect. 
 * Clean up after yourself **daily** and respect other lab member's spaces. This means not just washing the dishes, but also autoclaving and putting things back in the cabinet. 
 * Maintain and treat all lab equipment with care, especially the most sensitive and expensive pieces like the Denovix, the plate reader, and the fluorescent microscope. The nanodrop, microscope, and concentrator are occasionally used by members of other labs. For use of all other equipment, researchers outside of this lab need permission of the PI first. Report any misuse to the PI.
