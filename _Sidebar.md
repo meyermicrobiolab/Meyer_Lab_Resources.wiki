@@ -1,4 +1,5 @@
 ### [Home Page](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
+### [Metagenomic Basics](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 ### R-Resources
 
 * [Color Palettes](https://github.com/meyermicrobiolab/R-Resources/wiki/Colorblind-friendly-color-schemes)
