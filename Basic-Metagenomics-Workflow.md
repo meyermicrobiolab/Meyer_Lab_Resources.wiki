@@ -1,3 +1,4 @@
+## If you haven't already, start by reading the [expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations) page.
 # Step 1 is always Quality Control
 We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
 
