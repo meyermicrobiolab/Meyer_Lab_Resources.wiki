@@ -2,6 +2,7 @@
 ### [Metagenomic Basics](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 ### R-Resources
 
+* [Inlcuding Libraries](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Libraries)
 * [Color Palettes](https://github.com/meyermicrobiolab/R-Resources/wiki/Colorblind-friendly-color-schemes)
 * [Phyloseq](https://github.com/meyermicrobiolab/R-Resources/wiki/Exploration-of-Data-in-Phyloseq)
 * [Filtering out Low Abundance](https://github.com/meyermicrobiolab/R-Resources/wiki/Filtering-out-Low-Abundance-OTUS-Sequence-Variants)
