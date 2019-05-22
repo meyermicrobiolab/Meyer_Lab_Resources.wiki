@@ -184,7 +184,7 @@ Binsanity-wf -f /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/ -l McAH_
 
 
 ### Sample script for using binsanity to bin MAGs from LARGE (merged) metagenomes, which requires a lot of memory.
-You will likely be able to complete the mapping with bowties as above, but then get "MemoryError" when you try the Binsanity-wf command. Use the Binsanity-lc workflow instead of Binsanity-wf and use "burst" memory. The example belows assumes you are restarting from the "MemoryError" from Binsanity-wf, but have kept all of the bowtie results and the list of ids from Binsanity-profile as shown in the previous script.
+You will likely be able to complete the mapping with bowtie2 as above, but then get "MemoryError" when you try the Binsanity-wf command. Use the Binsanity-lc workflow instead of Binsanity-wf and use "burst" memory. The example belows assumes you are restarting from the "MemoryError" from Binsanity-wf, but have kept all of the bowtie results and the list of ids from Binsanity-profile as shown in the previous script.
 
 
 ```#!/bin/bash
@@ -226,10 +226,10 @@ You might want to know the abundance of specific otus in a metagenomic dataset u
 This list is not meant to be exhaustive, just to give ideas of where to start. I encourage lab members to add more ideas/tools that they find useful.
 
 ### Some typical kinds of figures in metagenomics papers:
-**Heatmap** showing relative abundance of functions in metagenomes, separated by samples or by taxonomy; probably a very overused visualization, but it is a convenient way to show a lot of data in a small space. Download annotation data from IMG/MER and/or RAST and use R to organize, visualize, do stats, and plot heatmaps. 
+**Heatmaps** showing relative abundance of functions in metagenomes, separated by samples or by taxonomy; probably a very overused visualization, but it is a convenient way to show a lot of data in a small space. Download annotation data from IMG/MER and/or RAST and use R to organize, visualize, do stats, and plot heatmaps. 
 
 **Bubble plots** are an alternative to heatmaps, where bubble size correlates with abundance and bubbles can be colored by sample type, taxonomy, etc. Again, use R for preparing/analyzing/plotting data.
 
-**Phylogenetic trees** of particular genes of interest: pull out the full-length genes from your annotated metagenomes or MAGs, along with sequences from other groups for comparison. I use **MEGA** (https://www.megasoftware.net/) to make trees from either nucleic acid sequences or amino acid sequences.
+**Phylogenetic trees** of particular genes of interest: pull out the full-length genes from your annotated metagenomes or MAGs, along with sequences from other groups for comparison. I use the free software **MEGA** (https://www.megasoftware.net/) to align sequences and to make trees from either nucleic acid sequences or amino acid sequences.
 
 **Gene neighborhoods/Gene Synteny**: For functions achieved by gene clusters, how conserved are the operons across species? I haven't made this type of figure for several years, so I'm not sure the best program/method for generating this figure. For an example, see Figure 5 in this recent paper: https://rdcu.be/bDJnU
