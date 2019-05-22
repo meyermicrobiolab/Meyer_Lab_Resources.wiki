@@ -183,18 +183,53 @@ Binsanity-wf -f /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/ -l McAH_
 ```
 
 
+### Sample script for using binsanity to bin MAGs from LARGE (merged) metagenomes, which requires a lot of memory.
+You will likely be able to complete the mapping with bowties as above, but then get "MemoryError" when you try the Binsanity-wf command. Use the Binsanity-lc workflow instead of Binsanity-wf and use "burst" memory. The example belows assumes you are restarting from the "MemoryError" from Binsanity-wf, but have kept all of the bowtie results and the list of ids from Binsanity-profile as shown in the previous script.
+
+
+```#!/bin/bash
+#SBATCH --job-name=map_binsanity_%j
+#SBATCH --output=map_binsanity_%j.log
+#SBATCH --error=map_binsanity_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user juliemeyer@ufl.edu
+#SBATCH --nodes 1
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+#
+pwd; hostname; date
+
+cd $SLURM_SUBMIT_DIR
+
+module load binsanity
+Binsanity-lc -f /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringodium/ -l Syringodium_secondary_contigs.fasta -c Syringodium.cov.x100.lognorm --threads 5 -C 5
+
+````
+
+
+
 # Next steps
-What you do from this point will depend on the goals of your project. First, I like to assess how good the sequencing was with nonpareil. This gives an estimate of the coverage of your sequencing effort by a rarefaction analysis of your metagenome reads. In other words, did I sequence enough to capture the diversity present in my library sample? Submit the quality controlled R1 fastq.gz file to the online portal along with your email address and an informative job name here: http://enve-omics.ce.gatech.edu/nonpareil/
+What you do from this point will depend on the goals of your project. First, I like to assess how good the sequencing was with **nonpareil**. This gives an estimate of the coverage of your sequencing effort by a rarefaction analysis of your metagenome reads. In other words, did I sequence enough to capture the diversity present in my library sample? Submit the quality controlled R1 fastq.gz file to the online portal along with your email address and an informative job name here: http://enve-omics.ce.gatech.edu/nonpareil/
 I save the coverage graph by right-clicking it and report the coverage estimate as part of my metagenome stats.
 
-Next, you will likely want to annotate the assembled metagenomes and/or MAGs. I prefer to do this through IMG/MER (https://img.jgi.doe.gov/cgi-bin/mer/main.cgi) where I can keep my data private (and shareable within our group) for up to 2 years, but can also easily compare to publicly available genomes and metagenomes with a convenient web interface. Sign up for a free account with your UF email and you are good to go. You can also annotate metagenomes with MG-RAST or genomes/MAGs with RAST. I personally don't find MG-RAST very user-friendly or sophisticated, but it can be convenient for a fast, quick-and-dirty look at the data. I like RAST annotations for genomes/MAGs because you can get a hierarchical functional classification that is easy to compare across groups/organisms. For example, while individual genes may not be shared across genomes, maybe the functions are still shared, but accomplished by different genes. Having that hierarchy allows me to look at the broader functions, not just specific genes. Lastly, you can always also annotate metagenomes or genomes via command line (and it is part of a typical anvio workflow).
+Next, you will likely want to annotate the assembled metagenomes and/or MAGs. I prefer to do this through **IMG/MER** (https://img.jgi.doe.gov/cgi-bin/mer/main.cgi) where I can keep my data private (and shareable within our group) for up to 2 years, but can also easily compare to publicly available genomes and metagenomes with a convenient web interface. Sign up for a free account with your UF email and you are good to go. You can also annotate metagenomes with **MG-RAST** or genomes/MAGs with **RAST**. I personally don't find MG-RAST very user-friendly or sophisticated, but it can be convenient for a fast, quick-and-dirty look at the data. I like RAST annotations for genomes/MAGs because you can get a hierarchical functional classification that is easy to compare across groups/organisms. For example, while individual genes may not be shared across genomes, maybe the functions are still shared, but accomplished by different genes. Having that hierarchy allows me to look at the broader functions, not just specific genes. Lastly, you can always also annotate metagenomes or genomes via command line (and it is part of a typical anvio workflow).
 
-Anvio is a visualization tool that can be used for looking at both metagenomes or genomes. It can be used for an alternative binning method of metagenomes (or a way to look at bins you've generated in other programs). (I haven't used it this way yet, so I don't have much to say on it). See the anvio tutorial on metagenomes here: http://merenlab.org/2016/06/22/anvio-tutorial-v2/
+**Anvio** is a visualization tool that can be used for looking at both metagenomes or genomes. It can be used for an alternative binning method of metagenomes (or a way to look at bins you've generated in other programs). (I haven't used it this way yet, so I don't have much to say on it). See the anvio tutorial on metagenomes here: http://merenlab.org/2016/06/22/anvio-tutorial-v2/
 
 You may also want to do comparative genomics of MAGs and/or whole genomes ("pangenome" type analysis), which is well-facilitated by anvio. An example of this is my BBD metagenomes paper (https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full). See the anvio tutorial on pangenome analyis: http://merenlab.org/2016/11/08/pangenomics-v2/
 
-You might want to know the abundance of specific otus in a metagenomic dataset using the quality controlled reads (rather than the assembled metagenome which has lost the abundance data), see singlem: https://github.com/wwood/singlem
+You might want to know the abundance of specific otus in a metagenomic dataset using the quality controlled reads (rather than the assembled metagenome which has lost the abundance data), see **singlem**: https://github.com/wwood/singlem
 
 This list is not meant to be exhaustive, just to give ideas of where to start. I encourage lab members to add more ideas/tools that they find useful.
 
+### Some typical kinds of figures in metagenomics papers:
+**Heatmap** showing relative abundance of functions in metagenomes, separated by samples or by taxonomy; probably a very overused visualization, but it is a convenient way to show a lot of data in a small space. Download annotation data from IMG/MER and/or RAST and use R to organize, visualize, do stats, and plot heatmaps. 
 
+**Bubble plots** are an alternative to heatmaps, where bubble size correlates with abundance and bubbles can be colored by sample type, taxonomy, etc. Again, use R for preparing/analyzing/plotting data.
+
+**Phylogenetic trees** of particular genes of interest: pull out the full-length genes from your annotated metagenomes or MAGs, along with sequences from other groups for comparison. I use **MEGA** (https://www.megasoftware.net/) to make trees from either nucleic acid sequences or amino acid sequences.
+
+**Gene neighborhoods/Gene Synteny**: For functions achieved by gene clusters, how conserved are the operons across species? I haven't made this type of figure for several years, so I'm not sure the best program/method for generating this figure. For an example, see Figure 5 in this recent paper: https://rdcu.be/bDJnU
