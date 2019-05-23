@@ -1,5 +1,6 @@
-### [Home Page](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
-### [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+### [Resources Home](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
+### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
+
 ### R-Resources
 
 * [Including Libraries](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Libraries)
@@ -15,3 +16,5 @@
 
 ### GitHub Cheat Sheet
 * [Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
+
+### [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
