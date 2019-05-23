@@ -1,5 +1,5 @@
 ### [Home Page](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
-### Basic Metagenomics Workflow (https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+### [Basic Metagenomics Workflow] (https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 ### R-Resources
 
 * [Including Libraries](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Libraries)
