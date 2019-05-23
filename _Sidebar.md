@@ -1,8 +1,8 @@
 ### [Home Page](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
-### [Metagenomic Basics](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+### Basic Metagenomics Workflow (https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 ### R-Resources
 
-* [Inlcuding Libraries](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Libraries)
+* [Including Libraries](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Libraries)
 * [Color Palettes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Color-Palettes)
 * [Phyloseq](https://github.com/meyermicrobiolab/R-Resources/wiki/Exploration-of-Data-in-Phyloseq)
 * [Filtering out Low Abundance](https://github.com/meyermicrobiolab/R-Resources/wiki/Filtering-out-Low-Abundance-OTUS-Sequence-Variants)
