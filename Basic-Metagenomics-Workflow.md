@@ -1,4 +1,3 @@
-## If you haven't already, start by reading the [expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations) page.
 # Step 1 is always Quality Control
 We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
 
@@ -16,7 +15,7 @@ pair_2 = McAH_S14_L001_R2_001.fastq.gz, McAH_S14_L002_R2_001.fastq.gz, McAH_S14_
 
 
 ## Sample script with minoche filtering, followed by cutadapt.
-The memory per cpu and the wall time in this example are the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on cutadapt processed reads at the end. Cutadapt, as used here, only trims adaptors off of the reads, so the read count won't change. (To see how many reads were trimmed with cutadapt, the data will be reported in the job's .err file.) Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
+The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on cutadapt processed reads at the end. Cutadapt, as used here, only trims adaptors off of the reads, so the read count won't change. (To see how many reads were trimmed with cutadapt, the data will be reported in the job's .err file.) Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
 ```#!/bin/bash
 #SBATCH --job-name=metag_%j
