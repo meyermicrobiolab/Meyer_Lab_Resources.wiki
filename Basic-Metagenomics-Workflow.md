@@ -208,6 +208,11 @@ Binsanity-lc -f /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringod
 
 ````
 
+Binsanity gives you a lot of output files. Mostly, you just want the final bins. However, the checkm analysis is done on intermediate files (?). So, plan to do checkm on the directory of final bins (where fasta files are .fna):
+
+```module load checkm
+checkm lineage_wf BinSanity-Final-bins/ checkm_finalbins/
+```
 
 
 # Next steps
