@@ -10,6 +10,8 @@
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 
+### [Data Visualization](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Data-Visualization)
+
 ### HiPer Gator
 
 * [Cheat Sheet](https://github.com/meyermicrobiolab/Lab-Resources/wiki/HiPer-Gator-Cheat-Sheet)
