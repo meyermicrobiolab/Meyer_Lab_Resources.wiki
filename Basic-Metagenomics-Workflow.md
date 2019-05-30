@@ -189,11 +189,13 @@ module load checkm
 checkm lineage_wf -t 8 -x fa /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/ /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/checkm/
 ```
 
-*Keep the sorted bam file from the mapping. You will also have a directory of the fasta file for each MAG (bin). The checkm summary will tell you the broad taxonomy of each MAG, plus the completeness and contamination of the genome (a population genome). The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful.
+*Keep the sorted bam file from the mapping. You will also have a directory of the fasta file for each MAG (bin). The checkm summary will tell you the broad taxonomy of each MAG, plus the completeness and contamination of the genome (a population genome). The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful. This works from the command line, but doesn't seem to work within the script.
 
 ```
 cp map_bin_*.log HH0818_checkm.txt
 ```
+# Now what do I do with my MAGs?
+A very useful resource for confirming the quality and taxonomy of the MAGs beyond what checkm tells you is this [http://enve-omics.ce.gatech.edu:3000/](MiGA Online) tool. Create a free account to save your results.
 
 
 # Next steps
