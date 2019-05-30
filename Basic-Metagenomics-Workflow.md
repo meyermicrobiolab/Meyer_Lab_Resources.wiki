@@ -194,8 +194,8 @@ checkm lineage_wf -t 8 -x fa /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS
 ```
 cp map_bin_*.log HH0818_checkm.txt
 ```
-# Now what do I do with my MAGs?
-A very useful resource for confirming the quality and taxonomy of the MAGs beyond what checkm tells you is this [http://enve-omics.ce.gatech.edu:3000/](MiGA Online) tool. Create a free account to save your results.
+## Now what do I do with my MAGs?
+A very useful resource for confirming the quality and taxonomy of the MAGs beyond what checkm tells you is the MiGA Online tool. Create a free account to save your results. [http://enve-omics.ce.gatech.edu:3000/](MiGA)
 
 
 # Next steps
