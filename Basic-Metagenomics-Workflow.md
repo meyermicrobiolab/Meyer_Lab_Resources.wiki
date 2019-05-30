@@ -69,7 +69,7 @@ fastqc *cut.fastq.gz
 ```
 
 # Step 2 Assembly
-My current favorite assembler is megahit, but I have also used IDBA and metaSPAdes. Here is an example script for megahit. A decent sized metagenome sequencing reads (ex. ~3GB each for R1 and R2 quality-filtered and cutadapt processed fastq files or ~40 million reads) will probably take a few days to assemble, so write separate scripts for each metagenome library (you will timeout if you put all the assemblies in one script). Follow the assembly with "quast" to get an idea of how well the assembly worked. You are looking for fewer, longer contigs rather than tons of little contigs (< 5Kbp). A good metagenome assembly will have the longest contig in the hundreds of thousands of basepairs. 
+My current favorite assembler is megahit, but I have also used IDBA-UD and metaSPAdes. Here is an example script for megahit. A decent sized metagenome sequencing reads (ex. ~3GB each for R1 and R2 quality-filtered and cutadapt processed fastq files or ~40 million reads) will probably take a few days to assemble. Follow the assembly with "quast" to get an idea of how well the assembly worked. You are looking for fewer, longer contigs rather than tons of little contigs (< 5Kbp). A good metagenome assembly will have the longest contig in the hundreds of thousands of basepairs. 
 
 ## Sample script for assembly, followed by quast.
 
@@ -81,7 +81,7 @@ My current favorite assembler is megahit, but I have also used IDBA and metaSPAd
 #SBATCH --mail-user juliemeyer@ufl.edu
 #SBATCH --nodes 1
 #SBATCH --mem-per-cpu=60gb
-#SBATCH --time=120:00:00
+#SBATCH --time=31-00:00:00
 
 #
 pwd; hostname; date
@@ -95,7 +95,7 @@ megahit -1 McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 McAH-QUALITY_PASSED_R2_cut.fas
 quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa
 ```
 
-Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project, in order to get the best Metagenome-Assembled Genomes (MAGs) possible. The first step will be to concatenate all of the fasta files from the different assemblies.
+Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project. Note, you may not need to do any merging of assemblies. (FYI, Word on the street is that merged assemblies are not useful for binning MAGs). The first step for merging assemblies will be to concatenate all of the fasta files from the different assemblies.
 
 ## Sample script for merging assemblies.
 
@@ -107,7 +107,7 @@ Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may 
 #SBATCH --mail-user juliemeyer@ufl.edu
 #SBATCH --nodes 1
 #SBATCH --mem-per-cpu=60gb
-#SBATCH --time=120:00:00
+#SBATCH --time=31-00:00:00
 
 #
 pwd; hostname; date
@@ -141,18 +141,18 @@ quast.py -o quast_Syringodium_secondary_contigs Syringodium_secondary_contigs.fa
 # Step 3 Pull genomes (MAGs) out of assembled metagenomes
 There are many ways to analyze metagenomic data, but the most likely first thing you will want to do with the assemblies is pull out MAGs. This will complement analysis of assembled metagenomes. Hopefully you will get a few high quality MAGs for each metagenome, from the most dominant organisms in your sample.
 
-### Sample script for using binsanity to bin MAGs from metagenomes.
-The first step will be to simplify the definition line of the fasta file containing the assembled metagenome. If you are using a merged assembly, you can skip this step because you already had to do that before the merge. Note that binsanity requires full paths for file locations. You are doing a mapping of the reads to the assembled metagenome so that binsanity will have coverage data to help parse out MAGs. Additional information on binsanity here: https://github.com/edgraham/BinSanity/wiki
+### Sample script for using MetaBAT to bin MAGs from metagenomes.
+(FYI, I tried binsanity extensively and it takes a much longer time than metabat, with more confusing output). So, for now my favorite binner is MetaBAT. The first step will be to simplify the definition line of the fasta file containing the assembled metagenome before the mapping - the mapping may be used for several downstream analyses so keep the sorted bam file. Then, you are mapping the reads to the assembled metagenome so that MetaBAT will have coverage data to help parse out MAGs. Additional information on MetaBAT here: https://bitbucket.org/berkeleylab/metabat/wiki/Best%20Binning%20Practices
 
 ```#!/bin/bash
-#SBATCH --job-name=map_binsanity_%j
-#SBATCH --output=map_binsanity_%j.log
-#SBATCH --error=map_binsanity_%j.err
+#SBATCH --job-name=map_bin_%j
+#SBATCH --output=map_bin_%j.log
+#SBATCH --error=map_bin_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
 #SBATCH --nodes 1
 #SBATCH --mem-per-cpu=60gb
-#SBATCH --time=120:00:00
+#SBATCH --time=31-00:00:00
 
 #
 pwd; hostname; date
@@ -161,26 +161,39 @@ cd $SLURM_SUBMIT_DIR
 
 module load binsanity
 ###### REQUIRES CONTIG FILE WITH SIMPLE DEF LINES
-simplify-fasta -i /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/McAH_megahit_out/final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/McAH_simple.fasta
+simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_megahit_out/final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/Halodule/HH0818_simple.fasta
 
 module load bowtie2
-mkdir McAH_map/
-cd McAH_map/
-bowtie2-build -f ../McAH_simple.fasta map_McAH
-bowtie2 -q --phred33 -x map_McAH -1 ../McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 ../McAH-QUALITY_PASSED_R2_cut.fastq.gz -S map_McAH.sam
+mkdir HH0818_map/
+cd HH0818_map/
+bowtie2-build -f ../HH0818_simple.fasta map_HH0818
+bowtie2 -q --phred33 -x map_HH0818 -1 ../HH0818-QUALITY_PASSED_R1_cut.fastq.gz -2 ../HH0818-QUALITY_PASSED_R2_cut.fastq.gz -S map_HH0818.sam
 
 module load samtools
 samtools view -bS -o map_McAH.bam map_McAH.sam
 samtools sort map_McAH.bam -o map_McAH_sort.bam
 samtools index map_McAH_sort.bam
 
-cd../
+cd ../
 
-get-ids -f /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/ -l McAH_simple.fasta -o ids_McAH.txt
-Binsanity-profile -i McAH_simple.fasta -s McAH_map/ --ids ids_McAH.txt -c McAH
-Binsanity-wf -f /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/ -l McAH_simple.fasta -c McAH.cov.x100.lognorm
+module load metabat/2.13
+jgi_summarize_bam_contig_depths --outputDepth HH0818_depth.txt /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_map/*sort.bam
+
+metabat2 -i HH0818_final.contigs.fa -o metabat_HH0818 -a HH0818_depth.txt -t 24
+
+mkdir metabat_HH0818_fastas
+mv metabat*fa metabat_HH0818_fastas
+cd metabat_HH0818_fastas
+
+module load checkm
+checkm lineage_wf -t 8 -x fa /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/ /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/checkm/
 ```
 
+*Keep the sorted bam file from the mapping. The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful.
+
+```
+cp bin_*.log HH0818_checkm.txt
+```
 
 ### Sample script for using binsanity to bin MAGs from LARGE (merged) metagenomes, which requires a lot of memory.
 You will likely be able to complete the mapping with bowtie2 as above, but then get "MemoryError" when you try the Binsanity-wf command. Use the Binsanity-lc workflow instead of Binsanity-wf and use "burst" memory. The example belows assumes you are restarting from the "MemoryError" from Binsanity-wf, but have kept all of the bowtie results and the list of ids from Binsanity-profile as shown in the previous script.
