@@ -9,6 +9,7 @@
 * [Filtering out Low Abundance](https://github.com/meyermicrobiolab/R-Resources/wiki/Filtering-out-Low-Abundance-OTUS-Sequence-Variants)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
+* [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 
 ### [Data Visualization](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Data-Visualization)
 
