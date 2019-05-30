@@ -189,43 +189,10 @@ module load checkm
 checkm lineage_wf -t 8 -x fa /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/ /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/checkm/
 ```
 
-*Keep the sorted bam file from the mapping. The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful.
+*Keep the sorted bam file from the mapping. You will also have a directory of the fasta file for each MAG (bin). The checkm summary will tell you the broad taxonomy of each MAG, plus the completeness and contamination of the genome (a population genome). The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful.
 
 ```
-cp bin_*.log HH0818_checkm.txt
-```
-
-### Sample script for using binsanity to bin MAGs from LARGE (merged) metagenomes, which requires a lot of memory.
-You will likely be able to complete the mapping with bowtie2 as above, but then get "MemoryError" when you try the Binsanity-wf command. Use the Binsanity-lc workflow instead of Binsanity-wf and use "burst" memory. The example belows assumes you are restarting from the "MemoryError" from Binsanity-wf, but have kept all of the bowtie results and the list of ids from Binsanity-profile as shown in the previous script.
-
-
-```#!/bin/bash
-#SBATCH --job-name=map_binsanity_%j
-#SBATCH --output=map_binsanity_%j.log
-#SBATCH --error=map_binsanity_%j.err
-#SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=100gb
-#SBATCH --time=4-00:00:00
-#SBATCH --account=juliemeyer
-#SBATCH --qos=juliemeyer-b
-
-#
-pwd; hostname; date
-
-cd $SLURM_SUBMIT_DIR
-
-module load binsanity
-Binsanity-lc -f /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringodium/ -l Syringodium_secondary_contigs.fasta -c Syringodium.cov.x100.lognorm --threads 5 -C 5
-
-````
-
-Binsanity gives you a lot of output files. Mostly, you just want the final bins. However, the checkm analysis is done on intermediate files (?). So, plan to do checkm on the directory of final bins (where fasta files are .fna):
-
-```
-module load checkm
-checkm lineage_wf BinSanity-Final-bins/ checkm_finalbins/
+cp map_bin_*.log HH0818_checkm.txt
 ```
 
 
