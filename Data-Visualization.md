@@ -21,7 +21,7 @@ The makers of BiG-SCAPE recommend using a virtualization software called [Docker
 
 Open up your terminal, or command line and create a directory for your BiG-SCAPE executable. Note that the ~ denotes your HOME directory, but you can place the file anywhere for organizational purposes.
 ``` shell
-mkdir -p ~/BiGSCAPE/{bin} # not required if file already exists 
+mkdir -p ~/BiGSCAPE/bin # not required if file already exists 
 curl -q https://git.wageningenur.nl/medema-group/BiG-SCAPE/raw/master/run_bigscape > ~/BiGSCAPE/bin/run_bigscape 
 chmod a+x ~/BiGSCAPE/bin/run_bigscape 
 ~/BiGSCAPE/bin/run_bigscape  #if you are inside of your BiGSCAPE/bin folder you can simply use ./run_bigscape to run the executable
