@@ -35,7 +35,26 @@ First, check to make sure that Docker is running. Then separate your GenBank fil
 ```
 
 ### Results
-BiG-SCAPE produces a wealth of files. Click on the index.html found within your outputFile to be taken to an offline interactive webpage for you to view your results. Because this page is offline, if you add any files to the _gbks folder_ after you've run BiG-SCAPE, you will need to **rerun** the program to see the updated changes.
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/bigsmashResults.png)
+BiG-SCAPE produces a wealth of files. Click on the index.html found within your outputFile to be taken to an offline interactive webpage for you to view your results. Because this page is offline, if you add any files to the _gbks folder_ after you've run BiG-SCAPE, you will need to **rerun** the program to see the updated changes. 
+
+
+### [Corason](https://github.com/nselem/corason)
+
+You can use Corason and the files created by BiG-SCAPE to produce the phylogenic trees in an SVG format to use in reports. If you've already installed Curl and Docker in the steps above, no need to repeat them. However, if you have not, please look above for installation instructions.
+
+### Installing Corason
+Installation is very similar to installing BiG-Scape.
+``` shell
+ mkdir -p ~/Corason/bin # not required if you already have that 
+ curl -q https://raw.githubusercontent.com/nselem/corason/master/run_corason > ~/Corason/run_corason 
+ chmod a+x ~/Corason/bin/run_corason 
+ ~/Corason/bin/run_corason~/bin/run_corason
+```
+### Running Corason
+Corason takes slightly different inputs than BiG-SCAPE. Corason is the component of Big-SCAPE that produces the phylogeny trees for BiG-SCAPE but it does not do as complex identification like BiG-SCAPE. Use Corason if you want to reproduce BiG-SCAPE figures for download. First, look at the cluster that you are trying to produce the figure for (you can click on the family link to automatically grab all the regions in the cluster).
+
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/clusters.png)
 
 ### Further Reading/Resources
 * [Installation Tutorial](https://nselem.github.io/bigscape-corason/installation/)
