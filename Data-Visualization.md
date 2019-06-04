@@ -41,10 +41,11 @@ BiG-SCAPE produces a wealth of files. Click on the index.html found within your 
 
 ### [Corason](https://github.com/nselem/corason)
 
-You can use Corason and the files created by BiG-SCAPE to produce the phylogenic trees in an SVG format to use in reports. If you've already installed Curl and Docker in the steps above, no need to repeat them. However, if you have not, please look above for installation instructions.
+Corason is the component of Big-SCAPE that produces the phylogeny trees for BiG-SCAPE but it does not do as complex identification like BiG-SCAPE. Use Corason if you want to reproduce BiG-SCAPE figures for download.You can use Corason and the files created by BiG-SCAPE to produce the phylogenic trees in an SVG format to use in reports. If you've already installed Curl and Docker in the steps above, no need to repeat them. However, if you have not, please look above for installation instructions.
 
 ### Installing Corason
 Installation is very similar to installing BiG-Scape.
+
 ``` shell
  mkdir -p ~/Corason/bin # not required if you already have that 
  curl -q https://raw.githubusercontent.com/nselem/corason/master/run_corason > ~/Corason/run_corason 
@@ -52,11 +53,27 @@ Installation is very similar to installing BiG-Scape.
  ~/Corason/bin/run_corason~/bin/run_corason
 ```
 ### Running Corason
-Corason takes slightly different inputs than BiG-SCAPE. Corason is the component of Big-SCAPE that produces the phylogeny trees for BiG-SCAPE but it does not do as complex identification like BiG-SCAPE. Use Corason if you want to reproduce BiG-SCAPE figures for download. First, look at the cluster that you are trying to produce the figure for (you can click on the family link to automatically grab all the regions in the cluster).
+Corason takes slightly different inputs than BiG-SCAPE. The main difference is that is requires a .fasta file of the particular enzyme that you are trying to identify.  First, look at the cluster that you are trying to produce the figure for (you can click on the family link to automatically grab all the regions in the cluster) from the BiG-SCAPE results.
 
 ![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/clusters.png)
+
+Then go to the figure to choose your enzyme.
+
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/getEnzymeName.png)
+
+We can see now that we are looking at the PF00501 AMP-binding enzyme (underlined in red) and that it is found in the Ga0138902_1054, Ga0138904_1043, Ga138900_1001, Ga138901_1022, and Halo_scaffold_1 regions (circled in red). Now we need to go to the gbks folder and pull out the regions that the enzyme is found in as denoted by the names circled in red and put them into a new folder, lets say corasonGbks. We can find the .fasta file in the output/cache/domains folders from the output produced by BiG-SCAPE. Now that we have identified out files we can run Corason by running
+
+``` shell
+ ~/Corason/bin/run_corason~/bin/run_corason PF00501.27.fasta corasonGbks corasonGbks/Halo_scaffold_1.region001.gbk -g
+```
+Note that we have given Corason the enzymes fasta file, the specific clusters gbks files, and one specific region from that same corasonGbks folder. The last file can be chosen at random and is mainly used by Corason for comparison had we not identified the cluster with BiG-SCAPE first.
+
+### Results
+
+The output will be stored in a _enzymename.fasta_-output. The SVG file that we are looking for is titled Joined.svg and is in this folder.
 
 ### Further Reading/Resources
 * [Installation Tutorial](https://nselem.github.io/bigscape-corason/installation/)
 * [Other example Tutorial](https://nselem.github.io/bigscape-corason/tutorial/)
 * [BiG-SCAPE Wiki](https://git.wageningenur.nl/medema-group/BiG-SCAPE)
+*[Corason Options](https://github.com/nselem/corason/wiki/Tutorial)
