@@ -2,6 +2,38 @@ Our lab's research computing subscription supports a directory at /ufrc/juliemey
 Each lab member will have a home directory at /ufrc/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
+# Logging into HiPer Gator
+First, you will need to request a UFRC (UF Research Computing) account. You will need a terminal program to talk to hpg and you will likely want an SFTP (secure file transfer protocol) program to look at the files on hpg. On a mac, I use iTerm for my terminal and Cyberduck for my sftp. Options on windows machines will be different.
+
+Once you have an account and the programs, you will login to hpg with your gatorlink credentials:
+
+```ssh [user]@hpg.rc.ufl.edu
+```
+ You will be prompted to enter your password and will see a welcome message.
+
+Your prompt will now look something like:
+
+```[juliemeyer@login3 ~]$
+```
+
+You are now connected to a "login" node. From the login node, you can change directories, look at lists of files, and submit jobs to the SLURM scheduler. You are not allowed to do computational work on the login nodes -- for that you will need to switch to a development node.
+
+### Switching to the development node
+The development node is for trying out new code. I also switch to it if I have jobs in SLURM and I just need to do something relatively simple, like fastqc, quast, or gzipping. You must be logged into a login node first. Then:
+
+```module load ufrc
+srundev --time=1:00:00
+```
+
+You will get a message like this:
+```srun: job 37521830 queued and waiting for resources
+srun: job 37521830 has been allocated resources
+[juliemeyer@dev1 ~]$
+```
+You will now see "@dev" next to your name in the prompt. The default time for a development node is **10 minutes**. The example here shows 1 hour. You should set the time to something reasonable for your task. I have set it for as much as 10 hours and just stayed logged in all day to run misc tasks. Now that you are logged into the dev node, load the module you want and submit commands line by line (not a whole script). You can also do tasks like gzip, gunzip, mv, sed, grep, awk from the terminal in the dev node.
+
+If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
+
 ### Running a script
      sbatch script_to_test.txt
    
