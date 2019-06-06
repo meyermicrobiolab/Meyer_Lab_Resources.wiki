@@ -13,12 +13,9 @@
 
 ### [Data Visualization](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Data-Visualization)
 
-### HiPer Gator
+### [HiPer GatorCheat Sheet](https://github.com/meyermicrobiolab/Lab-Resources/wiki/HiPer-Gator-Cheat-Sheet)
 
-* [Cheat Sheet](https://github.com/meyermicrobiolab/Lab-Resources/wiki/HiPer-Gator-Cheat-Sheet)
-
-### GitHub Cheat Sheet
-* [Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
+### [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
 
 ### [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 
