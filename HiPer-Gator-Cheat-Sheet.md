@@ -7,13 +7,15 @@ First, you will need to request a UFRC (UF Research Computing) account. You will
 
 Once you have an account and the programs, you will login to hpg with your gatorlink credentials:
 
-```ssh [user]@hpg.rc.ufl.edu
+```
+ssh [user]@hpg.rc.ufl.edu
 ```
  You will be prompted to enter your password and will see a welcome message.
 
 Your prompt will now look something like:
 
-```[juliemeyer@login3 ~]$
+```
+[juliemeyer@login3 ~]$
 ```
 
 You are now connected to a "login" node. From the login node, you can change directories, look at lists of files, and submit jobs to the SLURM scheduler. You are not allowed to do computational work on the login nodes -- for that you will need to switch to a development node.
@@ -21,12 +23,14 @@ You are now connected to a "login" node. From the login node, you can change dir
 ### Switching to the development node
 The development node is for trying out new code. I also switch to it if I have jobs in SLURM and I just need to do something relatively simple, like fastqc, quast, or gzipping. You must be logged into a login node first. Then:
 
-```module load ufrc
+```
+module load ufrc
 srundev --time=1:00:00
 ```
 
 You will get a message like this:
-```srun: job 37521830 queued and waiting for resources
+```
+srun: job 37521830 queued and waiting for resources
 srun: job 37521830 has been allocated resources
 [juliemeyer@dev1 ~]$
 ```
