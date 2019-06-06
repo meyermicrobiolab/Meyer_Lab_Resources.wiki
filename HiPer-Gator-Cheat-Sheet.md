@@ -38,8 +38,8 @@ You will now see "@dev" next to your name in the prompt. The default time for a 
 
 If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
 
-### Running a script
-     sbatch script_to_test.txt
+### Submitting a script to the SLURM scheduler (from the login node)
+     sbatch script.txt
    
 ### Get Job IDs
      squeue -A juliemeyer
