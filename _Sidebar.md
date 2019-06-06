@@ -22,6 +22,8 @@
 
 ### [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 
+### [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
+
 ### [Professional Development tools](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Professional-Development-tools)
 
 ### [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
