@@ -58,7 +58,8 @@ Our research computing investment has limits on the amount of memory we can use.
 
 An example of SLURM script header for using our regular investment with maximum memory and wall time:
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=map_binsanity_%j
 #SBATCH --output=map_binsanity_%j.log
 #SBATCH --error=map_binsanity_%j.err
@@ -76,7 +77,8 @@ cd $SLURM_SUBMIT_DIR
 
 An example of SLURM script header for using the "burst" quality of service with maximum memory and wall time:
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=map_binsanity_%j
 #SBATCH --output=map_binsanity_%j.log
 #SBATCH --error=map_binsanity_%j.err
