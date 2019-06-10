@@ -2,7 +2,8 @@
 We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
 
 This is an example config file. Change the "project_name" to your sample name and replace email and full path as appropriate for your data. When sequencing on the NextSeq, you will get 4 R1 reads and 4 R2 reads for each sample, simply list them all in the config file. The output of quality-filtered reads will be just a single R1 and a single R2 for the sample. Repeat for each metagenome library.
-```[general]
+```
+[general]
 project_name = McAH
 researcher_email = juliemeyer@ufl.edu
 input_directory = /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
@@ -17,7 +18,8 @@ pair_2 = McAH_S14_L001_R2_001.fastq.gz, McAH_S14_L002_R2_001.fastq.gz, McAH_S14_
 ## Sample script with minoche filtering, followed by cutadapt.
 The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on cutadapt processed reads at the end. Cutadapt, as used here, only trims adaptors off of the reads, so the read count won't change. (To see how many reads were trimmed with cutadapt, the data will be reported in the job's .err file.) Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=metag_%j
 #SBATCH --output=metag_%j.log
 #SBATCH --error=metag_%j.err
@@ -73,7 +75,8 @@ My current favorite assembler is megahit, but I have also used IDBA-UD and metaS
 
 ## Sample script for assembly, followed by quast.
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=metag_%j
 #SBATCH --output=metag_%j.log
 #SBATCH --error=metag_%j.err
@@ -99,7 +102,8 @@ Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may 
 
 ## Sample script for merging assemblies.
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=minimus_%j
 #SBATCH --output=minimus_%j.log
 #SBATCH --error=minimus_%j.err
@@ -144,7 +148,8 @@ There are many ways to analyze metagenomic data, but the most likely first thing
 ### Sample script for using MetaBAT to bin MAGs from metagenomes.
 (FYI, I tried binsanity extensively and it takes a much longer time than metabat, with more confusing output). So, for now my favorite binner is MetaBAT. The first step will be to simplify the definition line of the fasta file containing the assembled metagenome before the mapping - the mapping may be used for several downstream analyses so keep the sorted bam file. Then, you are mapping the reads to the assembled metagenome so that MetaBAT will have coverage data to help parse out MAGs. Additional information on MetaBAT here: https://bitbucket.org/berkeleylab/metabat/wiki/Best%20Binning%20Practices
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=map_bin_%j
 #SBATCH --output=map_bin_%j.log
 #SBATCH --error=map_bin_%j.err
