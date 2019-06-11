@@ -19,3 +19,5 @@ JM -- My advice for writing scientific papers: in other words, what works for me
 
 [The Craft of Writing Effectively](https://www.youtube.com/watch?v=vtIzMaLkCaM&feature=youtu.be)
 
+[Why writing better will make you a better person](https://chroniclevitae.com/news/2207-why-writing-better-will-make-you-a-better-person?cid=VTEVPMSED1)
+
