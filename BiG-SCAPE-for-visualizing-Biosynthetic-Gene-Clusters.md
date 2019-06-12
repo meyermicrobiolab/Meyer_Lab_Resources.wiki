@@ -1,10 +1,14 @@
 ### [BiG-SCAPE](https://git.wageningenur.nl/medema-group/BiG-SCAPE/wikis/home)
-BiG-SCAPE is a tool used for mining Biosynthetic Gene Clusters (BGCs) from large sets of (meta)genomes and groups them into Gene Cluster Families(GCFs). Generally, the (meta)genomes are identified clusters from using antiSMASH. There are 4 main steps for using BiG-SCAPE
+BiG-SCAPE is a tool used for examining Biosynthetic Gene Clusters (BGCs) from (meta)genomes and groups them into Gene Cluster Families(GCFs). Run your (meta)genomes through [antiSMASH](https://antismash.secondarymetabolites.org/#!/start) first, and use the antiSMASH files as input for BiG-SCAPE. The output of BiG-SCAPE includes an interactive html interface.
+
+There are 4 main steps for using BiG-SCAPE
 
 1. Install Curl
 2. Install Docker
 3. Install BiG-SCAPE
 4. Running BiG-SCAPE 
+
+## BiG-SCAPE is installed on the newer iMac in the lab, skip down to Step 4 to run the program.
 
 ### 1. Install Curl
 Curl is a terminal command for transferring information through URL's. You can check if you already have curl by using
