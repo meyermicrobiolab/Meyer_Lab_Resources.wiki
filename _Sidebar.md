@@ -11,13 +11,14 @@
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 
-### [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
 
 ### [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Lab-Resources/wiki/HiPer-Gator-Cheat-Sheet)
 
 ### [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
 
 ### [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+
+### [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
 
 ### [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
 
