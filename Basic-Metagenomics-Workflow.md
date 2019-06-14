@@ -98,7 +98,7 @@ megahit -1 McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 McAH-QUALITY_PASSED_R2_cut.fas
 quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa
 ```
 
-Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project. Note, you may not need to do any merging of assemblies. (FYI, Word on the street is that merged assemblies are not useful for binning MAGs). The first step for merging assemblies will be to concatenate all of the fasta files from the different assemblies.
+Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project. Note, you may not need to do any merging of assemblies. (**FYI, word on the street is that merged assemblies are not useful for binning MAGs**). The first step for merging assemblies will be to concatenate all of the fasta files from the different assemblies.
 
 ## Sample script for merging assemblies.
 
