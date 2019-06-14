@@ -244,3 +244,5 @@ This list is not meant to be exhaustive, just to give ideas of where to start. I
 **Phylogenetic trees** of particular genes of interest: pull out the full-length genes from your annotated metagenomes or MAGs, along with sequences from other groups for comparison. I use the free software **MEGA** (https://www.megasoftware.net/) to align sequences and to make trees from either nucleic acid sequences or amino acid sequences.
 
 **Gene neighborhoods/Gene Synteny**: For functions achieved by gene clusters, how conserved are the operons across species? I haven't made this type of figure for several years, so I'm not sure the best program/method for generating this figure. For an example, see Figure 5 in this recent paper: https://rdcu.be/bDJnU
+
+**GToTree**: A new tool for "phylogenomics" --- I have not played around with this yet, but looks like a very promising tool using a lot of files you may have already generated in the course of binning and anvi'o. [Github repository](https://github.com/AstrobioMike/GToTree/wiki/what-is-gtotree%3F) and [paper](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btz188/5378708) on GToTree.
