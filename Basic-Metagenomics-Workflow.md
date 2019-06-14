@@ -103,7 +103,9 @@ Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may 
 >k141_13 flag=1 multi=100.0000 len=1013
 
 ```
-But you have done 15 metagenome assemblies with megahit and it is certain that there is another contig that is named k141_13 and there is a chance that it happens to also be the same length and the definition lines would be identical. Minimus cannot deal with duplicated contig names (and why should it?). If you used a script to simplify the definition lines before merging (using binsanity or anvi'o) you would definitely end up with duplicate contig names. Here is a small script you can run from the command line on a folder of fastas to create unique definition lines from a bunch of assemblies.
+But you have done 15 metagenome assemblies with megahit and it is certain that there is another contig that is named k141_13 and there is a chance that it happens to also be the same length and the definition lines would be identical. Minimus cannot deal with duplicated contig names (and why should it?). If you used a script to simplify the definition lines before merging (using binsanity or anvi'o) you would definitely end up with duplicate contig names. 
+
+_IN DEVELOPMENT Here is a small script you can run from the command line on a folder of fastas to create unique definition lines from a bunch of assemblies._
 
 ## Sample script for merging assemblies.
 
