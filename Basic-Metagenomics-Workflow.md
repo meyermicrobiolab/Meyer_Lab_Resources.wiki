@@ -107,7 +107,7 @@ But you have done 15 metagenome assemblies with megahit and it is certain that t
 
 _IN DEVELOPMENT Here is a small script you can run from the command line on a folder of fastas to create unique definition lines from a bunch of assemblies._
 
-## Sample script for merging assemblies.
+## OPTIONAL - Sample script for merging assemblies.
 
 ```
 #!/bin/bash
@@ -153,7 +153,17 @@ quast.py -o quast_Syringodium_secondary_contigs Syringodium_secondary_contigs.fa
 There are many ways to analyze metagenomic data, but the most likely first thing you will want to do with the assemblies is pull out MAGs. This will complement analysis of assembled metagenomes. Hopefully you will get a few high quality MAGs for each metagenome, from the most dominant organisms in your sample.
 
 ### Sample script for using MetaBAT to bin MAGs from metagenomes.
-(FYI, I tried binsanity extensively and it takes a much longer time than metabat, with more confusing output). So, for now my favorite binner is MetaBAT. The first step will be to simplify the definition line of the fasta file containing the assembled metagenome before the mapping - the mapping may be used for several downstream analyses so keep the sorted bam file. Then, you are mapping the reads to the assembled metagenome so that MetaBAT will have coverage data to help parse out MAGs. Additional information on MetaBAT here: https://bitbucket.org/berkeleylab/metabat/wiki/Best%20Binning%20Practices
+(FYI, I tried binsanity extensively and it takes a much longer time than metabat, with more confusing output). So, for now my favorite binner is MetaBAT. The first step will be to simplify the definition line of the fasta file containing the assembled metagenome **before the mapping** - the mapping may be used for several downstream analyses, including anvi'o, so **keep the sorted bam file**.
+
+If you are using **IMG annotated fastas** for mapping, you can simplify the definition lines with this simple sed command in place of the binsanity simplify-fasta command in the script below (THUS preserving the IMG contig numbers for future reference). Here, I am fixing the definition lines of the fasta nucleic acid (fna) file from the IMG download to a more informative name (to me) ending with .fa (which is needed for anvi'o). Do this for each fasta file:
+
+### SED one-liner to change definition lines of IMG annotated fastas
+```
+sed 's/>.*: />/g' 2574179787.fna > E_2574179787.fa
+```
+
+
+Then, you are mapping the reads to the assembled metagenome so that MetaBAT will have coverage data to help parse out MAGs. Additional information on MetaBAT here: https://bitbucket.org/berkeleylab/metabat/wiki/Best%20Binning%20Practices
 
 ```
 #!/bin/bash
@@ -171,8 +181,11 @@ pwd; hostname; date
 
 cd $SLURM_SUBMIT_DIR
 
-module load binsanity
+
 ###### REQUIRES CONTIG FILE WITH SIMPLE DEF LINES
+###### You can simplify definition lines from the MegaHit assembly with binsanity or from IMG fastas using the sed one-liner in the wiki
+
+module load binsanity
 simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_megahit_out/final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/Halodule/HH0818_simple.fasta
 
 module load bowtie2
