@@ -98,7 +98,12 @@ megahit -1 McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 McAH-QUALITY_PASSED_R2_cut.fas
 quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa
 ```
 
-Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project. Note, you may not need to do any merging of assemblies. (**FYI, word on the street is that merged assemblies are not useful for binning MAGs**). The first step for merging assemblies will be to concatenate all of the fasta files from the different assemblies.
+Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project. Note, you may not need to do any merging of assemblies. (**FYI, word on the street is that merged assemblies are not useful for binning MAGs**). The first step for merging assemblies will be to concatenate all of the fasta files from the different assemblies. However, each contig in the merged file must have a unique identifier. For example, the definition lines (the line that starts with ">", aka the "carrot") of sequences from a Megahit assembly might look like this: 
+```
+>k141_13 flag=1 multi=100.0000 len=1013
+
+```
+But you have done 15 metagenome assemblies with megahit and it is certain that there is another contig that is named k141_13 and there is a chance that it happens to also be the same length and the definition lines would be identical. Minimus cannot deal with duplicated contig names (and why should it?). If you used a script to simplify the definition lines before merging (using binsanity or anvi'o) you would definitely end up with duplicate contig names. Here is a small script you can run from the command line on a folder of fastas to create unique definition lines from a bunch of assemblies.
 
 ## Sample script for merging assemblies.
 
