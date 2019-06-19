@@ -38,7 +38,9 @@ You will now see "@dev" next to your name in the prompt. The default time for a 
 
 If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
 
-### Getting data onto Hiper Gator. 1) Raw sequencing reads from ICBR: the sequencing center sends the lab's data to /ufrc/juliemeyer/ICBR. Since this is inside my directory, you might be able to see what is in the directly, but you won't be able copy or move it. I will backup all raw sequencing reads on an external hard drive and then copy your reads into /ufrc/juliemeyer/share. This directory will accessible to everyone in the lab. Be aware that .....
+### Getting data onto Hiper Gator. 
+1) Raw sequencing reads from ICBR: the sequencing center sends the lab's data to /ufrc/juliemeyer/ICBR. Since this is inside my directory, you might be able to see what is in the directly, but you won't be able copy or move it. I will backup all raw sequencing reads on an external hard drive and then copy your reads into /ufrc/juliemeyer/share. This directory will accessible to everyone in the lab. Be aware that other people may have data on the same run as you so don't delete anything from /ufrc/juliemeyer/share without checking with them first.
+2) Moving large amounts of data to and from hiper gator to either your desktop computer or an external hard drive: this is best done with globus. Amplicon data (Miseq runs) are small enough to use something like cyberduck. Metagenomic data (NextSeq runs) will probably need globus, which will continue the upload even if the internet connection is disrupted during the transfer. Sign up for a free globus account through UF, see [UFRC wiki on globus](https://help.rc.ufl.edu/doc/Globus) for more information.
 
 ### Submitting a script to the SLURM scheduler (from the login node)
      sbatch script.txt
