@@ -1,9 +1,9 @@
-Our lab's research computing subscription supports a directory at /ufrc/juliemeyer/.
+Our lab's research computing subscription supports a directory at /ufrc/juliemeyer/ on Hiper Gator.
 Each lab member will have a home directory at /ufrc/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
 # Logging into HiPer Gator
-First, you will need to request a UFRC (UF Research Computing) account. You will need a terminal program to talk to hpg and you will likely want an SFTP (secure file transfer protocol) program to look at the files on hpg. On a mac, I use iTerm for my terminal and Cyberduck for my sftp. Options on windows machines will be different.
+First, you will need to request a UFRC (UF Research Computing) account. You will need a terminal program to talk to hpg and you will likely want an SFTP (secure file transfer protocol) program to look at the files on hpg. On a mac, I use iTerm for my terminal and Cyberduck for my sftp, but you may feel free to use other programs if you are more familiar with them. Options on windows machines will be different.
 
 Once you have an account and the programs, you will login to hpg with your gatorlink credentials:
 
@@ -37,6 +37,8 @@ srun: job 37521830 has been allocated resources
 You will now see "@dev" next to your name in the prompt. The default time for a development node is **10 minutes**. The example here shows 1 hour. You should set the time to something reasonable for your task. I have set it for as much as 10 hours and just stayed logged in all day to run misc tasks. Now that you are logged into the dev node, load the module you want and submit commands line by line (not a whole script). You can also do tasks like gzip, gunzip, mv, sed, grep, awk from the terminal in the dev node.
 
 If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
+
+### Getting data onto Hiper Gator. 1) Raw sequencing reads from ICBR: the sequencing center sends the lab's data to /ufrc/juliemeyer/ICBR. Since this is inside my directory, you might be able to see what is in the directly, but you won't be able copy or move it. I will backup all raw sequencing reads on an external hard drive and then copy your reads into /ufrc/juliemeyer/share. This directory will accessible to everyone in the lab. Be aware that .....
 
 ### Submitting a script to the SLURM scheduler (from the login node)
      sbatch script.txt
