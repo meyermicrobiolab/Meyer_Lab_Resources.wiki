@@ -58,15 +58,15 @@ Where the [jobid] is the job you want to cancel
 ### UFRC investment limits
 Our research computing investment has limits on the amount of memory we can use. If one member is using the full memory ~60gb allotted for our investment on a running script, no new jobs for our lab group will start until the first job is finished. Thus, communication and collaboration among the lab members is important. The maximum wall time (on one script) for our group investment is 31 days. 
 
-If you need to run scripts and the full investment allocation is being used OR if you have memory intensive jobs like metagenome assembly with >50 million reads and binning MAGs on merged assemblies, you can use "burst", which allows you up to 100gb of memory, but a max wall time of 4 days. For more information, see [UFRC page on quality of service](https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM). You can customize the job-name to fit the task that you are performing. The "%j" will insert the unique jobid so each of your output files (the log and error files) with have the jobid. ***I have found that I can submit multiple jobs using 100gb memory on the burst QOS and they will run simultaneously as long as there isn't high demand at the time. To date, I have only ever had to wait a few minutes for burst scripts to start.
+If you need to run scripts and the full investment allocation is being used OR if you have memory intensive jobs like metagenome assembly with >50 million reads and binning MAGs on merged assemblies, you can use "burst", which allows you up to 100gb of memory, but a max wall time of 4 days. For more information, see [UFRC page on quality of service](https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM). ***I have found that I can submit multiple jobs using 100gb memory on the burst QOS and they will run simultaneously as long as there isn't high demand at the time. To date, I have only ever had to wait a few minutes for burst scripts to start.
 
-An example of SLURM script header for using our regular investment with maximum memory and wall time:
+An example of SLURM script header for using our regular investment with maximum memory and wall time is below. You can customize the job-name to fit the task that you are performing (here it is "map_". The "%j" will insert the unique jobid so each of your output files (the log and error files) with have the jobid. Replace the user email with your email. You can choose getting emails when scripts begin, end, and/or fail. Take out notifications that you aren't interested in.
 
 ```
 #!/bin/bash
-#SBATCH --job-name=map_binsanity_%j
-#SBATCH --output=map_binsanity_%j.log
-#SBATCH --error=map_binsanity_%j.err
+#SBATCH --job-name=map_%j
+#SBATCH --output=map_%j.log
+#SBATCH --error=map_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
 #SBATCH --nodes 1
