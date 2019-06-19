@@ -1,8 +1,8 @@
-Our lab's research computing subscription supports a directory at /ufrc/juliemeyer/ on Hiper Gator.
+Our lab's research computing subscription supports a directory at /ufrc/juliemeyer/ on HiPerGator.
 Each lab member will have a home directory at /ufrc/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
-# Logging into HiPer Gator
+# Logging into HiPerGator (hpg)
 First, you will need to request a UFRC (UF Research Computing) account. You will need a terminal program to talk to hpg and you will likely want an SFTP (secure file transfer protocol) program to look at the files on hpg. On a mac, I use iTerm for my terminal and Cyberduck for my sftp, but you may feel free to use other programs if you are more familiar with them. Options on windows machines will be different.
 
 Once you have an account and the programs, you will login to hpg with your gatorlink credentials:
@@ -38,9 +38,10 @@ You will now see "@dev" next to your name in the prompt. The default time for a 
 
 If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
 
-### Getting data onto Hiper Gator. 
-1) Raw sequencing reads from ICBR: the sequencing center sends the lab's data to /ufrc/juliemeyer/ICBR. Since this is inside my directory, you might be able to see what is in the directly, but you won't be able copy or move it. I will backup all raw sequencing reads on an external hard drive and then copy your reads into /ufrc/juliemeyer/share. This directory will accessible to everyone in the lab. Be aware that other people may have data on the same run as you so don't delete anything from /ufrc/juliemeyer/share without checking with them first.
-2) Moving large amounts of data to and from hiper gator to either your desktop computer or an external hard drive: this is best done with globus. Amplicon data (Miseq runs) are small enough to use something like cyberduck. Metagenomic data (NextSeq runs) will probably need globus, which will continue the upload even if the internet connection is disrupted during the transfer. Sign up for a free globus account through UF, see [UFRC wiki on globus](https://help.rc.ufl.edu/doc/Globus) for more information.
+### Getting data onto HiPerGator. 
+1) Raw sequencing reads from ICBR: the sequencing center sends the lab's data to /ufrc/juliemeyer/ICBR. Since this is inside my directory, you might be able to see what is in the directory, but you won't be able copy or move it. I will backup all raw sequencing reads on an external hard drive and then copy your reads into /ufrc/juliemeyer/share. This directory will accessible to everyone in the lab. Be aware that other people may have data on the same run as you so don't delete anything from /ufrc/juliemeyer/share without checking with them first.
+
+2) Moving large amounts of data to and from HiPerGator to either your desktop computer or an external hard drive: this is best done with globus. Amplicon data (Miseq runs) are small enough to use something like cyberduck. Metagenomic data (NextSeq runs) will probably need globus, which will continue the upload even if the internet connection is disrupted during the transfer. Sign up for a free globus account through UF, see [UFRC wiki on globus](https://help.rc.ufl.edu/doc/Globus) for more information.
 
 ### Submitting a script to the SLURM scheduler (from the login node)
      sbatch script.txt
@@ -104,4 +105,4 @@ cd $SLURM_SUBMIT_DIR
 
 
 # HPG storage limits
-We have a storage limit on HiPer Gator of **2 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive. If you need to keep important intermediate files, please back them up on an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.
+We have a storage limit on HiPerGator of **2 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive. If you need to keep important intermediate files, please back them up on an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.
