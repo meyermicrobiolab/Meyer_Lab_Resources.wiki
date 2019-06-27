@@ -1,9 +1,12 @@
 ### [Resources Home](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
 ### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
 
-### R-Resources
+### General R-Resources
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
+* [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
+* [Cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
+* [swirl](https://swirlstats.com/students.html)
 
 ### General Computational Resources
 * [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
