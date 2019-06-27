@@ -18,6 +18,7 @@
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
+* [LEfEe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 
 ### Genomics/Metagenomics Resources
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
