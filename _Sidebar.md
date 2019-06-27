@@ -25,6 +25,7 @@
 
 ### General Professional and Personal Development Resources
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
+* [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 
 * [Professional Development tools](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Professional-Development-tools)
 
