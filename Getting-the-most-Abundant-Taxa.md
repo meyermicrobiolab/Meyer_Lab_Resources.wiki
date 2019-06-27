@@ -10,9 +10,11 @@ Now sort by abundance and pick the 50 most abundant OTUs; obviously this number 
 ```
 
 Plot the most abundant OTUs, it will leave gaps to show how much is not contained in the 50 most abundant otus
-``` R
-    # you may need to remove or change the color scheme +scale_fill_manual(values=my70colors.v2)
-    fifty=plot_bar(ps50, fill="Genus")
-    fifty+geom_bar(aes(fill=Genus), stat="identity",position="stack")+theme(strip.text=element_text(face="bold"))+ theme( 
-    axis.text.x = element_text( angle = 90))+scale_fill_manual(values=my70colors.v2) +theme(legend.position = "bottom")
+``` 
+fifty=plot_bar(ps50, fill="Genus")
+fifty+geom_bar(aes(fill=Genus), stat="identity",position="stack")+
+theme(strip.text=element_text(face="bold"))+ 
+theme(axis.text.x = element_text( angle = 90))+
+scale_fill_manual(values=my70colors.v2)+
+theme(legend.position = "bottom")
 ```
