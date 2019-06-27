@@ -234,6 +234,14 @@ You may also want to do comparative genomics of MAGs and/or whole genomes ("pang
 
 You might want to know the abundance of specific otus in a metagenomic dataset using the quality controlled reads (rather than the assembled metagenome which has lost the abundance data), see **[singleM](https://github.com/wwood/singlem)** OR you want to know the phylogenetic makeup of your assembled metagenome, see **[graftM](https://github.com/geronimp/graftM)**. 
 
+### Sample script for graftM
+Here I want to see the phylogenetic makeup of the reads (here just R1) from 15 metagenome libraries:
+```
+module load graftm
+graftM graft --forward McAH-QUALITY_PASSED_R1_cut.fastq.gz McAI-QUALITY_PASSED_R1_cut.fastq.gz McBH-QUALITY_PASSED_R1_cut.fastq.gz McBI-QUALITY_PASSED_R1_cut.fastq.gz McD1-QUALITY_PASSED_R1_cut.fastq.gz McD2-QUALITY_PASSED_R1_cut.fastq.gz McD3-QUALITY_PASSED_R1_cut.fastq.gz McD4-QUALITY_PASSED_R1_cut.fastq.gz McD6-QUALITY_PASSED_R1_cut.fastq.gz McEH-QUALITY_PASSED_R1_cut.fastq.gz McEI-QUALITY_PASSED_R1_cut.fastq.gz McGH-QUALITY_PASSED_R1_cut.fastq.gz McGNI-QUALITY_PASSED_R1_cut.fastq.gz McLGH-QUALITY_PASSED_R1_cut.fastq.gz McLGI-QUALITY_PASSED_R1_cut.fastq.gz --output_directory graftM_SCTLD --graftm_package /ufrc/data/reference/graftm/7/7.07.ribosomal_protein_L2_rplB.gpkg
+```
+You could also choose other gene databases, like nifH. Look around in the /ufrc/data/reference/graftm/7/ directory for the other options.
+
 This list is not meant to be exhaustive, just to give ideas of where to start. I encourage lab members to add more ideas/tools that they find useful.
 
 ### Some typical kinds of figures in metagenomics papers:
