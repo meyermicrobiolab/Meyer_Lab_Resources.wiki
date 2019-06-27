@@ -232,8 +232,7 @@ Next, you will likely want to annotate the assembled metagenomes and/or MAGs. I 
 
 You may also want to do comparative genomics of MAGs and/or whole genomes ("pangenome" type analysis), which is well-facilitated by anvio. An example of this is my BBD metagenomes paper (https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full). See the anvio tutorial on pangenome analyis: http://merenlab.org/2016/11/08/pangenomics-v2/
 
-
-You might want to know the abundance of specific otus in a metagenomic dataset using the quality controlled reads (rather than the assembled metagenome which has lost the abundance data), see **[singleM](https://github.com/wwood/singlem)** OR you want to know the phylogenetic makeup of your assembled metagenome, see see **[graftM](https://github.com/geronimp/graftM)**
+You might want to know the abundance of specific otus in a metagenomic dataset using the quality controlled reads (rather than the assembled metagenome which has lost the abundance data), see **[singleM](https://github.com/wwood/singlem)** OR you want to know the phylogenetic makeup of your assembled metagenome, see **[graftM](https://github.com/geronimp/graftM)**. 
 
 This list is not meant to be exhaustive, just to give ideas of where to start. I encourage lab members to add more ideas/tools that they find useful.
 
