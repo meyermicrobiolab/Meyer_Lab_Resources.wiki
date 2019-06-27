@@ -15,6 +15,5 @@ fifty=plot_bar(ps50, fill="Genus")
 fifty+geom_bar(aes(fill=Genus), stat="identity",position="stack")+
 theme(strip.text=element_text(face="bold"))+ 
 theme(axis.text.x = element_text( angle = 90))+
-scale_fill_manual(values=my70colors.v2)+
 theme(legend.position = "bottom")
 ```
