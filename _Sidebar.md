@@ -3,7 +3,6 @@
 
 ### R-Resources
 
-* [Including Libraries](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Libraries)
 * [Color Palettes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Color-Palettes)
 * [Phyloseq](https://github.com/meyermicrobiolab/R-Resources/wiki/Exploration-of-Data-in-Phyloseq)
 * [Filtering out Low Abundance](https://github.com/meyermicrobiolab/R-Resources/wiki/Filtering-out-Low-Abundance-OTUS-Sequence-Variants)
