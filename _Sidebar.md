@@ -20,13 +20,10 @@
 
 ### Metagenomics Resources
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
-
 * [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
 
 ### General Professional and Personal Development Resources
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
-
 * [Professional Development tools](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Professional-Development-tools)
-
 * [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
