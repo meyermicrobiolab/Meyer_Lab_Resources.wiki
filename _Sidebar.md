@@ -7,6 +7,7 @@
 * [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
 * [Cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
 * [swirl](https://swirlstats.com/students.html)
+* [R for Data Science](https://r4ds.had.co.nz/)
 
 ### General Computational Resources
 * [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
