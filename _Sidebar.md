@@ -5,7 +5,7 @@
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 * [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
-* [Cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
+* [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
 * [swirl](https://swirlstats.com/students.html)
 * [R for Data Science](https://r4ds.had.co.nz/)
 
@@ -18,7 +18,7 @@
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
-* [LEfEe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
+* [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 
 ### Genomics/Metagenomics Resources
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
