@@ -32,5 +32,12 @@ Notice that I had to tell it where to get the values for the fill (on the first 
 
 
 ### What about when you are plotting a LOT of colors?
-For example, in stacked bar graphs depicting relative abundance of ASVs/OTUs, you may need a lot of colors.
+For example, in stacked bar graphs depicting relative abundance of ASVs/OTUs, you may need a lot of colors. Decide how many colors you need (you can use less than the defined colors, but not more) and use the following package to generate the most unique/distinct set of colors for the palette;
+
+```
+library(randomcoloR)
+n <- 99
+palette <- distinctColorPalette(n)
+```
+You can rerun the last line to get a new selection of colors. ***To do: figure out a way to save the combination you liked to repeat the figure later.
 
