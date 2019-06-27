@@ -19,9 +19,13 @@
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 
-### Metagenomics Resources
+### Genomics/Metagenomics Resources
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+* [MiGA online (id MAGs)](http://microbial-genomes.org/)
+* [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
 * [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
+* [anvi'o metagenomics pipeline](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
+* [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
 
 ### General Professional and Personal Development Resources
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
