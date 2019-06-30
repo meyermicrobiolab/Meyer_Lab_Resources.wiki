@@ -19,6 +19,8 @@ Since you are going to start with the figures: [Ten Simple Rules for Better Figu
 
 [Do your figures tell your story?](https://dynamicecology.wordpress.com/2018/01/24/do-your-figures-tell-your-story/)
 
+[To be sure: Advice for writing discussions](https://dynamicecology.wordpress.com/2019/06/17/to-be-sure/)
+
 [The Craft of Writing Effectively](https://www.youtube.com/watch?v=vtIzMaLkCaM&feature=youtu.be)
 
 [Why writing better will make you a better person](https://chroniclevitae.com/news/2207-why-writing-better-will-make-you-a-better-person?cid=VTEVPMSED1)
