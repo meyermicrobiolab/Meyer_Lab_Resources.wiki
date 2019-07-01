@@ -1,4 +1,4 @@
-You can calculate the LDA Effect Size with the Huttenhower galaxy page for [LEfSe](http://huttenhower.sph.harvard.edu/galaxy) using amplicon data. However, you need to convert your tables from phyloseq into a format that can be uploaded to LEfSe.
+You can calculate the Linear Discriminant Analysis Effect Size with the Huttenhower galaxy page for [**LEfSe**](http://huttenhower.sph.harvard.edu/galaxy) using amplicon data. However, you need to convert your tables from phyloseq into a format that can be uploaded to LEfSe.
 
 This formatting can be started in R and finished with excel. I would love it if someone figured out how to do the whole thing in R.
 
