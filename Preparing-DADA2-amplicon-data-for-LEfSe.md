@@ -32,8 +32,6 @@ Next, we need the taxonomy to be in one cell, not in hierarchical columns.
 ```
 taxon <- read.table("Fieldsites_ps5_RA_silva_nochloronomito_taxa_table.txt",sep="\t",header=TRUE)
 names(taxon)[1]<-"ASV"
-samples<-read.table("Fieldsites_ps5_RA_silva_metadata.txt",sep="\t",header=TRUE)
-names(samples)[1]<-"Sample"
 taxon$Kingdom <- NULL
 taxa<-unite(taxon, taxonomy, Phylum:Genus , sep = "|", remove = TRUE)
 ```
