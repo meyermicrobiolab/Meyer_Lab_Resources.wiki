@@ -42,3 +42,5 @@ lefse<-merge(taxa,otu,"ASV")
 write.table(lefse,"lefse.txt",sep="\t",col.names=NA)
 ```
 In excel, I added up to 2 rows of sample metadata at the top and removed the ASV column. I also had to fix my sample names that started with a number (R put an "X" in front of the sample name). DO NOT add more than 2 rows of metadata. Unused rows will throw an error in LEfSe.
+
+### Final note: is relative abundance the correct value to put in here or should it be the center log ratio transformed data or some other transformation?
