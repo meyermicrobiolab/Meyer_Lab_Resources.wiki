@@ -20,7 +20,7 @@
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
-* [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-DADA2-amplicon-data-for-LEfSe)
+* [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 
 ### Genomics/Metagenomics Resources
