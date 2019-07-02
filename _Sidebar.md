@@ -29,7 +29,7 @@
 * [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
 * [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
 * [workflow for metagenomes in anvi'o](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/anvi'o-workflow-for-metagenomes)
-* [anvi'o metagenomics pipeline](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
+* [anvi'o metagenomics tutorial](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
 * [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
 
 ### General Professional and Personal Development Resources
