@@ -1,4 +1,4 @@
-The default order of items in a ggplot2 is alphabetical. Many times you will want to sort samples by your own scheme. To do this, you need to make a factor from the column of metadata that you want to order your way (here it is "Month"). Note, this is how to do it for sample data in a **phyloseq object** ("ps" in the example below). Ina phyloseq object, IT IS NOT POSSIBLE TO DO THIS WITH SAMPLE NAMES! This is a quirk of phyloseq.
+The default order of items in a ggplot2 is alphabetical. Many times you will want to sort samples by your own scheme. To do this, you need to make a factor from the column of metadata that you want to order your way (here it is "Month"). Note, this is how to do it for sample data in a **phyloseq object** ("ps" in the example below). In a phyloseq object, IT IS NOT POSSIBLE TO DO THIS WITH SAMPLE NAMES! This is a quirk of phyloseq.
 
 ``` R
     sample_data(ps)$Month<-factor(sample_data(ps)$Month,levels=c("February 2013","August 2014"))
