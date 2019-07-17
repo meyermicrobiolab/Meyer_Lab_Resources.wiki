@@ -9,7 +9,7 @@
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
 * [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) (for multi-panel ggplot2 figures)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
-
+* [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
 
 ### General Computational Resources
 * [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
