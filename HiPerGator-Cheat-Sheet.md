@@ -43,6 +43,9 @@ If you are done with the dev node and want to go back to the login node, just ty
 
 2) Moving large amounts of data to and from HiPerGator to either your desktop computer or an external hard drive: this is best done with globus. Amplicon data (Miseq runs) are small enough to use something like cyberduck. Metagenomic data (NextSeq runs) will probably need globus, which will continue the upload even if the internet connection is disrupted during the transfer. Sign up for a free globus account through UF, see [UFRC wiki on globus](https://help.rc.ufl.edu/doc/Globus) for more information.
 
+### Looking at what is in your hipergator directory
+You can see files and directories from the terminal (aka "command line") using commands like _**ls**_ or _**ls -l**_ for "list". Alternatively, you can install a file transfer protocol like Cyberduck (my preference) or FileZilla. Using SSH file transfer protocol, the server name is "hpg.rc.ufl.edu", use your gatorlink username and password to login. You should know have a window showing the files and directories you have.
+
 ### Submitting a script to the SLURM scheduler (from the login node)
      sbatch script.txt
    
