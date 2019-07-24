@@ -74,15 +74,14 @@ An example of SLURM script header for using our regular investment with maximum 
 #SBATCH --output=map_%j.log
 #SBATCH --error=map_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=60gb
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=30gb
 #SBATCH --time=31-00:00:00
 
-#
 pwd; hostname; date
 
-cd $SLURM_SUBMIT_DIR
 ```
 
 An example of SLURM script header for using the "burst" quality of service with maximum memory and wall time:
@@ -93,17 +92,16 @@ An example of SLURM script header for using the "burst" quality of service with 
 #SBATCH --output=map_binsanity_%j.log
 #SBATCH --error=map_binsanity_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=100gb
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
 
-#
 pwd; hostname; date
 
-cd $SLURM_SUBMIT_DIR
 ```
 
 
