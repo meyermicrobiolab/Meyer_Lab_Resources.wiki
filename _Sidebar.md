@@ -1,5 +1,6 @@
 ### [Resources Home](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
 ### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
+### [Where's the data?](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Wheres-the-Data%3F)
 
 ### General R-Resources
 * [swirl](https://swirlstats.com/students.html) (learn R)
