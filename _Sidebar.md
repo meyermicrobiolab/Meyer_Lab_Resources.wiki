@@ -15,6 +15,7 @@
 ### General Computational Resources
 * [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
 * [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
+* [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 
 ### 16S Community Composition Analysis Resources
 * [DADA2 Tutorial](https://benjjneb.github.io/dada2/tutorial.html)
