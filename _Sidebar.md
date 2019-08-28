@@ -18,6 +18,7 @@
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 
 ### 16S Community Composition Analysis Resources
+* [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
 * [DADA2 Tutorial](https://benjjneb.github.io/dada2/tutorial.html)
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
