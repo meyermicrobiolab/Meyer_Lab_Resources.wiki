@@ -35,6 +35,7 @@
 * [Meren lab's Intro to Microbial 'Omics](http://merenlab.org/momics/)
 * [anvi'o metagenomics tutorial](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
 * [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
+* [Anvi'o Pangenomic Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Anvi'o-Pangenomic-Workflow)
 
 ### General Professional and Personal Development Resources
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
