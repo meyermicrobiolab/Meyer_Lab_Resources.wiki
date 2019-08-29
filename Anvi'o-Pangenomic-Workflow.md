@@ -1,83 +1,83 @@
-Steps:
-     Reformat Fasta Files
-     Generate Prokka Gene Calls
-     Parse .gff files
-     Generate contigs Database (with external gene calls and important functions)
-     Create Genomes Storage Database
-     Generate Pangenome Database
-     Layer Additional Data in Pangenome
-     Get the enriched Functions
-     Fix function annotations
-     Create a manual database with those occurrences
-     import layers from the original Pangenome
-     Display Pangenome
-Additional:
-     You can run this code directly on the command line or segment them into bash scripts to submit to SLURM.
-     If running on HiperGator Make sure to load the modules, either Prokka, Anvio, or Python to run.
-     If you are running anvio on docker will get you to teh docker environment
+This [folder](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/tree/master/Anvio) contains versions of all of the batch files. Just make sure to **CHANGE MAIL-USER** to your email.
+
+### General Steps
+- Reformat Fasta Files
+- Generate Prokka Gene Calls
+- Parse .gff files
+- Generate contigs Database (with external gene calls and important functions)
+- Create Genomes Storage Database
+- Generate Pangenome Database
+
+### Additional Steps for adding Functions to Pan' database
+- Layer Additional Data in Pangenome
+- Get the enriched Functions
+- Fix function annotations
+- Create a manual database with those occurrences
+- Import layers from the original Pangenome
+- Display Pangenome
+
+### Information about running on Docker
+You can run this code directly on the command line or segment them into bash scripts to submit to SLURM. If running on HiperGator Make sure to load the modules, either Prokka, Anvio, or Python to run.If you are running anvio on docker will get you to the docker environment
+
           docker run --rm -it -v `pwd`:`pwd` -w `pwd` -p 8080:8080 meren/anvio:latest
 
-     When you want to CLOSE OUT OF DOCKER  first press ctrl+c to kill the anvio server that is listening on port 8080.
-     THEN you can logout of the docker environment by pressing ctrl+d
+When you want to **CLOSE OUT OF DOCKER**  first press `ctrl+c` to kill the anvio server that is listening on port 8080.**THEN** you can logout of the docker environment by pressing `ctrl+d`. Failure to do so will require you to restart Docker entirely, or find a way to kill the process on port 8080.
 
+### 1. Reformat Fasta Files
 
+Load Anvio and run. You can use this [SLURM script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/reformatFasta.sh) if you want. I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
 
-Reformat Fasta Files:
-     Make a script and run (or run from the command line)
-     Make sure to load anvio
-
+          module load anvio
           for i in *.fa
           do
-               anvi-script-reformat-fasta $i \
-                                   -o r_$i \
-                                   --min-len 0 \
-                                   --simplify-names
+               anvi-script-reformat-fasta $i -o r_$i --min-len 0 --simplify-names
           done
+          mkdir originalFastaFiles
+          mv -- !(r_*.fa) originalFastaFiles
 
-Generate Gene Calls with Prokka:
-     Load Prokka and run in the same folder as all the 'renamed' fasta files
+### 2. Generate Gene Calls with Prokka
 
+Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way you can close your terminal if you need and the script will keep running. I have a downloadable file is [here](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/prokka_for_anvio.sh) just make sure **change the mail-user** email to your email.
+
+          mkdir prok_docs
+          module load prokka
           for i in `ls *.fa | awk -F "/" '{print $1}' | sed "s/.fa//g"`
           do
-               prokka --outdir pk_$i --prefix  $i $i.fa --cpus 20
+               prokka --outdir prok_docs/pk_$i --prefix  $i $i.fa --cpus 20
           done
 
-     Consolidate the folders starting with pk_
-          mkdir prok_docs
-          mv pk_* prok_docs
-          cd prok_docs
+Separate and organize the files so that you have the reformatted .fa and .gff files in the same place.
 
-     Extract .gff files to outer folder
-          mkdir prokka_gff
-          cp pk_*/*.gff prokka_gff/
-          mv prokka_gff/*.* /(folder where the reformatted fasta files are)
-
-     Make directory for the reformated files and seperate from the original Files
           mkdir reform_fa_gff
+          cp prok_docs/pk_*/*.gff reform_fa_gff/
           mv r_*.fa reform_fa_gff
-          mv r_*.gff reform_fa_gff
-          mkdir original_fa
-          mv *.fa original_fa
+          cd reform_fa_gff
 
-Parse gff files using gff_parser.py to get gene annotations and gene calls
-     Run
+       
+### 3. Parse gff files using gff_parser.py to get gene annotations and gene calls
+
+First you need to download the gff_parser tool from github.
 
           wget https://raw.githubusercontent.com/karkman/gff_parser/master/gff_parser.py -O gff_parser.py
+
+**If you are NOT running on the HiperGator** you will need to make sure that you have gffutils and argeparse installed.
+
           pip install gffutils
           pip install argparse
 
-     *(Below Can be made into its own script)
-
+Now we can run this code. This is the SLURM [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/parse_gff.sh).
+ 
+          module python
           for i in `ls *.gff | awk -F "/" '{print $1}' | sed "s/.gff//g"`
           do
                python gff_parser.py “$i”.gff --gene-calls “$i”_gene_calls.txt --annotation “$i”_gene_annot.txt
           done
 
-     Make sure that the _gene_calls.txt and _gene_annot.txt files are in the folder with the reformated Files
+There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gff file. Store them the folder with the reformatted Files.
 
-Generate Contigs Database
-     I would run this run as a SLURM job just because of how long it takes.
-     Make a script (MAG_db.sh) in the same folder as the reformated files, gene calls, and gene annotations.
+### 4. Generate Contigs Database
+
+     This [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh) I would run this run as a SLURM job just because of how long it takes. Make sure to run it in the same folder with the _gene_calls, gene_annot, and .fa files. If done correctly this should output a .db file for every .fa file.
 
      module load anvio
      for i in `ls *.fa | awk -F "/" '{print $1}' | sed "s/.fa//g"`
@@ -87,15 +87,21 @@ Generate Contigs Database
           anvi-run-hmms -c "$i".db
      done
 
-Generate Genome Database:
-     Take a look at the external-genomes.txt in vi or vim to make sure that it is tab delimited
-     Use the external-genomes.txt and Run
-          anvi-gen-genomes-storage -e external-genomes.txt \
-                         -o HaloEndo-GENOMES.db
+### 5. Generate Genome Database
 
-Run pangenome Analysis:
-     run
-          anvi-pan-genome -g HaloEndo-GENOMES.db -n HaloEndo
+You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt) of what it should look like. Make sure you have this in the same folder as all of your .db files. [Here](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh) is the batch script.
+
+          module load anvio
+          anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfGenome_-GENOMES.db
+
+### 6. Run pangenome Analysis
+
+Now we can run the Pangenomic analysis on our Genome database. [This](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generatePANanalysis.sh) should be run in the same directory as your _inputNameOfGenome_-GENOMES.db
+
+          anvi-pan-genome -g _inputNameOfGenome_-GENOMES.db -n _inputNameOfGenome_
+
+### 7. Display
+
 
 Layer Additional Data:
      Take a look at layer-additional-data.txt in vi or vim to make sure that it is tab delimited
