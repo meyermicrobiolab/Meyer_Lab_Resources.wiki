@@ -1,4 +1,4 @@
-This [folder](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/tree/master/Anvio) contains versions of all of the batch files. Just make sure to **CHANGE MAIL-USER** to your email.
+You can run this code directly on the command line or segment them into bash scripts to submit to SLURM. This [folder](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/tree/master/Anvio) contains versions of all of the batch files. Just make sure to **CHANGE MAIL-USER** to your email. 
 
 ### General Steps
 - Reformat Fasta Files
@@ -17,7 +17,7 @@ This [folder](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/tree/maste
 - Display Pangenome
 
 ### Information about running on Docker
-You can run this code directly on the command line or segment them into bash scripts to submit to SLURM. If running on HiperGator Make sure to load the modules, either Prokka, Anvio, or Python to run.If you are running anvio on docker will get you to the docker environment
+If you are running Anvio on docker this will get you to the docker environment
 
           docker run --rm -it -v `pwd`:`pwd` -w `pwd` -p 8080:8080 meren/anvio:latest
 
@@ -45,6 +45,8 @@ Load Prokka and run in the same folder as all the 'renamed' fasta files. This sc
           do
                prokka --outdir prok_docs/pk_$i --prefix  $i $i.fa --cpus 20
           done
+          rmdir tmp
+
 
 Separate and organize the files so that you have the reformatted .fa and .gff files in the same place.
 
@@ -89,28 +91,38 @@ There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gf
 
 ### 5. Generate Genome Database
 
-You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt) of what it should look like. Make sure you have this in the same folder as all of your .db files. [Here](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh) is the batch script.
+You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes.txt](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt). Make sure you have this in the same folder as all of your .db files. Here is the [batch script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh).
 
           module load anvio
-          anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfGenome_-GENOMES.db
+          anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfProject_-GENOMES.db
 
-### 6. Run pangenome Analysis
+### 6. Run Pangenome Analysis
 
-Now we can run the Pangenomic analysis on our Genome database. [This](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generatePANanalysis.sh) should be run in the same directory as your _inputNameOfGenome_-GENOMES.db
+Now we can run the Pangenomic analysis on our Genome database. [This](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generatePANanalysis.sh) should be run in the same directory as your _inputNameOfProject_-GENOMES.db
 
-          anvi-pan-genome -g _inputNameOfGenome_-GENOMES.db -n _inputNameOfGenome_
+          anvi-pan-genome -g _inputNameOfProject_-GENOMES.db -n _inputNameOfProject_
 
 ### 7. Display
 
+You cannot use the HiperGator for the actual display, you'll need to transfer the _inputNameOfGenome_ folder created n the step above, and the _inputNameOfProject_-GENOMES.db and then run the commands locally. First start up the Docker Anvio file.
+       docker run --rm -it -v `pwd`:`pwd` -w `pwd` -p 8080:8080 meren/anvio:latest
 
-Layer Additional Data:
+Now we can display our results with 
+
+       anvi-display-pan -p _inputNameOfProject_-PAN.db -g _inputNameOfProject_-GENOMES.db
+
+Open up **GoogleChrome** and go to **http://localhost:8080** to see your results.
+
+
+
+### 8. Layer Additional Data:
      Take a look at layer-additional-data.txt in vi or vim to make sure that it is tab delimited
 
      anvi-import-misc-data layer-additional-data.txt \
                -p HaloEndo/HaloEndo-PAN.db \
                --target-data-table layers
 
-Gen Enriched Functions:
+### 9. Gen Enriched Functions:
           You can choose whichever category, in my experience for this dataset, the categories all produced the same results
 
           anvi-get-enriched-functions-per-pan-group -p HaloEndo/HaloEndo-PAN.db \
@@ -120,7 +132,7 @@ Gen Enriched Functions:
                                                     -o HaloEndo-PAN-enriched-functions-genus.txt \
                                                     --functional-occurrence-table-output HaloEndo-functions-occurrence-genus.txt
 
-Clean up the functional occurence table:
+### 10. Clean up the functional occurence table:
      YOU HAVE TO MANUALY ADD TABS after ^[:alnum:], s/^, and /name. I made this a script and checked with vi before running
           sed "s/[^[:alnum:]  _]/_/g" HaloEndo-functions-occurrence-genus.txt | \
           tr -s \_ _ | \
@@ -133,7 +145,7 @@ Clean up the functional occurence table:
           wget https://gist.githubusercontent.com/ShaiberAlon/aff0b2493637a370c7d52e1a5aacecea/raw/7e2647fa391bd55617cd4d7685c0056600ec4eae/fix_functional_occurrence_table.py
           ./fix_functional_occurrence_table.py HaloEndo-functions-occurrence-fixed-a-little.txt HaloEndo-functions-occurrence-fixed.txt
 
-Create Trees for the Interface:
+### 11. Create Trees for the Interface:
 
           anvi-matrix-to-newick HaloEndo-functions-occurrence-fixed.txt \
                            -o HaloEndo-functions-tree.txt
@@ -142,14 +154,14 @@ Create Trees for the Interface:
                            -o HaloEndo-functions-layers-tree.txt \
                            --transpose
 
-Create a dry-run of the Database:
+### 12. Create a dry-run of the Database:
           anvi-interactive -p HaloEndo-functions-manual-profile.db \
                       --tree HaloEndo-functions-tree.txt \
                       -d HaloEndo-functions-occurrence-fixed.txt \
                       --manual \
                       --dry-run
 
-Import layers for the tree
+### 13. Import layers for the tree
 
                echo -e "item_name\tdata_type\tdata_value" > HaloEndo-functions-layers-order.txt
                echo -e "HaloEndo_functions_tree\tnewick\t`cat HaloEndo-functions-layers-tree.txt`" \
@@ -171,7 +183,7 @@ Import layers for the tree
                       -t layers
 
 
-Create the Visual (HAVENT TRIED YET BUT THE FILES ARE IN ORDER)
+### 14. Create the Visual (HAVENT TRIED YET BUT THE FILES ARE IN ORDER)
 CANNOT VIEW VISUAL ON HiperGator
 
      anvi-interactive -p HaloEndo-functions-manual-profile.db \
@@ -179,3 +191,5 @@ CANNOT VIEW VISUAL ON HiperGator
                -d HaloEndo-functions-occurrence-fixed.txt \
                --title "HaloEndo Pan - functional occurrence" \
                --manual
+
+### Additional Resources
