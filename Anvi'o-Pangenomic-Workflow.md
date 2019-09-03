@@ -72,14 +72,13 @@ Now we can run this code. This is the SLURM [script](https://github.com/meyermic
           module python
           for i in `ls *.gff | awk -F "/" '{print $1}' | sed "s/.gff//g"`
           do
-               python gff_parser.py “$i”.gff --gene-calls “$i”_gene_calls.txt --annotation “$i”_gene_annot.txt
+               python gff_parser.py "$i”.gff --gene-calls “$i”_gene_calls.txt --annotation “$i”_gene_annot.txt
           done
 
 There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gff file. Store them the folder with the reformatted Files.
 
 ### 4. Generate Contigs Database
-
-     This [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh) I would run this run as a SLURM job just because of how long it takes. Make sure to run it in the same folder with the _gene_calls, gene_annot, and .fa files. If done correctly this should output a .db file for every .fa file.
+This [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh) I would run this run as a SLURM job just because of how long it takes. Make sure to run it in the same folder with the _gene_calls, gene_annot, and .fa files. If done correctly this should output a .db file for every .fa file.
 
      module load anvio
      for i in `ls *.fa | awk -F "/" '{print $1}' | sed "s/.fa//g"`
@@ -105,7 +104,8 @@ Now we can run the Pangenomic analysis on our Genome database. [This](https://gi
 ### 7. Display
 
 You cannot use the HiperGator for the actual display, you'll need to transfer the _inputNameOfGenome_ folder created n the step above, and the _inputNameOfProject_-GENOMES.db and then run the commands locally. First start up the Docker Anvio file.
-       docker run --rm -it -v `pwd`:`pwd` -w `pwd` -p 8080:8080 meren/anvio:latest
+       
+      docker run --rm -it -v `pwd`:`pwd` -w `pwd` -p 8080:8080 meren/anvio:latest
 
 Now we can display our results with 
 
@@ -115,15 +115,15 @@ Open up **GoogleChrome** and go to **http://localhost:8080** to see your results
 
 
 
-### 8. Layer Additional Data:
-     Take a look at layer-additional-data.txt in vi or vim to make sure that it is tab delimited
+### 8. Layer Additional Data
+Take a look at layer-additional-data.txt in vi or vim to make sure that it is tab delimited
 
      anvi-import-misc-data layer-additional-data.txt \
                -p HaloEndo/HaloEndo-PAN.db \
                --target-data-table layers
 
-### 9. Gen Enriched Functions:
-          You can choose whichever category, in my experience for this dataset, the categories all produced the same results
+### 9. Gen Enriched Functions
+You can choose whichever category, in my experience for this dataset, the categories all produced the same results
 
           anvi-get-enriched-functions-per-pan-group -p HaloEndo/HaloEndo-PAN.db \
                                                     -g HaloEndo-GENOMES.db \
@@ -133,19 +133,19 @@ Open up **GoogleChrome** and go to **http://localhost:8080** to see your results
                                                     --functional-occurrence-table-output HaloEndo-functions-occurrence-genus.txt
 
 ### 10. Clean up the functional occurence table:
-     YOU HAVE TO MANUALY ADD TABS after ^[:alnum:], s/^, and /name. I made this a script and checked with vi before running
+**YOU HAVE TO MANUALLY ADD TABS** after ^[:alnum:], s/^, and /name. I used this a script and checked with vi before running
           sed "s/[^[:alnum:]  _]/_/g" HaloEndo-functions-occurrence-genus.txt | \
           tr -s \_ _ | \
           sed 's/^  /name     /' \
           > HaloEndo-functions-occurrence-fixed-a-little.txt
 
-     Cut down on repeat names and merge some instances
+Cut down on repeat names and merge some instances
 
           cut -f 1 HaloEndo-functions-occurrence-fixed-a-little.txt | sort | uniq -d
           wget https://gist.githubusercontent.com/ShaiberAlon/aff0b2493637a370c7d52e1a5aacecea/raw/7e2647fa391bd55617cd4d7685c0056600ec4eae/fix_functional_occurrence_table.py
           ./fix_functional_occurrence_table.py HaloEndo-functions-occurrence-fixed-a-little.txt HaloEndo-functions-occurrence-fixed.txt
 
-### 11. Create Trees for the Interface:
+### 11. Create Trees for the Interface
 
           anvi-matrix-to-newick HaloEndo-functions-occurrence-fixed.txt \
                            -o HaloEndo-functions-tree.txt
@@ -154,7 +154,8 @@ Open up **GoogleChrome** and go to **http://localhost:8080** to see your results
                            -o HaloEndo-functions-layers-tree.txt \
                            --transpose
 
-### 12. Create a dry-run of the Database:
+### 12. Create a dry-run of the Database
+
           anvi-interactive -p HaloEndo-functions-manual-profile.db \
                       --tree HaloEndo-functions-tree.txt \
                       -d HaloEndo-functions-occurrence-fixed.txt \
@@ -172,19 +173,20 @@ Open up **GoogleChrome** and go to **http://localhost:8080** to see your results
                                 -t layer_orders \
                                 --just-do-it
 
-          Import Information from Previous PAN.db
+Import Information from Previous PAN.db
+
                anvi-export-misc-data -p HaloEndo/HaloEndo-PAN.db \
                     -t layers \
                     -o HaloEndo-layer-additional-data.txt
 
-          Add that data to the manual Database
+Add that data to the manual Database
+
                     anvi-import-misc-data HaloEndo-layer-additional-data.txt \
                       -p HaloEndo-functions-manual-profile.db \
                       -t layers
 
 
-### 14. Create the Visual (HAVENT TRIED YET BUT THE FILES ARE IN ORDER)
-CANNOT VIEW VISUAL ON HiperGator
+### 14. Create the Visual
 
      anvi-interactive -p HaloEndo-functions-manual-profile.db \
                -t HaloEndo-functions-tree.txt \
