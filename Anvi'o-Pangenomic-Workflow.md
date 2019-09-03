@@ -134,6 +134,7 @@ You can choose whichever category, in my experience for this dataset, the catego
 
 ### 10. Clean up the functional occurence table:
 **YOU HAVE TO MANUALLY ADD TABS** after ^[:alnum:], s/^, and /name. I used this a script and checked with vi before running
+
           sed "s/[^[:alnum:]  _]/_/g" HaloEndo-functions-occurrence-genus.txt | \
           tr -s \_ _ | \
           sed 's/^  /name     /' \
