@@ -1,4 +1,4 @@
-You can run this code directly on the command line or segment them into bash scripts to submit to SLURM. This [folder](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/tree/master/Anvio) contains versions of all of the batch files. Just make sure to **CHANGE MAIL-USER** to your email. 
+You can run this code directly on the command line or segment them into bash scripts to submit to SLURM. 
 
 ### General Steps
 - Reformat Fasta Files
@@ -25,7 +25,7 @@ When you want to **CLOSE OUT OF DOCKER**  first press `ctrl+c` to kill the anvio
 
 ### 1. Reformat Fasta Files
 
-Load Anvio and run. You can use this [SLURM script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/reformatFasta.sh) if you want. I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
+Load Anvio and run. I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
 
           module load anvio
           for i in *.fa
@@ -37,7 +37,7 @@ Load Anvio and run. You can use this [SLURM script](https://github.com/meyermicr
 
 ### 2. Generate Gene Calls with Prokka
 
-Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way you can close your terminal if you need and the script will keep running. I have a downloadable file is [here](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/prokka_for_anvio.sh) just make sure **change the mail-user** email to your email.
+Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way you can close your terminal if you need and the script will keep running. 
 
           mkdir prok_docs
           module load prokka
@@ -67,7 +67,7 @@ First you need to download the gff_parser tool from github.
           pip install gffutils
           pip install argparse
 
-Now we can run this code. This is the SLURM [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/parse_gff.sh).
+Now we can run this code.
  
           module python
           for i in `ls *.gff | awk -F "/" '{print $1}' | sed "s/.gff//g"`
@@ -78,7 +78,7 @@ Now we can run this code. This is the SLURM [script](https://github.com/meyermic
 There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gff file. Store them the folder with the reformatted Files.
 
 ### 4. Generate Contigs Database
-This [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh) I would run this run as a SLURM job just because of how long it takes. Make sure to run it in the same folder with the _gene_calls, gene_annot, and .fa files. If done correctly this should output a .db file for every .fa file.
+This is one that I do suggest running as a SLURM job just because of how long it takes. Make sure to run it in the same folder with the _gene_calls, gene_annot, and .fa files. If done correctly this should output a .db file for every .fa file.
 
      module load anvio
      for i in `ls *.fa | awk -F "/" '{print $1}' | sed "s/.fa//g"`
@@ -90,14 +90,14 @@ This [script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/maste
 
 ### 5. Generate Genome Database
 
-You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes.txt](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt). Make sure you have this in the same folder as all of your .db files. Here is the [batch script](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generateContigsDB.sh).
+You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes.txt](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt). Make sure you have this in the same folder as all of your .db files.
 
           module load anvio
           anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfProject_-GENOMES.db
 
 ### 6. Run Pangenome Analysis
 
-Now we can run the Pangenomic analysis on our Genome database. [This](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/generatePANanalysis.sh) should be run in the same directory as your _inputNameOfProject_-GENOMES.db
+Now we can run the Pangenomic analysis on our Genome database. This should be run in the same directory as your __-GENOMES.db
 
           anvi-pan-genome -g _inputNameOfProject_-GENOMES.db -n _inputNameOfProject_
 
@@ -123,7 +123,7 @@ Take a look at layer-additional-data.txt in vi or vim to make sure that it is ta
                --target-data-table layers
 
 ### 9. Gen Enriched Functions
-You can choose whichever category, in my experience for this dataset, the categories all produced the same results
+You can choose whichever category you want.
 
           anvi-get-enriched-functions-per-pan-group -p HaloEndo/HaloEndo-PAN.db \
                                                     -g HaloEndo-GENOMES.db \
