@@ -1,4 +1,5 @@
 ### [Resources Home](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
+### [Lab Meetings](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Lab-Meetings)
 ### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
 ### [Projects & Data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
 
