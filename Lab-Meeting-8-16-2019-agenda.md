@@ -4,6 +4,7 @@ August 16, 2019
 11:00 AM	Meet with 3 new lab members: DeVante, Jessica, Rachel
 
 Checklist of details to complete asap
+
 •	Get your UFID photo id card
 •	Get a parking decal
 •	Let me know your UFID number to get Genetics Institute (UFGI) door access via your card (RH)
