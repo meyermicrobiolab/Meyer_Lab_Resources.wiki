@@ -3,13 +3,16 @@
 * [Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 
 ### Nursery Acropora
-* [TBA]() 
+* [Project Code - IN DEVELOPMENT](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
+
 ### Black Band Disease
-* [TBA]()
-* [Comparative Metagenomics/Microbiome Shifts/looekeyolide Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
-* [Metatranscript Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
-* [BBD in Siderastrea NO LINK]()
+* [Data - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
+* [Paper - Microbiome shifts paper](https://www.nature.com/articles/ismej2015184)
+* [Paper - Comparative metagenomics paper](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
+* [Data - Metatranscriptomics paper](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
+* [Data - BBD in Siderastrea ---NOT YET DEPOSITED]()
+
 ### Comparative Genomics of Coral Epibionts
 * [TBA]()
 * [Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
