@@ -25,7 +25,7 @@ When you want to **CLOSE OUT OF DOCKER**  first press `ctrl+c` to kill the anvio
 
 ### 1. Reformat Fasta Files
 
-Load Anvio and run. I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
+I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
 
           module load anvio
           for i in *.fa
@@ -37,7 +37,7 @@ Load Anvio and run. I separated the old files out just for organizational purpos
 
 ### 2. Generate Gene Calls with Prokka
 
-Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way you can close your terminal if you need and the script will keep running. 
+Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way if your connection goes out, or you need to close your terminal, the program will keep running. 
 
           mkdir prok_docs
           module load prokka
@@ -78,6 +78,11 @@ Now we can run this code.
 There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gff file. Store them the folder with the reformatted Files.
 
 ### 4. Generate Contigs Database
+Something _optional_ you can do is to set-up the NCBI’s [Clusters of Orthologus Groups](https://www.ncbi.nlm.nih.gov/COG/) (COG) functions. 
+
+      mkdir COGS
+      anvi-setup-ncbi-cogs --cog-data-dir COGS #or whatever path to the COG files
+
 This is one that I do suggest running as a SLURM job just because of how long it takes. Make sure to run it in the same folder with the _gene_calls, gene_annot, and .fa files. If done correctly this should output a .db file for every .fa file.
 
      module load anvio
@@ -86,6 +91,7 @@ This is one that I do suggest running as a SLURM job just because of how long it
           anvi-gen-contigs-database -f "$i".fa -o "$i".db --external-gene-calls "$i"_gene_calls.txt -n "$i"
           anvi-import-functions -c "$i".db -i "$i"_gene_annot.txt
           anvi-run-hmms -c "$i".db
+          anvi-run-ncbi-cogs -c "$i".db --cog-data-dir COGS/ #Optional for if you setup the COGS
      done
 
 ### 5. Generate Genome Database
