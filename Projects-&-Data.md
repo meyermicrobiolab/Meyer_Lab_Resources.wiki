@@ -10,7 +10,8 @@
 * [Data - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Paper - Microbiome shifts paper](https://www.nature.com/articles/ismej2015184)
 * [Paper - Comparative metagenomics paper](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
-* [Data - Metatranscriptomics paper](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
+* [Paper - Looekeyolide](https://pubs.acs.org/doi/10.1021/acs.jnatprod.8b00804)
+* [Data - Metatranscriptomics paper ---NEED TO ADD FLORIDA SAMPLES](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
 * [Data - BBD in Siderastrea ---NOT YET DEPOSITED]()
 
 ### Comparative Genomics of Coral Epibionts
