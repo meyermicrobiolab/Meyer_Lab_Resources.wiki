@@ -99,7 +99,7 @@ This is one that I do suggest running as a SLURM job just because of how long it
 You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes.txt](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt). Make sure you have this in the same folder as all of your .db files.
 
           module load anvio
-          anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfProject_-GENOMES.db
+          anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfProject_-GENOMES.db --gene-caller Prodigal
 
 ### 6. Run Pangenome Analysis
 
@@ -117,7 +117,7 @@ Now we can display our results with
 
        anvi-display-pan -p _inputNameOfProject_-PAN.db -g _inputNameOfProject_-GENOMES.db
 
-Open up **GoogleChrome** and go to **http://localhost:8080** to see your results.
+Open up **GoogleChrome** and go to **http://localhost:8080** to see your results. When you're finished make sure you `Ctrl+c` to kill the server before closing the terminal or Docker.
 
 
 
