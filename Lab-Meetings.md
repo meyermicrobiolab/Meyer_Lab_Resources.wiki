@@ -18,8 +18,9 @@ Writing Science Chapters 5,6,7,8
 Writing Science Chapters 9,10,11,12
 
 
-### December lab meeting: 
-what date? JM unavailable on Friday 12/13
+### 12/20/2019
+Will everyone still be around?
+
 
 ### Spring lab meetings: 
 literature and methods reviews
