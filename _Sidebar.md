@@ -3,6 +3,9 @@
 ### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
 ### [Projects & Data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
 
+### Statistical resources (test explanations)
+* [GUSTME](https://mb3is.megx.net/gustame)
+
 ### General R-Resources
 * [swirl](https://swirlstats.com/students.html) (learn R)
 * [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
