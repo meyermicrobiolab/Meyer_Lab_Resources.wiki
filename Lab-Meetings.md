@@ -5,7 +5,7 @@
 
 ### 09/20/2019
 
-Lab safety, protocols check
+[Lab safety, Gator Tracs login](https://labcliq.com/home.cfm), protocols check
 
 Writing Science Chapters 2,3,4
 
