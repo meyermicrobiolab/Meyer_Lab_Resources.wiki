@@ -7,6 +7,8 @@
 
 [Lab safety, Gator Tracs login](https://labcliq.com/home.cfm), protocols check
 
+[Register for Florida Genetics Symposium](http://ufgi.ufl.edu/florida-genetics-symposium-2019/)
+
 Writing Science Chapters 2,3,4
 
 ### 10/18/2019
