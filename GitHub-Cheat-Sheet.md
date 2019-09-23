@@ -1,3 +1,7 @@
+### Highly recommended resource:
+[Happy Git and GitHub for the useR](https://happygitwithr.com/)
+
+
 ### Basic Git Commands
 For the most part, using git is an easy and quick way to optimize the development process. Usually making a repository and hosting it on GitHub follows only four steps:
 * Initialize the Repo
