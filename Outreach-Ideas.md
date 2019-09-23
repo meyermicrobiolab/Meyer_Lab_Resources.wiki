@@ -9,5 +9,7 @@ Opportunities to interact with school-age kids:
 Opportunities to interact with general public/adults:
 
 * Suds and Science
+* Guts and Glory Gainesville (Storytelling events - sometimes they do fieldwork fails, https://www.gutsandglorygnv.com/)
+* Talk Science with me/her - Sometimes they have this at breweries around Gainesville (https://talksciwme.wordpress.com)
 
 (Can Anya add here?)
