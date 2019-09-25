@@ -43,6 +43,9 @@
 * [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
 * [Anvi'o Pangenomic Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Anvi'o-Pangenomic-Workflow)
 
+### Molecular Lab Resources
+* [PCR Primer Design Concepts](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.965.1253&rep=rep1&type=pdf)
+
 ### General Professional and Personal Development Resources
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
