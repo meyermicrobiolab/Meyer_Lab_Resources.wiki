@@ -6,6 +6,7 @@
 
 ### Statistical resources (test explanations)
 * [GUSTME](https://mb3is.megx.net/gustame)
+* [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536)
 
 ### General R-Resources
 * [swirl](https://swirlstats.com/students.html) (learn R)
