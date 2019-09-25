@@ -1,6 +1,7 @@
 ### [Resources Home](https://github.com/meyermicrobiolab/Lab-Resources/wiki)
 ### [Lab Meetings](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Lab-Meetings)
 ### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
+### [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
 ### [Projects & Data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
 
 ### Statistical resources (test explanations)
