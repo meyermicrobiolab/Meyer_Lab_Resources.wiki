@@ -10,3 +10,5 @@
 
 * [NSF GRFP example applications](https://www.dropbox.com/sh/ydk5jj8xy88yvnc/AAA8cq0RHzwmSVA5S9c9h10Pa?dl=0)
 
+### FUNDING FOR SCUBA EQUIPMENT
+[Handy article](https://dtmag.com/thelibrary/scuba-scholarships-internships-grants/) about scholarships related to SCUBA diving from a wide range of organizations.
