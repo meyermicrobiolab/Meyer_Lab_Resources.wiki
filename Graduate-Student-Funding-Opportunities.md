@@ -12,3 +12,7 @@
 
 ### FUNDING FOR SCUBA EQUIPMENT
 [Handy article](https://dtmag.com/thelibrary/scuba-scholarships-internships-grants/) about scholarships related to SCUBA diving from a wide range of organizations.
+
+### Knauss Marine Policy Fellowship
+This is a great program to consider immediately after your PhD. Very prestigious and pays well.
+[NOAA Knauss Fellowship](https://www.flseagrant.org/students/scholarships/knauss/)
