@@ -12,6 +12,7 @@
 Writing Science Chapters 2,3,4
 
 ### 10/18/2019
+Jessica will talk about the importance of lab notebooks in industry practices
 
 Writing Science Chapters 5,6,7,8
 
