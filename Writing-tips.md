@@ -25,3 +25,4 @@ Since you are going to start with the figures: [Ten Simple Rules for Better Figu
 
 [Why writing better will make you a better person](https://chroniclevitae.com/news/2207-why-writing-better-will-make-you-a-better-person?cid=VTEVPMSED1)
 
+[Novelist Cormac McCarthy's tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
