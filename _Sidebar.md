@@ -23,6 +23,8 @@
 * [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
+* [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics)
+
 
 ### 16S Community Composition Analysis Resources
 * [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
