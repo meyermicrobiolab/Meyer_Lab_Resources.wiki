@@ -22,8 +22,11 @@ Writing Science Chapters 9,10,11,12
 
 
 ### 12/20/2019
-Will everyone still be around?
 
+Writing Science Chapters 13-18 (end)
 
 ### Spring lab meetings: 
 literature and methods reviews
+
+suggestions for journal club:
+[Not all animals need a microbiome](https://academic.oup.com/femsle/article/366/10/fnz117/5499024)
