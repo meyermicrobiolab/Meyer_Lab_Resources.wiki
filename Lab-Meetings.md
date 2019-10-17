@@ -30,3 +30,5 @@ Writing Science Chapters 13-18 (end)
 suggestions for journal club:
 
 [Not all animals need a microbiome](https://academic.oup.com/femsle/article/366/10/fnz117/5499024)
+
+[Molecular techniques and their limitations shape our view of the holobiont](https://www.sciencedirect.com/science/article/pii/S0944200619300534?via%3Dihub)
