@@ -4,6 +4,9 @@
 ### [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
 ### [Projects & Data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
 
+### Graphics
+* [free science icons - IAN symbol libraries](https://ian.umces.edu/symbols/#_Overview)
+
 ### Statistical resources (test explanations)
 * [GUSTME](https://mb3is.megx.net/gustame)
 * [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536)
