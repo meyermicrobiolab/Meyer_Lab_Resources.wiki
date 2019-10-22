@@ -28,4 +28,4 @@ Since you are going to start with the figures: [Ten Simple Rules for Better Figu
 [Novelist Cormac McCarthy's tips on how to write a great science paper](https://www.nature.com/articles/d41586-019-02918-5)
 
 [Schimel in a Sheet](https://schimelwritingscience.wordpress.com/2016/10/25/writing-science-in-one-page-a-guest-blog-by-amy-burgin/)
-(ie., a quick reference to what _Writing Science_ teaches you)
+(ie., a quick reference to what _Writing Science_ teaches you; link to pdf at the top of the page)
