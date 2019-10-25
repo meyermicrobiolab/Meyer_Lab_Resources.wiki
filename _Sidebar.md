@@ -18,6 +18,7 @@
 * [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) (book - making the best figures)
 * [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
+* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
 * [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) (for multi-panel ggplot2 figures)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 * [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
