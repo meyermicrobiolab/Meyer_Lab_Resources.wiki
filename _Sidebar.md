@@ -42,6 +42,7 @@
 
 ### Genomics/Metagenomics Resources
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+* [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
 * [MiGA online](http://microbial-genomes.org/) (id and check completeness of MAGs)
 * [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
 * [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
