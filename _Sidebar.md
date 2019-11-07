@@ -51,6 +51,8 @@
 * [anvi'o metagenomics tutorial](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
 * [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
 * [Anvi'o Pangenomic Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Anvi'o-Pangenomic-Workflow)
+* [BioBakery - Huttenhower lab](https://bitbucket.org/biobakery/biobakery/wiki/Home)
+
 
 ### Molecular Lab Resources
 * [PCR Primer Design Concepts](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.965.1253&rep=rep1&type=pdf)
