@@ -17,3 +17,23 @@
 This is a great program to consider immediately after your PhD. Very prestigious and pays well for a one-year stint in DC, helping lawmakers use science in their decision-making.
 
 [NOAA Knauss Fellowship](https://www.flseagrant.org/students/scholarships/knauss/)
+
+### DOE Computational Science Graduate Fellowship
+This one pays a stipend and tuition/fees
+[Link to Fellowship](https://www.krellinst.org/csgf/about-doe-csgf)
+
+### DoD SMART Scholarship
+This one pays a stipend and tuition/fees. You do have to work for the DoD after graduation for 1.5 years
+[Link to Scholarship](https://smartscholarshipprod.service-now.com/smart?id=smart_index)
+
+### Ford Foundation Fellowship
+There are both PhD and Post Doc fellowships available
+[Link to Fellowship](https://sites.nationalacademies.org/pga/fordfellowships/)
+
+### Lewis and Clark Fund for Exploration and Field Research in Astrobiology
+This is a research scholarship of $5k
+[Link](https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research-astrobiology)
+
+### Graduate Research & Training Scholarship Program
+This is a 1 year fellowship that pays a stipend and tuition
+[Link](https://www.noaa.gov/office-education/epp-msi/grtsp)
