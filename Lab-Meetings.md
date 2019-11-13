@@ -18,6 +18,7 @@ Writing Science Chapters 5,6,7,8
 
 ### 11/15/2019
 Minor lab notes: EtBr, gloves, lab computer
+
 updates on wiki: [funding for grad students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
 
 
