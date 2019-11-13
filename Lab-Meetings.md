@@ -19,6 +19,8 @@ Writing Science Chapters 5,6,7,8
 ### 11/15/2019
 Minor lab notes: EtBr, gloves, lab computer
 
+End of year goal: finish IDPs, plans for 2020
+
 updates on wiki: [funding for grad students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
 
 
