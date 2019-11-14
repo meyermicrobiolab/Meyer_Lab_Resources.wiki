@@ -37,3 +37,7 @@ This is a research scholarship of $5k
 ### Graduate Research & Training Scholarship Program
 This is a 1 year fellowship that pays a stipend and tuition
 [Link](https://www.noaa.gov/office-education/epp-msi/grtsp)
+
+### Nancy Foster Scholarship
+NOAA scholarship for women pursuing PhD in marine science 
+[Nancy Foster](https://fosterscholars.noaa.gov/)
