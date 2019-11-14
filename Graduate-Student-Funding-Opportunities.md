@@ -40,4 +40,4 @@ This is a 1 year fellowship that pays a stipend and tuition
 
 ### Nancy Foster Scholarship
 NOAA scholarship for women pursuing PhD in marine science 
-[Nancy Foster](https://fosterscholars.noaa.gov/)
+[Link](https://fosterscholars.noaa.gov/)
