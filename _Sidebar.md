@@ -29,6 +29,8 @@
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics)
+* [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
+
 
 
 ### 16S Community Composition Analysis Resources
