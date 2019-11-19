@@ -34,6 +34,7 @@
 
 
 ### 16S Community Composition Analysis Resources
+*[Start here with Amplicons](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-to-get-started-with-Amplicon-Analysis)
 * [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
 * [DADA2 Tutorial](https://benjjneb.github.io/dada2/tutorial.html)
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
