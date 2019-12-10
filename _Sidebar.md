@@ -3,6 +3,7 @@
 ### [Lab Expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations)
 ### [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
 ### [Projects & Data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
+### [Upcoming Conferences](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Upcoming-Conferences)
 
 ### Graphics
 * [free science icons - IAN symbol libraries](https://ian.umces.edu/symbols/#_Overview)
