@@ -7,7 +7,8 @@
 
 ### merge files, can be any number of input files
 cat file1 file2 > newfile 
-cat *_R1_*.fastq.gz > Halo_R1.fastq.gz
+
+cat *_R1.fastq.gz > Halo_R1.fastq.gz
 
 ### split files based on number of lines (use multiples of 4 for .fastq files) or by size
 split -l [# of lines] file
