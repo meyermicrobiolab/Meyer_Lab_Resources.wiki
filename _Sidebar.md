@@ -43,6 +43,7 @@
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
+* [QIIME 2](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
 
 ### Genomics/Metagenomics Resources
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
