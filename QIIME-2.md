@@ -5,7 +5,7 @@ The purpose of this tutorial is to show how to use QIIME 2 to perform ANCOM anal
 ## Steps
 1. Format the Data
 2. Convert OTU to BIOM file
-3. Import into QIIME2
+3. Load into QIIME2
 4. Run ANCOM
 5. Join with Taxon Table 
 
@@ -32,14 +32,39 @@ module list ##This shows what modules you have loaded
 module unload python
 module unload biom
 module load qiime2
-```
 
 qiime tools import \
 --input-path yourfile.biom \
 --type 'FeatureTable[Frequency]' \
 --source-format BIOMV210Format \
 --output-path your-feature-table.qza
+```
 
-## 
+## Transpose the Table
 
+If you look at the two files you will see that this needs to be done. 
+
+```
+qiime feature-table transpose --i-table your-feature-table.qza \
+        --o-transposed-feature-table your-feature-table-transposed.qza
+```
+ANCOM requires a QIIME artifact of type Composition. We 
+
+```
+qiime composition add-pseudocount \
+  --i-table your-feature-table-transposed.qza \
+  --o-composition-table comp-feature-table.qza
+```
+
+## Run ANCOM
+Running this QIIME plugin can be very time costly.This is why I would recommend using the Hiper Gator and submitting it as a SLURM script. This will require your metadta file, and your area of interest. It returns a .qzv or QIIME Visualization type file. 
+
+```
+qiime composition ancom \
+  --i-table comp-feature-table.qza \
+  --m-metadata-file metadata.txt \
+  --m-metadata-column your-column \
+  --o-visualization your-ancom-viz.qzv
+```
+ 
 
