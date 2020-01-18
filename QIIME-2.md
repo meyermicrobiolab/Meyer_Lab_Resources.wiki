@@ -66,5 +66,44 @@ qiime composition ancom \
   --m-metadata-column your-column \
   --o-visualization your-ancom-viz.qzv
 ```
- 
+
+## Visualiaing your Results
+This [link](https://view.qiime2.org/) will take you to a online viewer for QIIME artifacts and visualizations. If your ANCOM results were meaningful your page should looks something like this.
+
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/ancom_viz_example.PNG)
+
+We can save our image by saving it as a .svg file. 
+If we scroll down we can see the ANCOM Results and the Percentile Abundances of Features by Group. We can download both of these text files from the page for later use.
+
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/ancom_get_text_files.png)
+
+## Combining Results and Taxonomy
+
+So the ANCOM results and the Percentiles of Abundances don't include any taxonomic information about the OTUs present in the files. We can make these result files more meaningful by joining these two tables together separately with our `taxon_table.txt` that we got from DADA2 in R.
+
+Lets start with the Percentile Abundances. We will be using the Join Command which requires our files to be sorted before we begin, and implies that we will be saving our results into a new file. We can start by making that new file and adding the column names that we need. We can do that by 
+```
+head -n2 percent-abundances.tsv > percent-abundances-w-tax.tsv
+head -n1 taxa-table.txt >> percencent-abundances-w-tax.tsv
+``` 
+Now go into a text editor remove the new line so that the taxonomy headers are now on the same line as the group headers and add a tab. Now repeat this process for the Ancom statistic.
+```
+head -n1 ancom.tsv > ancom-w-tax.tsv
+head -n1 taxa-table.txt >> ancom-w-tax.tsv
+```
+Then go in and remove the extra line so that the taxonomic group is on the same line as the ANCOM columns. For an example your ancom-w-tax file should look something like this {INSERT PCITURE}
+
+Now that we have our column names taken care of we need to delete them from the original files. this is becaue in order to `join` the files through the command line we need to `sort` the files first and when those column names get rearranged they could throw some odd errors. You can do this easily by opening the file in vim and **without going into insert mode** press `dd` on the line you wish to delete. Now we are ready to join our files together. 
+Start with the abundance first
+``` 
+join percent-abundance.tsv taxon-table.txt -t $'\t' >> percent-abundance-with-tax.tsv
+```
+To add the taxonomic information to the ANCOM statistics we need to sort the data first.
+```
+sort ancom.sh > ancom-sorted.tsv
+sort taxa-table.txt > taxa-table-sorted.txt
+join ancom-sorted.tsv taxa-table-sorted.txt -t $'\t' >> ancom-w-tax.tsv
+```
+IDEA 
+ADD TAXONOMY FIRST AND THEN PUSH THE COLUMNS BEFORE THE CLASSIFICATION
 
