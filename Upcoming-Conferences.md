@@ -5,6 +5,8 @@ Every year:
 * **[ASM Florida Branch](https://www.flasm.org/)** (small meeting, students get talks, generally in October)
 * there are also a variety of ASM meetings on more specialized topics
 * **[Gordon Research Conferences](https://www.grc.org/)** (variety of topics like symbiosis, microbial ecology, etc; intimate meeting - lots of interactions between students and big wigs; lots of interactive discussions)
+* **[Benthic Ecology Meeting](https://www.bemsociety.org/)**
+
 
 International Meetings:
 
@@ -17,4 +19,5 @@ National Meetings:
 * **[Conference on Beneficial Microbes](https://uwmadison.eventsair.com/2020-beneficial-microbes-conference/)**; July 16-20, 2020, Madison, WI
 
 Others:
-Reef Futures Conference (Coral restoration focus); May 17-21,2021, Key Largo, FL
+
+* Reef Futures Conference (Coral restoration focus); May 17-21,2021, Key Largo, FL
