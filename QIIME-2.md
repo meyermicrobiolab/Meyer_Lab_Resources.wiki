@@ -1,6 +1,6 @@
 
 ## Intro
-The purpose of this tutorial is to show how to use QIIME 2 to perform ANCOM analysis on files generated through when following the DADA2 pipeline in R. Specifically using an OTU table, a Taxon table, and a metadata file. This tutorial uses QIIME2 and BIOMV2.5. While you can install these programs locally, I suggest doing this on the Hiper-Gator,espcailly QIIME because the ANCOM module takes a long time to run.
+The purpose of this tutorial is to show how to use QIIME 2 to perform ANCOM analysis on files generated through when following the DADA2 pipeline in R. Specifically using an OTU table, a Taxon table, and a metadata file. This tutorial uses QIIME2. While you can install QIIME locally, I suggest doing this on the Hiper-Gator because the ANCOM module takes a long time to run.
 
 ## Steps
 1. Format the Data
@@ -19,24 +19,19 @@ Repeat for the Taxon Table.
 
 ## Create a BIOM File from the OTU Table
 
-Since we are doing this in the Hiper-Gator we can simply load the BIOM module to accomplish this task
+Since we are doing this in the Hiper-Gator we can simply load the QIIME module
 ```
-module load biom
+module load qiime2
 biom convert -i yourtable.txt -o table.from_txt_hdf5.biom --table-type="OTU table" --to-hdf5
 ```
 
 ## Load into QIIME
 If you are using the HiPer Gator, before we load the QIIME2 module we need to **REMOVE THE BIOM AND PYTHON MODULES** otherwise we will get some strange error messages. 
 ```
-module list ##This shows what modules you have loaded
-module unload python
-module unload biom
-module load qiime2
-
 qiime tools import \
 --input-path yourfile.biom \
 --type 'FeatureTable[Frequency]' \
---source-format BIOMV210Format \
+--input-format BIOMV210Format \
 --output-path your-feature-table.qza
 ```
 
