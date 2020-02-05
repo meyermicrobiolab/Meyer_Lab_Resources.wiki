@@ -3,6 +3,8 @@
 * STEM students can receive $5,000 toward international travel for research
 * [UF Research Abroad for Doctoral Students (RAD) information page](https://internationalcenter.ufl.edu/faculty-engagement/international-research/funding-opportunities/research-abroad-doctoral-students)
 
+### [NSF Doctoral Dissertation Research Improvement Grant](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505709) 
+"The Doctoral Dissertation Research Improvement Grants funding opportunity is designed to improve the quality of dissertation research. DDRIG awards provide funds for items not normally available through the student's university such as enabling doctoral students to undertake significant data-gathering projects and to conduct field research in settings away from their campus. DDRIGs do not provide cost-of-living or other stipends or tuition. Outstanding DDRIG proposals specify how the knowledge to be created advances science of science." **great source of funds to support international field research**
 
 ### NSF Graduate Research Fellowship Program
 
