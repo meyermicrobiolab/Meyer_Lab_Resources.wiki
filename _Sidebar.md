@@ -7,6 +7,7 @@
 
 ### Graphics
 * [free science icons - IAN symbol libraries](https://ian.umces.edu/symbols/#_Overview)
+* [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 
 ### Statistical resources (test explanations)
 * [GUSTME](https://mb3is.megx.net/gustame)
