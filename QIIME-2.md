@@ -26,7 +26,7 @@ biom convert -i yourtable.txt -o table.from_txt_hdf5.biom --table-type="OTU tabl
 ```
 
 ## Load into QIIME
-If you are using the HiPer Gator, before we load the QIIME2 module we need to **REMOVE THE BIOM AND PYTHON MODULES** otherwise we will get some strange error messages. 
+
 ```
 qiime tools import \
 --input-path yourfile.biom \
