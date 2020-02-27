@@ -1,6 +1,8 @@
 
 ## Intro
-The purpose of this tutorial is to show how to use QIIME 2 to perform ANCOM analysis on files generated through when following the DADA2 pipeline in R. Specifically using an OTU table, a Taxon table, and a metadata file. This tutorial uses QIIME2. While you can install QIIME locally, I suggest doing this on the Hiper-Gator because the ANCOM module takes a long time to run.
+The purpose of this tutorial is to show how to use QIIME 2 to perform ANCOM analysis on files (OTU table, Taxon table, and a metadata file) generated through the DADA2 pipeline in R. While you can install QIIME locally, I suggest doing this on the Hiper-Gator because the ANCOM module takes a long time to run.
+
+[ANCOM plugin in QIIME](https://docs.qiime2.org/2019.10/plugins/available/composition/ancom/)
 
 ## Steps
 1. Format the Data
