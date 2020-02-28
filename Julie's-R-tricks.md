@@ -55,3 +55,16 @@ dev.off()
 
 
 
+
+**How do I change names of samples within a matrix?**
+
+For example, dada2 doesn't like amplicon library sample names with capital "R" in them (because it is parsing sequencing reads R1 and R2). However, I really want to use "R" in my sample names after they are in an otu matrix. In the example below "df" is my dataframe/matrix, "Sample" is the column name, and I want to replace the "D" in all sample names in that column with "R" instead.
+
+```R
+df$Sample<-sub("D","R",df$Sample)
+```
+
+**How do I change the names of my columns in an R matrix?**
+```R
+names(df)<-sub("old_column_name","new_column_name",names(df))
+```
