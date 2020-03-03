@@ -20,7 +20,7 @@
 * [Data - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Data - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
 * [Data - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
-* [Data - Blake's isolates NEED LINK]()
+* [Data - Blake's isolates ---NOT YET DEPOSITED]()
 
 ### Cyanobacterial Genomes
 * [Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
