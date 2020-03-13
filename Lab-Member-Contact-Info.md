@@ -1,9 +1,9 @@
-Please Add your Name, Phone Number, and Address to the list below.
+Please Add your Name, Phone Number, and Address to the list below. (If you don't want to share address, that is ok).
 
 ### Julie Meyer
 Phone: 302-559-6908
 
-Address:
+Address: 2050 NW 76th Pl, Gainesville, FL 32609
 
 ### Jessica Tittl
 Phone: 440-552-1524
