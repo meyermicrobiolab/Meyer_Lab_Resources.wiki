@@ -2,46 +2,35 @@ Please Add your Name, Phone Number, and Address to the list below.
 
 ### Julie Meyer
 Phone: 302-559-6908
+
 Address:
 
+### Jessica Tittl
+Phone: 440-552-1524
 
-* Jessica Tittl
+Address: 12764 SW 52nd St, Lake Butler, FL, 32054
 
-* Phone: 440-552-1524
+### Anya Brown
+Phone: 914-319-3498
 
-* Address: 12764 SW 52nd St, Lake Butler, FL, 32054
+Address:
 
+### Rachel Howard
+Phone: 607-972-1028
 
-* Anya Brown
+Address:
 
-* Phone: 914-319-3498
+### DeVante Dawson
+Phone:
 
-* Address:
+Address:
 
+### Aaron Rosenfeld
+Phone:
 
-* Rachel Howard
+Address:
 
-* Phone: 607-972-1028
+### Stephanie Miller
+Phone:
 
-* Address:
-
-
-* DeVante Dawson
-
-* Phone:
-
-* Address:
-
-
-* Aaron Rosenfeld
-
-* Phone:
-
-* Address:
-
-
-* Stephanie Miller
-
-* Phone:
-
-* Address:
+Address:
