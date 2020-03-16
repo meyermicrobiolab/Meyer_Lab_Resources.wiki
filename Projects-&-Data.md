@@ -13,14 +13,14 @@
 * [Paper - Comparative metagenomics](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
 * [Paper - Looekeyolide biosynthesis](https://pubs.acs.org/doi/10.1021/acs.jnatprod.8b00804)
 * [Data - Metatranscriptomics paper ---NEED TO ADD FLORIDA SAMPLES](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
-* [Data - BBD in Siderastrea ---Amplicons and metagenomes: NOT YET DEPOSITED]()
+* Data - BBD in Siderastrea ---Amplicons and metagenomes: NOT YET DEPOSITED
 
 ### Comparative Genomics of Coral Epibionts
 * [Paper - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
 * [Data - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Data - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
 * [Data - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
-* [Data - Blake's isolates ---NOT YET DEPOSITED]()
+* Data - Blake's isolates ---NOT YET DEPOSITED
 
 ### Cyanobacterial Genomes
 * [Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
@@ -35,5 +35,5 @@
 
 ### STA Amplicons
 * [Data - STA amplicons](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA526496)
-* [Data - STA metagenomes ---NOT YET DEPOSITED](spaceholder)
+* Data - STA metagenomes ---NOT YET DEPOSITED
 
