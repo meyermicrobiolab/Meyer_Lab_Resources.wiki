@@ -3,6 +3,7 @@
 | [GUSTME](https://mb3is.megx.net/gustame)  | [IAN symbol library](https://ian.umces.edu/symbols/#_Overview)   |  [PCR Primer Design Concepts](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.965.1253&rep=rep1&type=pdf)  |
 |  [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536) |  [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/) |   |
 |  [Common stats mistakes to watch out for](https://elifesciences.org/articles/48175) |   |   |
+|  [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table) |   |   |
 
 
 | Genomic/MetaGenomic  | 16s Computation   |  R Resources |
