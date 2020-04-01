@@ -1,7 +1,7 @@
 You can run this code directly on the command line or segment them into bash scripts to submit to SLURM.
 
 ### General Steps
-- [Reformat Fasta Files](#1.-reformat-fasta-files)
+- [Reformat Fasta Files](#reformat-fasta-files)
 - [Generate Prokka Gene Calls](32.-generate-gene-calls-with-prokka)
 - [Parse .gff files]()
 - [Generate contigs Database (with external gene calls and important functions)]()
@@ -23,7 +23,7 @@ If you are running Anvio on docker this will get you to the docker environment
 
 When you want to **CLOSE OUT OF DOCKER**  first press `ctrl+c` to kill the anvio server that is listening on port 8080.**THEN** you can logout of the docker environment by pressing `ctrl+d`. Failure to do so will require you to restart Docker entirely, or find a way to kill the process on port 8080.
 
-### 1. Reformat Fasta Files
+### Reformat Fasta Files
 
 I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
 
