@@ -1,3 +1,7 @@
+### Skip to:
+[Removing Samples][#removing-samples]
+[Filtering out Low-Abundance](#filtering-out-low-abundance)
+
 ### Removing samples
 #### IF you need to remove samples, do that first, then filter out low abundance OTUs
 
@@ -9,13 +13,13 @@
     ```
 * Remove samples by sample names ( != means exclude; you could use == for keep samples matching, but you can only have one thing to match)
   * ``` R
-        ps2 = subset_samples(ps, sample_names(ps) != "F10" & sample_names(ps) != "G2" & sample_names(ps) != "J10" & 
+        ps2 = subset_samples(ps, sample_names(ps) != "F10" & sample_names(ps) != "G2" & sample_names(ps) != "J10" &
         sample_names(ps) != "K3" & sample_names(ps) != "K8" & sample_names(ps) != "K4")
         nsamples(ps2)
     ```
 
 * If you want to keep MULTIPLE SAMPLES, separate with "or" (|) instead of "and" (&)
-  * ``` R 
+  * ``` R
         ps10raG = subset_samples(ps10ra, Coral == "MC2" | Coral == "OF2")
     ```
 
@@ -48,9 +52,9 @@
         ntaxa(ps10)
     ```
 
-* Filter out taxa with mean read count across all samples >5 
+* Filter out taxa with mean read count across all samples >5
   * ``` R
-        ps5<-filter_taxa(ps, function(x) mean(x) >5, TRUE) 
+        ps5<-filter_taxa(ps, function(x) mean(x) >5, TRUE)
         ntaxa(ps5)
         get_taxa_unique(ps5, "Phylum")
         get_taxa_unique(ps5, "Order")

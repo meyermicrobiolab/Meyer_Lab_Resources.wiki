@@ -8,7 +8,7 @@ If you are running Anvio on docker this will get you to the docker environment
 
 When you want to **CLOSE OUT OF DOCKER**  first press `ctrl+c` to kill the anvio server that is listening on port 8080.**THEN** you can logout of the docker environment by pressing `ctrl+d`. Failure to do so will require you to restart Docker entirely, or find a way to kill the process on port 8080.
 
-### Step 1: Reformat Fasta Files
+### Reformat Fasta Files
 
 I separated the old files out just for organizational purposes but you can reorganize how you see fit.  
 
