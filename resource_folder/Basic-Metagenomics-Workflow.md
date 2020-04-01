@@ -1,3 +1,9 @@
+## Steps
+1. [Quality Control](#step-1-is-always-quality-control)
+2. [Assembly](#step-2-assembly)
+3. [Pull genomes (MAGS) out of assembled metagenomes](#step-3-pull-genomes-out-of-assembled-metagenomes)
+4. [Next Steps](#next-steps)
+
 # Step 1 is always Quality Control
 We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
 
@@ -149,7 +155,7 @@ module load quast
 quast.py -o quast_Syringodium_secondary_contigs Syringodium_secondary_contigs.fasta
 ```
 
-# Step 3 Pull genomes (MAGs) out of assembled metagenomes
+# Step 3 Pull genomes out of assembled metagenomes
 There are many ways to analyze metagenomic data, but the most likely first thing you will want to do with the assemblies is pull out MAGs. This will complement analysis of assembled metagenomes. Hopefully you will get a few high quality MAGs for each metagenome, from the most dominant organisms in your sample.
 
 ### Sample script for using MetaBAT to bin MAGs from metagenomes.
