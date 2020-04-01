@@ -1,5 +1,7 @@
+[Home > Resources](#home)
+
 ### Resources
-* [Statics](#statistics)
+* [Statistics](#statistics)
 * [Graphics](#graphics)
 * [Molecular Lab](#molecular-lab)
 * [Genomic and Metagenomic](#genomic/metagenomc)
