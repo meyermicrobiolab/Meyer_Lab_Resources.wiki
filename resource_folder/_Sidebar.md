@@ -1,4 +1,4 @@
-[Home > Resources](#home)
+[Home](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki)
 
 ### Resources
 * [Statistics](#statistics)
