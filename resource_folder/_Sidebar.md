@@ -1,8 +1,8 @@
 [Home](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki)
 
-### Resources
-* [Statistics](#statistics)
-* [Graphics](#graphics)
+### [Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Resources)
+* [Statistics](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Resources#statistics)
+* [Graphics](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Resources#graphics)
 * [Molecular Lab](#molecular-lab)
 * [Genomic and Metagenomic](#genomic/metagenomc)
 * [16S Computation](#16s-computation)
