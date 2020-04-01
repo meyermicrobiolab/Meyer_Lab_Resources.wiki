@@ -1,12 +1,12 @@
-You can run this code directly on the command line or segment them into bash scripts to submit to SLURM. 
+You can run this code directly on the command line or segment them into bash scripts to submit to SLURM.
 
 ### General Steps
-- Reformat Fasta Files
-- Generate Prokka Gene Calls
-- Parse .gff files
-- Generate contigs Database (with external gene calls and important functions)
-- Create Genomes Storage Database
-- Generate Pangenome Database
+- [Reformat Fasta Files](#1.-reformat-fasta-files)
+- [Generate Prokka Gene Calls](32.-generate-gene-calls-with-prokka)
+- [Parse .gff files]()
+- [Generate contigs Database (with external gene calls and important functions)]()
+- [Create Genomes Storage Database]()
+- [Generate Pangenome Database]()
 
 ### Additional Steps for adding Functions to Pan' database
 - Layer Additional Data in Pangenome
@@ -37,7 +37,7 @@ I separated the old files out just for organizational purposes but you can reorg
 
 ### 2. Generate Gene Calls with Prokka
 
-Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way if your connection goes out, or you need to close your terminal, the program will keep running. 
+Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way if your connection goes out, or you need to close your terminal, the program will keep running.
 
           mkdir prok_docs
           module load prokka
@@ -55,7 +55,7 @@ Separate and organize the files so that you have the reformatted .fa and .gff fi
           mv r_*.fa reform_fa_gff
           cd reform_fa_gff
 
-       
+
 ### 3. Parse gff files using gff_parser.py to get gene annotations and gene calls
 
 First you need to download the gff_parser tool from github.
@@ -68,7 +68,7 @@ First you need to download the gff_parser tool from github.
           pip install argparse
 
 Now we can run this code.
- 
+
           module python
           for i in `ls *.gff | awk -F "/" '{print $1}' | sed "s/.gff//g"`
           do
@@ -78,7 +78,7 @@ Now we can run this code.
 There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gff file. Store them the folder with the reformatted Files.
 
 ### 4. Generate Contigs Database
-Something _optional_ you can do is to set-up the NCBI’s [Clusters of Orthologus Groups](https://www.ncbi.nlm.nih.gov/COG/) (COG) functions. 
+Something _optional_ you can do is to set-up the NCBI’s [Clusters of Orthologus Groups](https://www.ncbi.nlm.nih.gov/COG/) (COG) functions.
 
       mkdir COGS
       anvi-setup-ncbi-cogs --cog-data-dir COGS #or whatever path to the COG files
@@ -110,10 +110,10 @@ Now we can run the Pangenomic analysis on our Genome database. This should be ru
 ### 7. Display
 
 You cannot use the HiperGator for the actual display, you'll need to transfer the _inputNameOfGenome_ folder created n the step above, and the _inputNameOfProject_-GENOMES.db and then run the commands locally. First start up the Docker Anvio file.
-       
+
       docker run --rm -it -v `pwd`:`pwd` -w `pwd` -p 8080:8080 meren/anvio:latest
 
-Now we can display our results with 
+Now we can display our results with
 
        anvi-display-pan -p _inputNameOfProject_-PAN.db -g _inputNameOfProject_-GENOMES.db
 
