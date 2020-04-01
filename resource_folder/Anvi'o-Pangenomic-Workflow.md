@@ -1,12 +1,12 @@
 You can run this code directly on the command line or segment them into bash scripts to submit to SLURM.
 
 ### General Steps
-- [Reformat Fasta Files](#reformat-fasta-files)
-- [Generate Prokka Gene Calls](#generate-gene-calls-with-prokka)
-- [Parse .gff files](#parse-gff-files-using-gff_parser.py-to-get-gene-annotations-and-gene-calls)
-- [Generate contigs Database (with external gene calls and important functions)](#generate-contigs-database)
-- [Create Genomes Storage Database](#generate-genome-database)
-- [Generate Pangenome Database](#run-pangenome-analysis)
+1. [Reformat Fasta Files](#reformat-fasta-files)
+2. [Generate Prokka Gene Calls](#generate-gene-calls-with-prokka)
+3. [Parse .gff files](#parse-gff-files)
+6. [Generate contigs Database (with external gene calls and important functions)](#generate-contigs-database)
+4. [Create Genomes Storage Database](#generate-genome-database)
+5. [Generate Pangenome Database](#run-pangenome-analysis)
 
 ### Additional Steps for adding Functions to Pan' database
 - [Display Pangenome](#display)
@@ -59,8 +59,8 @@ Separate and organize the files so that you have the reformatted .fa and .gff fi
           cd reform_fa_gff
 
 
-### Parse gff files using gff_parser.py to get gene annotations and gene calls
-
+### Parse gff files
+Parse gff files using gff_parser.py to get gene annotations and gene calls.
 First you need to download the gff_parser tool from github.
 
           wget https://raw.githubusercontent.com/karkman/gff_parser/master/gff_parser.py -O gff_parser.py
