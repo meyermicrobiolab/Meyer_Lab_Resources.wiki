@@ -1,4 +1,6 @@
-### General Steps
+[HOME](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki) >> [Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Resources)
+
+#### General Steps
 1. [Reformat Fasta Files](#reformat-fasta-files)
 2. [Generate Prokka Gene Calls](#generate-gene-calls-with-prokka)
 3. [Parse .gff files](#parse-gff-files)
@@ -6,7 +8,7 @@
 5. [Create Genomes Storage Database](#generate-genome-database)
 6. [Generate Pangenome Database](#run-pangenome-analysis)
 
-### Additional Steps for adding Functions to Pan' database
+#### Additional Steps for adding Functions to Pan' database
 7. [Display Pangenome](#display)
 8. [Layer Additional Data in Pangenome](#layer-additional-data)
 9. [Get the enriched Functions](#get-enriched-functions)
