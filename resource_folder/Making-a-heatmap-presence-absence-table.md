@@ -9,6 +9,14 @@ library(tidyr)
 library(plyr)
 library(dplyr)
 ```
+### Steps
+1. [Read in the tables](#read-in-the-first-table-and-format)
+2. [Join the tables](#join-the-tables-together)
+3. [Make the absence/presence table](#absence-presence-table)
+4. [Convert the Data to long format](#convert-to-long-format)
+5. [Group and summarise the data](#group-the-data)
+6. [Plot the data](#plot-the-data)
+
 ### Read in the first table and format
 The first thing we can do is load our starter file and format it to include only the rows or columns that we are interested in. For the data that I used it went something like this:
 ```
@@ -31,7 +39,7 @@ for (i in 1:length(files)) {      #loop through your file list
 }
 ```
 
-### Absence/Presence Table
+### Absence Presence Table
 Now we can convert this table with all of its entries into a Presence Absence table pretty easily using [which](http://www.datasciencemadesimple.com/which-function-in-r/) to get the indices of our data that we want to convert. 
 ```
 write.csv(first,"allJoinedRows.csv", row.names = TRUE, na="0") #get rid of NAs and replace them with 0

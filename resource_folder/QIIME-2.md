@@ -5,11 +5,13 @@ The purpose of this tutorial is to show how to use QIIME 2 to perform ANCOM anal
 [ANCOM plugin in QIIME](https://docs.qiime2.org/2019.10/plugins/available/composition/ancom/)
 
 ## Steps
-1. Format the Data
-2. Convert OTU to BIOM file
-3. Load into QIIME2
-4. Run ANCOM
-5. Join with Taxon Table 
+1. [Format the Data](#format-the-data)
+2. [Convert OTU to BIOM file](#create-a-biom-file-from-the-otu-table)
+3. [Load into QIIME2](#load-into-qiime)
+4. [Transpose Table](#transpose-the-table)
+5. [Run ANCOM](#run-ancom)
+6. [Visualizing Results](#visualizing-your-results)
+7. [Join with Taxon Table](#combining-results-and-taxonomy) 
 
 ##  Format the data
 
@@ -64,7 +66,7 @@ qiime composition ancom \
   --o-visualization your-ancom-viz.qzv
 ```
 
-## Visualiaing your Results
+## Visualizing your Results
 This [link](https://view.qiime2.org/) will take you to a online viewer for QIIME artifacts and visualizations. If your ANCOM results were meaningful your page should looks something like this.
 
 ![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/ancom_viz_example.PNG)
@@ -101,5 +103,3 @@ sort ancom.sh > ancom-sorted.tsv
 sort taxa-table.txt > taxa-table-sorted.txt
 join ancom-sorted.tsv taxa-table-sorted.txt -t $'\t' >> ancom-w-tax.tsv
 ```
-
-Now we should a
