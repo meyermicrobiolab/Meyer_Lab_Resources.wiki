@@ -62,7 +62,7 @@
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
 
-### Personal and Professional Developmant
+### Personal and Professional Development
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)  
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [Outreach Ideas](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Outreach-Ideas)
