@@ -2,7 +2,7 @@ You can run this code directly on the command line or segment them into bash scr
 
 ### General Steps
 - [Reformat Fasta Files](#reformat-fasta-files)
-- [Generate Prokka Gene Calls](32.-generate-gene-calls-with-prokka)
+- [Generate Prokka Gene Calls](#2.-generate-gene-calls-with-prokka)
 - [Parse .gff files]()
 - [Generate contigs Database (with external gene calls and important functions)]()
 - [Create Genomes Storage Database]()
