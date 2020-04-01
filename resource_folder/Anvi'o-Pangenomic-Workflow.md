@@ -2,19 +2,22 @@ You can run this code directly on the command line or segment them into bash scr
 
 ### General Steps
 - [Reformat Fasta Files](#reformat-fasta-files)
-- [Generate Prokka Gene Calls](#2.-generate-gene-calls-with-prokka)
-- [Parse .gff files]()
-- [Generate contigs Database (with external gene calls and important functions)]()
-- [Create Genomes Storage Database]()
-- [Generate Pangenome Database]()
+- [Generate Prokka Gene Calls](#generate-gene-calls-with-prokka)
+- [Parse .gff files](#parse-gff-files-using-gff_parser.py-to-get-gene-annotations-and-gene-calls)
+- [Generate contigs Database (with external gene calls and important functions)](#generate-contigs-database)
+- [Create Genomes Storage Database](#generate-genome-database)
+- [Generate Pangenome Database](#run-pangenome-analysis)
 
 ### Additional Steps for adding Functions to Pan' database
-- Layer Additional Data in Pangenome
-- Get the enriched Functions
-- Fix function annotations
-- Create a manual database with those occurrences
-- Import layers from the original Pangenome
-- Display Pangenome
+- [Display Pangenome](#display)
+- [Layer Additional Data in Pangenome](#layer-additional-data)
+- [Get the enriched Functions](#get-enriched-functions)
+- [Fix function annotations](#clean-up-the-functional-occurence-table)
+- [Make Trees for manual database](#create-trees-for-the-interface)
+- [Create a manual database with those occurrences](Create a dry-run of the Database)
+- [Import layers from the original Pangenome](#import-layers-for-the-tree)
+- [Visualization](#visualization)
+
 
 ### Information about running on Docker
 If you are running Anvio on docker this will get you to the docker environment
@@ -35,7 +38,7 @@ I separated the old files out just for organizational purposes but you can reorg
           mkdir originalFastaFiles
           mv -- !(r_*.fa) originalFastaFiles
 
-### 2. Generate Gene Calls with Prokka
+### Generate Gene Calls with Prokka
 
 Load Prokka and run in the same folder as all the 'renamed' fasta files. This script takes awhile so I suggest running it as a batch file, that way if your connection goes out, or you need to close your terminal, the program will keep running.
 
@@ -56,7 +59,7 @@ Separate and organize the files so that you have the reformatted .fa and .gff fi
           cd reform_fa_gff
 
 
-### 3. Parse gff files using gff_parser.py to get gene annotations and gene calls
+### Parse gff files using gff_parser.py to get gene annotations and gene calls
 
 First you need to download the gff_parser tool from github.
 
@@ -77,7 +80,7 @@ Now we can run this code.
 
 There should be a _gene_calls.txt and _gene_annot.txt file for every .fa and .gff file. Store them the folder with the reformatted Files.
 
-### 4. Generate Contigs Database
+### Generate Contigs Database
 Something _optional_ you can do is to set-up the NCBI’s [Clusters of Orthologus Groups](https://www.ncbi.nlm.nih.gov/COG/) (COG) functions.
 
       mkdir COGS
@@ -94,20 +97,20 @@ This is one that I do suggest running as a SLURM job just because of how long it
           anvi-run-ncbi-cogs -c "$i".db --cog-data-dir COGS/ #Optional for if you setup the COGS
      done
 
-### 5. Generate Genome Database
+### Generate Genome Database
 
 You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes.txt](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt). Make sure you have this in the same folder as all of your .db files.
 
           module load anvio
           anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfProject_-GENOMES.db --gene-caller Prodigal
 
-### 6. Run Pangenome Analysis
+### Run Pangenome Analysis
 
 Now we can run the Pangenomic analysis on our Genome database. This should be run in the same directory as your __-GENOMES.db
 
           anvi-pan-genome -g _inputNameOfProject_-GENOMES.db -n _inputNameOfProject_
 
-### 7. Display
+### Display
 
 You cannot use the HiperGator for the actual display, you'll need to transfer the _inputNameOfGenome_ folder created n the step above, and the _inputNameOfProject_-GENOMES.db and then run the commands locally. First start up the Docker Anvio file.
 
@@ -121,14 +124,14 @@ Open up **GoogleChrome** and go to **http://localhost:8080** to see your results
 
 
 
-### 8. Layer Additional Data
+### Layer Additional Data
 Take a look at layer-additional-data.txt in vi or vim to make sure that it is tab delimited
 
      anvi-import-misc-data layer-additional-data.txt \
                -p HaloEndo/HaloEndo-PAN.db \
                --target-data-table layers
 
-### 9. Gen Enriched Functions
+### Get Enriched Functions
 You can choose whichever category you want.
 
           anvi-get-enriched-functions-per-pan-group -p HaloEndo/HaloEndo-PAN.db \
@@ -138,7 +141,7 @@ You can choose whichever category you want.
                                                     -o HaloEndo-PAN-enriched-functions-genus.txt \
                                                     --functional-occurrence-table-output HaloEndo-functions-occurrence-genus.txt
 
-### 10. Clean up the functional occurence table:
+### Clean up the functional occurence table
 **YOU HAVE TO MANUALLY ADD TABS** after ^[:alnum:], s/^, and /name. I used this a script and checked with vi before running
 
           sed "s/[^[:alnum:]  _]/_/g" HaloEndo-functions-occurrence-genus.txt | \
@@ -152,7 +155,7 @@ Cut down on repeat names and merge some instances
           wget https://gist.githubusercontent.com/ShaiberAlon/aff0b2493637a370c7d52e1a5aacecea/raw/7e2647fa391bd55617cd4d7685c0056600ec4eae/fix_functional_occurrence_table.py
           ./fix_functional_occurrence_table.py HaloEndo-functions-occurrence-fixed-a-little.txt HaloEndo-functions-occurrence-fixed.txt
 
-### 11. Create Trees for the Interface
+### Create Trees for the Interface
 
           anvi-matrix-to-newick HaloEndo-functions-occurrence-fixed.txt \
                            -o HaloEndo-functions-tree.txt
@@ -161,7 +164,7 @@ Cut down on repeat names and merge some instances
                            -o HaloEndo-functions-layers-tree.txt \
                            --transpose
 
-### 12. Create a dry-run of the Database
+### Create a dry-run of the Database
 
           anvi-interactive -p HaloEndo-functions-manual-profile.db \
                       --tree HaloEndo-functions-tree.txt \
@@ -169,7 +172,7 @@ Cut down on repeat names and merge some instances
                       --manual \
                       --dry-run
 
-### 13. Import layers for the tree
+### Import layers for the tree
 
                echo -e "item_name\tdata_type\tdata_value" > HaloEndo-functions-layers-order.txt
                echo -e "HaloEndo_functions_tree\tnewick\t`cat HaloEndo-functions-layers-tree.txt`" \
@@ -193,12 +196,10 @@ Add that data to the manual Database
                       -t layers
 
 
-### 14. Create the Visual
+### Visualization
 
      anvi-interactive -p HaloEndo-functions-manual-profile.db \
                -t HaloEndo-functions-tree.txt \
                -d HaloEndo-functions-occurrence-fixed.txt \
                --title "HaloEndo Pan - functional occurrence" \
                --manual
-
-### Additional Resources
