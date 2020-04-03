@@ -1,3 +1,24 @@
+### General
+
+* [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
+* [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
+* [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
+* [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
+* [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
+
+### R Resouces
+
+* [swirl](https://swirlstats.com/students.html) (learn R)
+* [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
+* [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) (book - making the best figures)
+* [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
+* [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
+* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
+* [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) (for multi-panel ggplot2 figures)
+* [patchwork](https://github.com/thomasp85/patchwork) (also for multi-panel ggplot2 figures)
+* [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
+* [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
+
 ### Statistics
 
 * [GUSTME](https://mb3is.megx.net/gustame)
@@ -14,19 +35,6 @@
 
 * [PCR Primer Design Concepts](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.965.1253&rep=rep1&type=pdf)
 
-### Genomic/MetaGenomic
-
-* [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
-*  [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
-* [MiGA online](http://microbial-genomes.org/) (id and check completeness of MAGs)
-* [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
-* [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
-* [Meren lab's Intro to Microbial 'Omics](http://merenlab.org/momics/)
-* [workflow for metagenomes in anvi'o](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/anvi'o-workflow-for-metagenomes)
-* [anvi'o metagenomics tutorial](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
-* [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
-* [Anvi'o Pangenomic Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Anvi'o-Pangenomic-Workflow)
-* [BioBakery - Huttenhower lab](https://bitbucket.org/biobakery/biobakery/wiki/Home)
 
 ### 16s Computation
 
@@ -41,26 +49,21 @@
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 
-### R Resouces
 
-* [swirl](https://swirlstats.com/students.html) (learn R)
-* [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
-* [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) (book - making the best figures)
-* [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
-* [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
-* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
-* [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) (for multi-panel ggplot2 figures)
-* [patchwork](https://github.com/thomasp85/patchwork) (also for multi-panel ggplot2 figures)
-* [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
-* [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
+### Genomic/MetaGenomic
 
-### General
+* [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
+*  [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
+* [MiGA online](http://microbial-genomes.org/) (id and check completeness of MAGs)
+* [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
+* [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
+* [Meren lab's Intro to Microbial 'Omics](http://merenlab.org/momics/)
+* [workflow for metagenomes in anvi'o](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/anvi'o-workflow-for-metagenomes)
+* [anvi'o metagenomics tutorial](http://merenlab.org/2016/06/22/anvio-tutorial-v2/)
+* [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
+* [Anvi'o Pangenomic Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Anvi'o-Pangenomic-Workflow)
+* [BioBakery - Huttenhower lab](https://bitbucket.org/biobakery/biobakery/wiki/Home)
 
-* [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
-* [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
-* [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
-* [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
-* [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
 
 ### Personal and Professional Development
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)  
