@@ -66,6 +66,7 @@
 
 
 ### Personal and Professional Development
+
 * [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)  
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [Outreach Ideas](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Outreach-Ideas)
@@ -73,3 +74,10 @@
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics)   
 * [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
 * [9 tips for successful postdoc](https://blog.addgene.org/nine-tips-for-a-successful-postdoctoral-experience?gclid=Cj0KCQjwivbsBRDsARIsADyISJ-asMkIhdfLD9WFboyv6PoGgex5w4RRMY-nwutcCLzoNMbUqSVeot4aAnDEEALw_wcB)  
+
+### Academic resources
+* [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
+
+### Funding sources
+* [Graduate students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
+
