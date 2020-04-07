@@ -36,7 +36,7 @@
 * [PCR Primer Design Concepts](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.965.1253&rep=rep1&type=pdf)
 
 
-### 16s Computation
+### 16S Amplicon Library Analysis
 
 * [Phinch](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Phinch)
 *  [QIIME 2](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
