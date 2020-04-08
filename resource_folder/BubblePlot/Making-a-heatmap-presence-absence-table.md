@@ -1,5 +1,15 @@
 ### Introduction
-This tutorial uses .csv files where the data has an entry for most columns. This is important because we will be joining different tables together based on row commonalities so the more information the better. If you have a completed table you can skip to the 'Make absence Presence Table' or if you have your absence presence table, you can skip to the 'Plot the Bubbleplot' section.
+This tutorial uses data that has been split already into presence/absence tables of the predicted gene (there will be multiple), a single key text file that includes the VFClass and Virulence Factor of the genes, and a single metadata text file. For example one of the presence/absence tables
+
+##### VFDB_BAA-450.txt
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/bubbleplot_example_data.PNG)
+
+##### VFDB_key.txt
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/bubbleplot_key.PNG)
+
+##### vibrio_metadata.txt
+![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/bubbleplot_metadata.PNG)
+
 
 ### Libraries
 It is important to note that you need to load plyr before dplyr.
