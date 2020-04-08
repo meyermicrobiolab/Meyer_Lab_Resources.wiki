@@ -2,8 +2,7 @@
 
 ### Steps
 1. [Read in the tables](#read-in-the-first-table-and-format)
-2. [Join the tables](#join-the-tables-together)
-3. [Make the absence/presence table](#absence-presence-table)
-4. [Convert the Data to long format](#convert-to-long-format)
-5. [Group and summarise the data](#group-the-data)
+2. [Merge and Melt the tables](#merge-and-melt-the-tables)
+3. [Group the Data](#group-the-data)
+5. [Bubble size and Factors](#set-the-size-of-the-bubbles-and-factor-the-samples)
 6. [Plot the data](#plot-the-data)
