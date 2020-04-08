@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 This tutorial uses data that has been split already into presence/absence tables of the predicted gene (there will be multiple), a single key text file that includes the VFClass and Virulence Factor of the genes, and a single metadata text file. For example one of the presence/absence tables
 
 ##### VFDB_BAA-450.txt
@@ -11,52 +11,41 @@ This tutorial uses data that has been split already into presence/absence tables
 ![](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/images/bubbleplot_metadata.PNG)
 
 
-### Libraries
-It is important to note that you need to load plyr before dplyr.
+## Libraries
 ```
 library(ggplot2)
-library(tidyr)
-library(plyr)
 library(dplyr)
+library(reshape2)
 ```
 
-### Read in the first table and format
-The first thing we can do is load our starter file and format it to include only the rows or columns that we are interested in. For the data that I used it went something like this:
+## Read in your tables
+
 ```
-first <- read.csv("VFDB_BAA-450-formatted.csv", h=T,skip=1) #load the table
-first<- first[c(1:4)] #get columns of interest
-first <- first[-c(1),] #drop the unneeded row
-first<-first[!(first$Related.genes==""),] # get rid of the blank entries in Related.genes
+key<-read.table("VFDB_key.txt",sep="\t",header=T)
+vibrio_meta<-read.table("vibrio_metadata.txt",sep="\t",header=TRUE)
+
+a<-read.table("VFDB_BAA-450.txt",sep="\t",header=T)
+b<-read.table("VFDB_MCA25.txt",sep="\t",header=T)
+c<-read.table("VFDB_MCA32.txt",sep="\t",header=T)
+d<-read.table("VFDB_McD22-P3.txt",sep="\t",header=T)
+e<-read.table("VFDB_OCN008.txt",sep="\t",header=T)
 ```
 
-### Join the tables together
-Now we can create a list of the files that we want to join with our first table, and loop through it to [join](https://www.rdocumentation.org/packages/plyr/versions/1.8.6/topics/join) our tables together easily. We are doing a full join that matches all rows of our "first" table, and then includes the rows of the "file_in_directory" that didn't have a match with our first file, effectively making it so that we get all of our rows in one table.
+### Merge the tables together 
+merge teh tables together and then transform the data into a long format
 ```
-files<-dir("csv_files/") #get the list of the .csv filenames
+#Repeat this pattern for all your tables
+aa<-merge(a,b,"Gene", all=TRUE)
+ab<-merge(aa,c,"Gene", all=TRUE)
+ac<-merge(ab,d,"Gene", all=TRUE)
+ad<-merge(ac,e,"Gene", all=TRUE)
+ae<-merge(ad,f,"Gene", all=TRUE)
 
-for (i in 1:length(files)) {      #loop through your file list
-  file_in_directory <- read.csv(paste("csv_files/",files[i],sep=""),h=T, skip=1)   #read in a table
-  file_in_directory <- file_in_directory[c(1:4)]  #format it
-  file_in_directory <- file_in_directory[-c(1),]
-  first<-join(first, file_in_directory, type="full",match="first")  #and joining the entries together
-}
-```
+#after all tables merged
+ak[is.na(ak)] <- 0
+ak_long<-melt(ak,id.vars="Gene",variable.name="Sample",value.name="Count")
+keyed<-merge(key,ak_long,"Gene",all=TRUE)
 
-### Absence Presence Table
-Now we can convert this table with all of its entries into a Presence Absence table pretty easily using [which](http://www.datasciencemadesimple.com/which-function-in-r/) to get the indices of our data that we want to convert.
-```
-write.csv(first,"allJoinedRows.csv", row.names = TRUE, na="0") #get rid of NAs and replace them with 0
-first <- read.csv("allJoinedRows.csv", h=T, stringsAsFactors = FALSE) #read that table back in
-first <- first[-c(1)]   #remove the added column from reimporting
-columns <- length(first)  
-
-for(i in 4:columns){ #loop through your colummns
-  s <- which(first[,i] == "-") #get position of the "-"
-  first[s,i] <- 0 #replace with 0
-  b <- which(first[,i] != 0) #get position of values not 0
-  first[b,i] <- 1 #replace with 1
-}
-write.csv(first,"FrequencyTable.csv", row.names = TRUE) #save the Frequency Table
 ```
 
 ### Convert to long format
