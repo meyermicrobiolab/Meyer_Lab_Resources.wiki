@@ -32,7 +32,7 @@ d<-read.table("VFDB_McD22-P3.txt",sep="\t",header=T)
 e<-read.table("VFDB_OCN008.txt",sep="\t",header=T)
 ```
 
-## Merge the tables together 
+## Merge and Melt the tables
 [Merge](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/merge) the tables together and then [melt](https://www.r-bloggers.com/melt/) the data into a long format before merging in the key data
 ```
 #Repeat this pattern for all your tables
@@ -55,7 +55,7 @@ keyed_VF<- keyed %>% group_by(Virulence_factor,Sample) %>% summarize(VF_Count=su
 keyed_VFclass<- keyed %>% group_by(VFclass,Sample) %>% summarize(VFclass_Count=sum(Count))
 keyed_VFclass_meta<-merge(keyed_VFclass,vibrio_meta,"Sample",all=TRUE)
 ```
-## Set the size of the bubbles
+## Set the size of the bubbles and Factor the samples
 We can also [factor](https://www.tutorialspoint.com/r/r_factors.htm) our samples so that they are ordered how we want them in the graph.
 ```
 keyed_VFclass_meta$radius <- sqrt(keyed_VFclass_meta$VFclass_Count / pi )
