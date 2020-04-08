@@ -24,6 +24,7 @@ library(reshape2)
 key<-read.table("VFDB_key.txt",sep="\t",header=T)
 vibrio_meta<-read.table("vibrio_metadata.txt",sep="\t",header=TRUE)
 
+# repeat this pattern for all your files
 a<-read.table("VFDB_BAA-450.txt",sep="\t",header=T)
 b<-read.table("VFDB_MCA25.txt",sep="\t",header=T)
 c<-read.table("VFDB_MCA32.txt",sep="\t",header=T)
@@ -32,7 +33,7 @@ e<-read.table("VFDB_OCN008.txt",sep="\t",header=T)
 ```
 
 ### Merge the tables together 
-merge teh tables together and then transform the data into a long format
+merge the tables together and then transform the data into a long format before merging in the key data
 ```
 #Repeat this pattern for all your tables
 aa<-merge(a,b,"Gene", all=TRUE)
@@ -45,31 +46,29 @@ ae<-merge(ad,f,"Gene", all=TRUE)
 ak[is.na(ak)] <- 0
 ak_long<-melt(ak,id.vars="Gene",variable.name="Sample",value.name="Count")
 keyed<-merge(key,ak_long,"Gene",all=TRUE)
-
 ```
 
-### Convert to long format
-Using the [gather](https://www.rdocumentation.org/packages/tidyr/versions/0.8.3/topics/gather) function to change our columns into rows converting our data from [long to wide](http://www.cookbook-r.com/Manipulating_data/Converting_data_between_wide_and_long_format/).
-```
-data_long <- gather(first, Prediction, Frequency, 4:15, factor_key=TRUE)
-```
 ### Group the Data
-We can look at the documentation for the [summarise](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8/topics/summarise) function to better understand group_by and how that corresponds to our graph.
+Group the data and then merge in the metadata
 ```
-grouped_data <- data_long %>% #group the data by VFClass and Prediciton
-  group_by(VFclass,Prediction)
-
-#summarise the data to include the frequency as the count of the Frequencies per VFclass
-grouped_summary<-dplyr::summarise(grouped_data, Frequency = n())
+keyed_VF<- keyed %>% group_by(Virulence_factor,Sample) %>% summarize(VF_Count=sum(Count))
+keyed_VFclass<- keyed %>% group_by(VFclass,Sample) %>% summarize(VFclass_Count=sum(Count))
+keyed_VFclass_meta<-merge(keyed_VFclass,vibrio_meta,"Sample",all=TRUE)
 ```
-
+### Set the size of the bubbles
+```
+keyed_VFclass_meta$radius <- sqrt(keyed_VFclass_meta$VFclass_Count / pi )
+keyed_VFclass_meta$Sample<-factor(keyed_VFclass_meta$Sample, levels=c("OfT6_17","OfT6_21","OfT7_21","MCA25","MCA32","Of7_15","Of14_4","McD22_P3","OCN008","OCN014","P1","BAA_450"))
+```
 ### Plot the Data
 Plot the summary
 ```
-ggplot(grouped_summary,aes(Prediction, VFclass,size=Frequency))+
-  geom_point(shape=21, show.legend=TRUE)+
+ggplot(keyed_VFclass_meta,aes(Sample,VFclass,fill=host_health))+
+  scale_y_discrete(limits = rev(levels(keyed_VFclass_meta$VFclass)))+
+  geom_point(aes(size=radius*2),shape=21)+
+  scale_size_identity("legend",guide="legend")+
   theme_bw()+
-  theme(axis.text.x=element_text(size=8,angle=90,hjust=1,vjust=0))+
-  theme(axis.text.y=element_text(size=8))+
+  theme(axis.text.x=element_text(size=10,angle=90,hjust=1,vjust=0))+
+  theme(axis.text.y=element_text(size=12))+
   scale_fill_brewer()
 ```
