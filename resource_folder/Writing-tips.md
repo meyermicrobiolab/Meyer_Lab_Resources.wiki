@@ -11,6 +11,8 @@ JM -- My advice for writing scientific papers: in other words, what works for me
 
 Since you are going to start with the figures: [Ten Simple Rules for Better Figures](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833)
 
+Very short & succinct - great for thinking about how to start: [Whitesides Writing a Paper](https://intra.ece.ucr.edu/~rlake/Whitesides_writing_res_paper.pdf)
+
 [How small changes to a paper can help to smooth the review process](https://www.nature.com/articles/d41586-019-01431-z)
 
 [The 5 pivotal paragraphs in a paper](https://dynamicecology.wordpress.com/2016/02/24/the-5-pivotal-paragraphs-in-a-paper/)
