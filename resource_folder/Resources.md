@@ -67,7 +67,7 @@
 
 ### Personal and Professional Development
 
-* [Writing tips](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)  
+* [**Writing tips**](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips)  
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [Outreach Ideas](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Outreach-Ideas)
 * [Professional Development tools](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Professional-Development-tools)  
