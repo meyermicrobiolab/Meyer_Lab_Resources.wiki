@@ -38,3 +38,17 @@ suggestions for journal club:
 [Not all animals need a microbiome](https://academic.oup.com/femsle/article/366/10/fnz117/5499024)
 
 [Molecular techniques and their limitations shape our view of the holobiont](https://www.sciencedirect.com/science/article/pii/S0944200619300534?via%3Dihub)
+
+### no January 2020 lab meeting b/c of travel to Little Cayman
+
+### 02/21/2020
+
+Julie led discussion on temporal variation in Acropora: https://www.frontiersin.org/articles/10.3389/fmicb.2019.01775/full
+
+### 03/19/2020
+
+Rachel led discussion on symbiosis/microscopy paper: https://mbio.asm.org/content/11/2/e02626-19
+
+### 04/17/2020
+
+DeVante' led discussion on Aiptasia paper: https://www.frontiersin.org/articles/10.3389/fmicb.2019.00975/full
