@@ -5,7 +5,7 @@ _In situ_ Microbiome survey, Florida
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 
 _Vibrio corallilyticus_ comparative genomics
-* SRA Data - _Vibrio coralliilyticus_ sequencing reads (JT)
+* [SRA Data](https://submit.ncbi.nlm.nih.gov/subs/bioproject/SUB7272831/overview) - _Vibrio coralliilyticus_ sequencing reads
 * GenBank Data - _Vibrio coralliilyticus_ isolates assembled genomes (JT)
 
 Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormycin
