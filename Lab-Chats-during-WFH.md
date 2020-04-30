@@ -20,7 +20,7 @@ Link to **[free virtual coral reef conference this summer](https://coralreefweek
 ## I'm feeling stagnant, what can I do?
 * DOE Joint Genome Institute's Integrated Microbial Genomes and Metagenomes (IMG) [webinars](https://mgm.jgi.doe.gov/img-webinar-series/)
 * National Marine Sanctuaries [webinar series](https://sanctuaries.noaa.gov/education/teachers/webinar-series.html). In the archived seminars, there is a talk by Katie Lohr, former PhD with Josh Patterson, now a Knauss Fellow
-* Bioinformatics Virtual Coordination Network [BVCN](https://www.youtube.com/watch?time_continue=9&v=FuQJpf31kHE&feature=emb_logo), led by Ben Tully
+* Bioinformatics Virtual Coordination Network [BVCN](https://www.youtube.com/watch?time_continue=9&v=FuQJpf31kHE&feature=emb_logo), led by Ben Tully - these are youtube tutorials on bioinformatic data analysis
 * Georgia Aquarium [live webcam](https://www.georgiaaquarium.org/webcam/ocean-voyager/)
 * Monterey Bay Aquarium [live webcams](https://www.montereybayaquarium.org/animals/live-cams) - chose from coral reef, sharks, otters, kelp forest, and more
 
