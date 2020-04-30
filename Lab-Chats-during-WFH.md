@@ -1,19 +1,19 @@
 ## For your reference, the topics for our informal Wed lab chats during Work From Home orders:
 
-March 25: Robert Bruckner [webinar](https://www.youtube.com/watch?v=kW9mJ6yg8Do) on the microbiome as a unit of selection
+**March 25**: Robert Bruckner [webinar](https://www.youtube.com/watch?v=kW9mJ6yg8Do) on the microbiome as a unit of selection
 
-April 1: Prosser opinion article "[Putting science back into microbial ecology: a question of approach](https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0240)"
+**April 1**: Prosser opinion article "[Putting science back into microbial ecology: a question of approach](https://royalsocietypublishing.org/doi/10.1098/rstb.2019.0240)"
 
-April 8:
+**April 8**:
 
-April 15: 
+**April 15**: 
 
-April 22: Ologies podcast: Microbiology (Gut Biome) with Elaine Hsiao. Link to podcast on [spotify](https://open.spotify.com/episode/3lNhXZjqPvtX75AxCqNVRK).
+**April 22**: Ologies podcast: Microbiology (Gut Biome) with Elaine Hsiao. Link to podcast on [spotify](https://open.spotify.com/episode/3lNhXZjqPvtX75AxCqNVRK).
 
-April 29: Maximizing adaptive potential of corals [webinar](https://www.youtube.com/watch?v=wv2-Dlh9qZA&feature=emb_title&app=desktop). Here is the [Original paper](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/eap.1978). The other paper Anya mentioned on coral immunity and the microbiome is [here](https://royalsocietypublishing.org/doi/10.1098/rsos.190355). 
+**April 29**: Maximizing adaptive potential of corals [webinar](https://www.youtube.com/watch?v=wv2-Dlh9qZA&feature=emb_title&app=desktop). Here is the [Original paper](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/eap.1978). The other paper Anya mentioned on coral immunity and the microbiome is [here](https://royalsocietypublishing.org/doi/10.1098/rsos.190355). 
 
 Link to **[free virtual coral reef conference this summer](https://coralreefweek.wixsite.com/coralreefweek)**.
 
-May 6: New [paper](https://advances.sciencemag.org/content/6/17/eaax9395?utm_campaign=toc_advances_2020-04-24&et_rid=17045989&et_cid=3302015) on Caribbean coral decline.
+**May 6**: New [paper](https://advances.sciencemag.org/content/6/17/eaax9395?utm_campaign=toc_advances_2020-04-24&et_rid=17045989&et_cid=3302015) on Caribbean coral decline.
 
 
