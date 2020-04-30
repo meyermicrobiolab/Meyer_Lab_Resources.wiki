@@ -21,7 +21,8 @@ Disease Transmission Metagenomes
 * GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
 
 ## Nursery Acropora
-* [Project Code - IN DEVELOPMENT](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
+* Paper in review at PeerJ
+* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
 ## Hypoxia and coral microbiome
