@@ -17,3 +17,9 @@ Link to **[free virtual coral reef conference this summer](https://coralreefweek
 **May 6**: New [paper](https://advances.sciencemag.org/content/6/17/eaax9395?utm_campaign=toc_advances_2020-04-24&et_rid=17045989&et_cid=3302015) on Caribbean coral decline.
 
 
+## I'm feeling stagnant, what can I do?
+* DOE Joint Genome Institute's Integrated Microbial Genomes and Metagenomes (IMG) [webinars](https://mgm.jgi.doe.gov/img-webinar-series/)
+* National Marine Sanctuaries [webinar series](https://sanctuaries.noaa.gov/education/teachers/webinar-series.html). In the archived seminars, there is a talk by Katie Lohr, former PhD with Josh Patterson, now a Knauss Fellow
+* Bioinformatics Virtual Coordination Network [BVCN](https://www.youtube.com/watch?time_continue=9&v=FuQJpf31kHE&feature=emb_logo), led by Ben Tully
+
+
