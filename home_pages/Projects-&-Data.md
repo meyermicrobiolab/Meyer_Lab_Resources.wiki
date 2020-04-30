@@ -1,18 +1,33 @@
- ### Stony Coral Tissue Loss Disease (SCTLD)
+## Stony Coral Tissue Loss Disease (SCTLD)
+_In situ_ Microbiome survey, Florida
 * [Paper - microbiome shifts in SCTLD](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
 * [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
-* SRA Data - _Vibrio coralliilyticus_ comparative genomics - not yet deposited (Jessica)
-* GenBank Data - _Vibrio coralliilyticus_ isolates assembled genomes (Jessica)
 
-### Nursery Acropora
+_Vibrio corallilyticus_ comparative genomics
+* SRA Data - _Vibrio coralliilyticus_ comparative genomics - not yet deposited (JT)
+* GenBank Data - _Vibrio coralliilyticus_ isolates assembled genomes (JT)
+
+Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormycin
+* SRA Data - _Pseudoalteromonas_ str. McH1-7 sequencing reads - not yet deposited (JT)
+* GenBank Data - _Pseudoalteromonas_ str. McH1-7 assembled genome (JT)
+
+Other Probiotic strains - TBD
+* SRA Data - sequencing reads (TBD)
+* GenBank Data - assembled genomes (TBD)
+
+Disease Transmission Metagenomes
+* SRA Data - sequencing reads - not yet deposited (JM)
+* GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
+
+## Nursery Acropora
 * [Project Code - IN DEVELOPMENT](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
-### Hypoxia and coral microbiome
-* SRA Data - not yet deposited (Rachel)
+## Hypoxia and coral microbiome
+* SRA Data - not yet deposited (RH)
 
-### Black Band Disease
+## Black Band Disease
 * [SRA Data - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Paper - Microbiome shifts](https://www.nature.com/articles/ismej2015184)
 * [Paper - Comparative metagenomics](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
@@ -21,25 +36,24 @@
 * SRA Data - BBD in Siderastrea ---Amplicons and metagenomes: NOT YET DEPOSITED (Julie)
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID)
 
-### Comparative Genomics of Coral Epibionts
+## Comparative Genomics of Coral Epibionts
 * [Paper - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
 * [SRA Data - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [SRA Data - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
 * [SRA Data - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
-* SRA Data - Blake's isolates ---NOT YET DEPOSITED (Jessica)
 
-### Cyanobacterial Genomes
+## Cyanobacterial Genomes
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
 
-### Dark Spot
+## Dark Spot
 * [Paper](https://www.frontiersin.org/articles/10.3389/fmicb.2016.00893/full)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA308473)
 
-### Porites Lesions
+## Porites Lesions
 * [Paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100316)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
 
-### STA Amplicons
+## STA Amplicons
 * [SRA Data - STA amplicons](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA526496)
 * SRA Data - STA metagenomes ---NOT YET DEPOSITED (Hanh)
 
