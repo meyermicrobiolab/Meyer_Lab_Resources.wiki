@@ -23,6 +23,6 @@ Link to **[free virtual coral reef conference this summer](https://coralreefweek
 * Bioinformatics Virtual Coordination Network [BVCN](https://www.youtube.com/watch?time_continue=9&v=FuQJpf31kHE&feature=emb_logo), led by Ben Tully - these are youtube tutorials on bioinformatic data analysis
 * Georgia Aquarium [live webcam](https://www.georgiaaquarium.org/webcam/ocean-voyager/)
 * Monterey Bay Aquarium [live webcams](https://www.montereybayaquarium.org/animals/live-cams) - chose from coral reef, sharks, otters, kelp forest, and more
-* [MicroSeminar channel on YouTube](https://www.youtube.com/channel/UC70oaftdxuHQfZDsR4Nkeqw) - large archive on a variety of topics, all microbiology
+* [MicroSeminar channel on YouTube](https://www.youtube.com/channel/UC70oaftdxuHQfZDsR4Nkeqw) - large archive on a variety of microbiology topics, downside is videos are only labeled with speaker's name (not topic).
 
 
