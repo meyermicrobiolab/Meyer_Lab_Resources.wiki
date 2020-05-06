@@ -15,6 +15,7 @@
 Link to **[free virtual coral reef conference this summer](https://coralreefweek.wixsite.com/coralreefweek)**.
 
 **May 6**: New [paper](https://advances.sciencemag.org/content/6/17/eaax9395?utm_campaign=toc_advances_2020-04-24&et_rid=17045989&et_cid=3302015) on Caribbean coral decline.
+Other materials: [Nitrogen and coral decline at Looe Key](https://link.springer.com/article/10.1007%2Fs00227-019-3538-9) - has the hydrology map in it & [Rebuttal by UF SWS PhD](https://link.springer.com/article/10.1007/s00227-020-3667-1); NOAA's plan to restore [7 iconic reefs in Florida Keys](https://www.fisheries.noaa.gov/southeast/habitat-conservation/restoring-seven-iconic-reefs-mission-recover-coral-reefs-florida-keys)
 
 
 ## I'm feeling stagnant, what can I do?
