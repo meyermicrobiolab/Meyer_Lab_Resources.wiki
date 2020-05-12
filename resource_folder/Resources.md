@@ -63,6 +63,7 @@
 * [anvi'o - all programs/scripts](http://merenlab.org/software/anvio/vignette/)
 * [Anvi'o Pangenomic Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Anvi'o-Pangenomic-Workflow)
 * [BioBakery - Huttenhower lab](https://bitbucket.org/biobakery/biobakery/wiki/Home)
+* [Roary and Phandango](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Roary-and-Phandango)
 
 
 ### Personal and Professional Development
@@ -80,4 +81,3 @@
 
 ### Funding sources
 * [Graduate students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
-
