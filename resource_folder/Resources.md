@@ -78,6 +78,7 @@
 
 ### Academic resources
 * [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
+* [Search UF dissertations to see examples](https://cms.uflib.ufl.edu/etd/department#I)
 
 ### Funding sources
 * [Graduate students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
