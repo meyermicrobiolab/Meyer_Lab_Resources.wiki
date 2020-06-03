@@ -10,7 +10,6 @@
 
 * [swirl](https://swirlstats.com/students.html) (learn R)
 * [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
-* [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
 * [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) (book - making the best figures)
 * [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
@@ -49,6 +48,7 @@
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
+* [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
 
 
 ### Genomic/MetaGenomic
