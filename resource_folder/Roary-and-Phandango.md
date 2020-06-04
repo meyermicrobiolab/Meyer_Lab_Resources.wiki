@@ -19,3 +19,5 @@ Roary does not come with this script automatically. You can find this file [here
 
 #### [Phandango](http://jameshadfield.github.io/phandango/#/)
 This is really great for making a newick tree and a matrix with the presence and absence of core and accessory genes. Its also really easy to use, just drag and drop your newick file and your presence absence table into the browser. Press ctrl+p to save the visual conveniently in an .svg file.
+
+You can edit the .svg file with [inkscape](https://inkscape.org/) (free, open source). Inkscape has a steep learning curve, but once you know it, it is very powerful. The preferred image editor of many bioinformatics folks. ---JM
