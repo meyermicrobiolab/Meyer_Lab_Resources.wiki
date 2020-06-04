@@ -18,7 +18,7 @@ Roary does not come with this script automatically. You can find this file [here
 `python roary_plots newick_tree.newick presence_absence.csv`.
 
 #### [Phandango](http://jameshadfield.github.io/phandango/#/)
-This is really great for making a newick tree and a matrix with the presence and absence of core and accessory genes. Its also really easy to use, just drag and drop your newick file and your presence absence table into the browser. Press ctrl+p to save the visual conveniently in an .svg file.
+This is really great for making a newick tree and a matrix with the presence and absence of core and accessory genes. Its also really easy to use, just drag and drop your "my_tree.newick" file and your presence absence table "gene_presence_absence.csv" into the browser (at the same time). Press ctrl+p to save the visual conveniently in an .svg file.
 
 #### Final touches
 You can edit the .svg file with [inkscape](https://inkscape.org/) (free, open source). Inkscape has a steep learning curve, but once you know it, it is very powerful. The preferred image editor of many bioinformatics folks. ---JM
