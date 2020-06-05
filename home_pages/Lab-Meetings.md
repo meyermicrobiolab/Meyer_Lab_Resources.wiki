@@ -58,3 +58,7 @@ Recent paper on microbiomes of new Australian lineages of Aiptasia: https://anim
 ### 05/15/2020
 
 Jessica led us in trying out elevator pitches
+
+### 06/19/2020
+
+Anya will present her recent work on the disease outbreak (summer 2019) in the coral nursery in Little Cayman
