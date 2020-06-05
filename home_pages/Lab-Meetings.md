@@ -54,3 +54,7 @@ Rachel led discussion on symbiosis/microscopy paper: https://mbio.asm.org/conten
 DeVante' led discussion on Aiptasia paper: https://www.frontiersin.org/articles/10.3389/fmicb.2019.00975/full
 
 Recent paper on microbiomes of new Australian lineages of Aiptasia: https://animalmicrobiome.biomedcentral.com/articles/10.1186/s42523-020-00029-5
+
+### 05/15/2020
+
+Jessica led us in trying out elevator pitches
