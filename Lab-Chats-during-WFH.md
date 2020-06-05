@@ -26,4 +26,8 @@ Other materials: [Nitrogen and coral decline at Looe Key](https://link.springer.
 * Monterey Bay Aquarium [live webcams](https://www.montereybayaquarium.org/animals/live-cams) - chose from coral reef, sharks, otters, kelp forest, and more
 * [MicroSeminar channel on YouTube](https://www.youtube.com/channel/UC70oaftdxuHQfZDsR4Nkeqw) - large archive on a variety of microbiology topics, downside is videos are only labeled with speaker's name (not topic).
 
+## Virtual Conferences Summer 2020
+* [Global Coral Reef Week Virtual Conference](https://coralreefweek.wixsite.com/coralreefweek/program-content)
+* [Microbial Ecology & Evolution Virtual Conference](https://www.meevirtual.org/scientific-programme/)
+
 
