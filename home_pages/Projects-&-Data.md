@@ -4,8 +4,8 @@ _In situ_ Microbiome survey, Florida
 * [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 
-_Vibrio corallilyticus_ comparative genomics
-* [SRA Data](https://submit.ncbi.nlm.nih.gov/subs/bioproject/SUB7272831/overview) - _Vibrio coralliilyticus_ sequencing reads (JT FIX LINK - use publicly visible data)
+_Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625269)
+* [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * GenBank Data - _Vibrio coralliilyticus_ isolates assembled genomes (JT)
 
 Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormycin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
