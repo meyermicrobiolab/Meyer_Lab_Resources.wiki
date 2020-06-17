@@ -8,7 +8,7 @@ _Vibrio corallilyticus_ comparative genomics
 * [SRA Data](https://submit.ncbi.nlm.nih.gov/subs/bioproject/SUB7272831/overview) - _Vibrio coralliilyticus_ sequencing reads (JT FIX LINK - use publicly visible data)
 * GenBank Data - _Vibrio coralliilyticus_ isolates assembled genomes (JT)
 
-Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormycin, Bioproject PRJNA639770
+Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormycin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
 * SRA Data - _Pseudoalteromonas_ str. McH1-7 sequencing reads
 * GenBank Data - _Pseudoalteromonas_ str. McH1-7 assembled genome
 
