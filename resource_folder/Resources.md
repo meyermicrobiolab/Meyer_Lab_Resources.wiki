@@ -50,6 +50,7 @@
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 * [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
 * [Time Series Analysis](https://github.com/arcoenen/analyzing_microbiome_timeseries)
+* [Corncob tutorial](https://rdrr.io/github/bryandmartin/corncob/f/vignettes/corncob-intro.Rmd)
 
 
 ### Genomic/MetaGenomic
