@@ -49,6 +49,7 @@
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 * [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
+* [Time Series Analysis] (https://github.com/arcoenen/analyzing_microbiome_timeseries)
 
 
 ### Genomic/MetaGenomic
