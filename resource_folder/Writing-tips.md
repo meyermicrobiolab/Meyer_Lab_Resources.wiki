@@ -31,3 +31,5 @@ Very short & succinct - great for thinking about how to start: [Whitesides Writi
 
 [Schimel in a Sheet](https://schimelwritingscience.wordpress.com/2016/10/25/writing-science-in-one-page-a-guest-blog-by-amy-burgin/)
 (ie., a quick reference to what _Writing Science_ teaches you; link to pdf at the top of the page)
+
+[Simple rules for concise scientific writing](https://aslopubs.onlinelibrary.wiley.com/doi/full/10.1002/lol2.10165)
