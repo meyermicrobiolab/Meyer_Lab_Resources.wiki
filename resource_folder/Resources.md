@@ -32,7 +32,7 @@
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
 * [From Data to Viz - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
-* [ggenes - plot gene clusters with customized gene lengths, colors by custom groups](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
+* [ggenes - plot gene clusters with customized gene lengths, colors](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
 
 ### Molecular Lab
 
