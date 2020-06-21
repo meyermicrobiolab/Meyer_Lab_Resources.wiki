@@ -79,6 +79,7 @@
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics)   
 * [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
 * [9 tips for successful postdoc](https://blog.addgene.org/nine-tips-for-a-successful-postdoctoral-experience?gclid=Cj0KCQjwivbsBRDsARIsADyISJ-asMkIhdfLD9WFboyv6PoGgex5w4RRMY-nwutcCLzoNMbUqSVeot4aAnDEEALw_wcB)  
+* [DiversifyMicrobiology - self-nominate (with PhD), search for seminar speakers, etc. includes links to other collections of diverse speakers too](https://diversifymicrobiology.github.io/)
 
 ### Academic resources
 * [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
