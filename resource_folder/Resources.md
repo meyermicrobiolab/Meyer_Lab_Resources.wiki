@@ -31,6 +31,7 @@
 * [IAN symbol library](https://ian.umces.edu/symbols/#_Overview)
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
+* [From Data to Viz](https://www.data-to-viz.com/)
 
 ### Molecular Lab
 
