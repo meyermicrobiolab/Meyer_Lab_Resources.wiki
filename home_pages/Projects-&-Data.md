@@ -6,7 +6,7 @@ _In situ_ Microbiome survey, Florida
 
 _Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625269)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
-* [GenBank Data](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
+* [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
 Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=639770) - _Pseudoalteromonas_ str. McH1-7 sequencing reads
@@ -14,18 +14,20 @@ Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject P
 
 Other Probiotic strains - TBD
 * SRA Data - sequencing reads (TBD)
-* GenBank Data - assembled genomes (TBD)
+* Genome Assembies - assembled genomes (TBD)
 
 Disease Transmission Metagenomes
 * SRA Data - sequencing reads - not yet deposited (JM)
 * GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
 
 ## Nursery Acropora
-* Paper in review at PeerJ
+* Paper accepted at PeerJ
 * [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
 ## Hypoxia and coral microbiome
+* space holder for paper
+* space holder for project code
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)- Bioproject PRJNA641080
 
 ## Black Band Disease
