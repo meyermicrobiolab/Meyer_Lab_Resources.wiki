@@ -10,7 +10,7 @@ _Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://w
 
 Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=639770) - _Pseudoalteromonas_ str. McH1-7 sequencing reads
-* GenBank Data - _Pseudoalteromonas_ str. McH1-7 assembled genome
+* [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly/GCA_013366255.1) - _Pseudoalteromonas_ str. McH1-7 assembled genome
 
 Other Probiotic strains - TBD
 * SRA Data - sequencing reads (TBD)
@@ -26,7 +26,7 @@ Disease Transmission Metagenomes
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
 ## Hypoxia and coral microbiome
-* [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)-sequencing reads
+* [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)- Bioproject PRJNA641080
 
 ## Black Band Disease
 * [SRA Data - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
