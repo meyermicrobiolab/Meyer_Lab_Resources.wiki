@@ -5,6 +5,7 @@ _In situ_ Microbiome survey, Florida
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 
 _Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625269)
+* Paper in review at Frontiers in Microbiology
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
