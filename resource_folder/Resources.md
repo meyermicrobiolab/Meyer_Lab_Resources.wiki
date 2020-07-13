@@ -49,6 +49,7 @@
 * [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
 * [DADA2 Tutorial](https://benjjneb.github.io/dada2/tutorial.html)
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
+* [Intro to multivariate data analysis using vegan](https://github.com/gavinsimpson/intro-vegan-webinar-july-2020)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
