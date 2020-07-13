@@ -5,6 +5,8 @@
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
+* [How to Learn Coding as a Biologist](https://medium.com/dev-genius/how-to-learn-coding-as-a-biologist-95032b67c971)
+
 
 ### R Resouces
 
