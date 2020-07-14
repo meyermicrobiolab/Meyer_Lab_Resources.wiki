@@ -86,6 +86,8 @@
 * [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
 * [9 tips for successful postdoc](https://blog.addgene.org/nine-tips-for-a-successful-postdoctoral-experience?gclid=Cj0KCQjwivbsBRDsARIsADyISJ-asMkIhdfLD9WFboyv6PoGgex5w4RRMY-nwutcCLzoNMbUqSVeot4aAnDEEALw_wcB)  
 * [DiversifyMicrobiology - self-nominate (with PhD), search for seminar speakers, etc. includes links to other collections of diverse speakers too](https://diversifymicrobiology.github.io/)
+* [Strategies and support for Black, Indigenous, and people of colour in ecology and evolutionary biology (in Nature journal)](https://www.nature.com/articles/s41559-020-1252-0)
+
 
 ### Academic resources
 * [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
