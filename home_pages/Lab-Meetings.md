@@ -62,3 +62,12 @@ Jessica led us in trying out elevator pitches
 ### 06/19/2020
 
 Anya will present her recent work on the disease outbreak (summer 2019) in the coral nursery in Little Cayman
+
+### 07/17/2020
+Send-off for Anya
+
+### 08/21/2020
+Discussion of two related papers:
+* [Claar paper](https://onlinelibrary.wiley.com/doi/abs/10.1111/mec.15494)
+* [Roitman paper](https://link.springer.com/article/10.1007%2Fs00338-020-01951-5)
+
