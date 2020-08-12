@@ -32,7 +32,7 @@ Disease Transmission Metagenomes
 * [SRA Data, Bioproject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 
 ## Black Band Disease
-* [SRA Data - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
+* [SRA Data, Bioproject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Paper - Microbiome shifts](https://www.nature.com/articles/ismej2015184)
 * [Paper - Comparative metagenomics](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
 * [Paper - Looekeyolide biosynthesis](https://pubs.acs.org/doi/10.1021/acs.jnatprod.8b00804)
