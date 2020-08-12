@@ -37,7 +37,7 @@ Disease Transmission Metagenomes
 * [Paper - Comparative metagenomics](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
 * [Paper - Looekeyolide biosynthesis](https://pubs.acs.org/doi/10.1021/acs.jnatprod.8b00804)
 * [SRA Data - Metatranscriptomics paper ---NEED TO ADD FLORIDA SAMPLES- Julie](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
-* SRA Data - BBD in Siderastrea ---Amplicons and metagenomes: NOT YET DEPOSITED (Julie)
+* SRA Data - BBD in Siderastrea ---Amplicons [Bioproject PRJNA645365] and Metagenomes [Bioproject PRJNA647383]
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID)
 
 ## Comparative Genomics of Coral Epibionts
