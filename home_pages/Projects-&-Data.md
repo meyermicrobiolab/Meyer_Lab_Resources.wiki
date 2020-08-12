@@ -42,16 +42,16 @@ Disease Transmission Metagenomes
 
 ## Comparative Genomics of Coral Epibionts
 * [Paper - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
-* [SRA Data - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
-* [SRA Data - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
-* [SRA Data - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
+* [SRA Data, Bioproject PRJNA269585 - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
+* [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
+* [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
 
 ## Cyanobacterial Genomes
-* [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
+* [SRA Data, Bioproject PRJNA394723](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
 
 ## Dark Spot
 * [Paper](https://www.frontiersin.org/articles/10.3389/fmicb.2016.00893/full)
-* [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA308473)
+* [SRA Data, Bioproject PRJNA308473](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA308473)
 
 ## Porites Lesions
 * [Paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100316)
