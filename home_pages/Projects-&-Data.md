@@ -1,4 +1,4 @@
-## Stony Coral Tissue Loss Disease (SCTLD)
+## Stony Coral Tissue Loss Disease (SCTLD), [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 _In situ_ Microbiome survey, Florida
 * [Paper - microbiome shifts in SCTLD](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
 * [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
@@ -21,12 +21,12 @@ Disease Transmission Metagenomes
 * SRA Data - sequencing reads - not yet deposited (JM)
 * GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
 
-## Nursery Acropora
+## Nursery Acropora, [Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 * Paper accepted at PeerJ
 * [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
-## Hypoxia and coral microbiome
+## Hypoxia and coral microbiome, [Bioproject PRJNA641080]
 * space holder for paper
 * space holder for project code
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)- Bioproject PRJNA641080
