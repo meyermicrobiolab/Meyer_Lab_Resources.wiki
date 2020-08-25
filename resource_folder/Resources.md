@@ -64,6 +64,7 @@
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 * [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
 * [Series of youtube tutorials for using IMG resources](https://www.youtube.com/playlist?list=PLkxZMDuKlaKuk4zSG-aXssQnrBednVXYQ)
+* [Kostas lab tools - MiGA, ANI, non-pareil](http://enve-omics.ce.gatech.edu/)
 * [MiGA online](http://microbial-genomes.org/) (id and check completeness of MAGs)
 * [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
 * [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
