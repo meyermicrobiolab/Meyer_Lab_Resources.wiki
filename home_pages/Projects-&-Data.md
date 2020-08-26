@@ -10,6 +10,7 @@ _Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://w
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
 Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
+* paper in progress
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=639770) - _Pseudoalteromonas_ str. McH1-7 sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly/GCA_013366255.1) - _Pseudoalteromonas_ str. McH1-7 assembled genome
 
