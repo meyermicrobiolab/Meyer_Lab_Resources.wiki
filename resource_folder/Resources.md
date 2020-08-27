@@ -90,10 +90,10 @@
 * [DiversifyMicrobiology - self-nominate (with PhD), search for seminar speakers, etc. includes links to other collections of diverse speakers too](https://diversifymicrobiology.github.io/)
 * [Strategies and support for Black, Indigenous, and people of colour in ecology and evolutionary biology (in Nature journal)](https://www.nature.com/articles/s41559-020-1252-0)
 
-
 ### Academic resources
 * [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
 * [Search UF dissertations to see examples](https://cms.uflib.ufl.edu/etd/department#I)
+* [What to bring to a meeting with your advisor](http://www.avasthilab.org/2017/03/14/what-to-bring-to-a-meeting-with-your-advisor/)
 
 ### Funding sources
 * [Graduate students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
