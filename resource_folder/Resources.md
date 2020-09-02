@@ -2,6 +2,7 @@
 
 * [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
 * [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
+* [Trainings and Quick Start Videos for help with HiPer Gator](https://help.rc.ufl.edu/doc/Training)
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
