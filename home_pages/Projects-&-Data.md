@@ -23,7 +23,7 @@ Disease Transmission Metagenomes
 * GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
 
 ## Nursery Acropora
-* Paper accepted at PeerJ
+* [Paper in PeerJ](https://peerj.com/articles/9635/)
 * [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
