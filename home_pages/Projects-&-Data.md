@@ -1,6 +1,6 @@
 ## Stony Coral Tissue Loss Disease (SCTLD)
 _In situ_ Microbiome survey, Florida, [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
-* [Paper in Frontiers in Microbiology - microbiome shifts in SCTLD](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
+* [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
 * [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 
