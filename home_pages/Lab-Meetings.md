@@ -1,3 +1,9 @@
+### 10/16/2020
+Alli lead discussion of [sea star wasting disease preprint](https://www.biorxiv.org/content/10.1101/2020.07.31.231365v2)
+
+### 09/18/2020
+Julie presented seagrass microbiome data
+
 ### 08/21/2020
 Discussion of two related papers:
 * [Claar paper](https://onlinelibrary.wiley.com/doi/abs/10.1111/mec.15494)
@@ -14,6 +20,7 @@ Jessica led us in trying out elevator pitches
 
 ### 04/17/2020
 DeVante' led discussion on Aiptasia paper: https://www.frontiersin.org/articles/10.3389/fmicb.2019.00975/full
+
 Recent paper on microbiomes of new Australian lineages of Aiptasia: https://animalmicrobiome.biomedcentral.com/articles/10.1186/s42523-020-00029-5
 
 ### 03/19/2020
