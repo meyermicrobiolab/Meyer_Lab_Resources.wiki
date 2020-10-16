@@ -1,3 +1,6 @@
+### 11/20/2020
+Monica will present on the disease outbreak in the coral nursery in Little Cayman
+
 ### 10/16/2020
 Alli lead discussion of [sea star wasting disease preprint](https://www.biorxiv.org/content/10.1101/2020.07.31.231365v2)
 
