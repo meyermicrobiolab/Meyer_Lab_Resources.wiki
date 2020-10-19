@@ -1,5 +1,5 @@
-Our lab's research computing subscription supports a directory at /ufrc/juliemeyer/ on HiPerGator.
-Each lab member will have a home directory at /ufrc/juliemeyer/[user].
+Our lab's research computing subscription supports a directory at /blue/juliemeyer/ on HiPerGator.
+Each lab member will have a home directory at /blue/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
 # Logging into HiPerGator (hpg)
