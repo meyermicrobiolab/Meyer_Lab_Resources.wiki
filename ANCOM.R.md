@@ -1,5 +1,8 @@
 ANCOM tests for differentially abundant microbial taxa, using a compositional data approach. You must first run the ANCOM function in this R script and then apply the function to your data set.
 
+# Establish ANCOM function
+ANCOM is not in an R package, so we have to read the code into R before each use
+
 ```R
 #ANCOM Function - compare across multiple treatments groups using a compositional appproach
 #https://sites.google.com/site/siddharthamandal1985/research
@@ -174,7 +177,7 @@ ANCOM.main = function(OTUdat,Vardat,
 
 The above script is also found here: [ANCOM.R](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/ANCOM.R)
 
-Once that has been run, you can apply to your dataset.
+# Format data for ANCOM 
 
 In the following example, I am first aggragating my ASVs at the family level, so I will use ANCOM to test differentially abundant bacterial families. You can apply ANCOM at any level of classification that you want (ASV, genus, family), this will depend on your research questions.
 
@@ -224,3 +227,95 @@ metadat <- select(metadat, c("Sample.ID","Genotype","Colony")) # use select to o
 map_test <- metadat #rename map_TEst
 Vardat <- map_test #specify that this for Vardat - ANCOM syntax
 ```
+
+# Perform ANCOM test
+
+Finally, I will apply the ANCOM function to the prepped dataset
+
+```R
+# Version 1 - with no adjustment for covariates
+
+#### ANCOM test - not adjusted, more than 2 levels = Kruskal Wallis
+comparison_test_treat=ANCOM.main(OTUdat=otu_test, #calling the OTU table
+                                 Vardat=map_test, #calling the metadata
+                                 adjusted=FALSE, #true if covariates are to be included for adjustment
+                                 repeated=FALSE, #repeated measure
+                                 main.var="Genotype", #main variable or fator
+                                 adj.formula= NULL, #other factors to include
+                                 repeat.var=FALSE, #repeated measure
+                                 long = FALSE, #longitudinal study
+                                 multcorr=2,
+                                 sig=0.05, #significance level
+                                 prev.cut=0.90) #OTUs with proportion of zeroes greater than prev.cut are not included in the analysis
+
+res <- comparison_test_treat$W.taxa #taxa that significantly vary across factor level of interest
+write.table(res,"ANCOM_family_KruskallWallis_Genotype.txt",sep="\t",col.names=NA)
+res2 <- res[which(res$detected_0.7==TRUE),] 
+
+# Version 2 
+
+#### ANCOM test - Adjusted by Coral species, ANOVA
+comparison_test_treat=ANCOM.main(OTUdat=otu_test, #calling the OTU table
+                                 Vardat=map_test, #calling the metadata
+                                 adjusted=TRUE, #true if covariates are to be included for adjustment
+                                 repeated=FALSE, #repeated measure
+                                 main.var="Genotype", #main variable or fator
+                                 adj.formula= "Colony", #other factors to include
+                                 repeat.var=FALSE, #repeated measure
+                                 long = FALSE, #longitudinal study
+                                 multcorr=2,
+                                 sig=0.05, #significance level
+                                 prev.cut=0.90) #OTUs with proportion of zeroes greater than prev.cut are not included in the analysis
+
+res3 <- comparison_test_treat$W.taxa #taxa that significantly vary across factor level of interest
+write.table(res3,"ANCOM_family_ANOVA_Genotype_adjColony.txt",sep="\t",col.names=NA)
+res4 <- res[which(res3$detected_0.7==TRUE),] 
+
+sig_sites <- glue::glue_collapse(droplevels(factor(res2$otu.names)), sep = ", ") #this is to get a list of the families that are different
+# For plotting, I print out the family names so I can copy into column names
+print(sig_sites)
+#Alphaproteobacteria, Francisellaceae, Desulfobacteraceae, JGI_0000069.P22, Pirellulaceae, Pseudomonadaceae, Halomonadaceae, Woesearchaeia, Alteromonadaceae, Clade_III, Marinimicrobia_.SAR406_clade., Puniceicoccaceae, S25.593, Fusobacteriaceae, Xenococcaceae, Phycisphaeraceae, PB19
+
+#Calculate relative abundance; remember to adjust number of columns for your dataset
+datc_relabund <-  sweep(datc[,4:560], 1, rowSums(datc[,4:560]), '/')
+datc_relnames <- cbind(datc[,1:3],datc_relabund)
+
+#only select the significant families; note that for family names that include punctuation you need to enclose the name with quotation marks
+sig_dis <- select(datc_relnames, Sample, Genotype, Colony, Alphaproteobacteria, Francisellaceae, Desulfobacteraceae, "JGI_0000069-P22", Pirellulaceae, Pseudomonadaceae, Halomonadaceae, Woesearchaeia, Clade_III, "Marinimicrobia_(SAR406_clade)", Puniceicoccaceae, "S25-593", Fusobacteriaceae, Xenococcaceae, Phycisphaeraceae, PB19)
+sig_long <- melt(sig_dis, id.vars=c("Sample","Genotype","Colony"),variable.name="Family",value.name="Proportion")
+sum_sig <- Rmisc::summarySE(sig_long, measurevar = "Proportion", groupvars = c("Genotype","Family"), na.rm=TRUE)
+
+# here I am setting colors for my dataset
+cols<-c("G"="#009E73","R"="#D55E00","Y"="#F0E442")
+sum_sig$Genotype<-factor(sum_sig$Genotype, levels=c("G","R","Y"))
+
+# example figure from ANCOM test results
+###################### FIGURE 5 Differentially abundant families by coral genotype 
+  
+pdf("ANCOM_Families_Genotype.pdf",width=8.5)
+fams <- ggplot(sum_sig, aes(x=Family, y=Proportion+0.001))+
+  geom_point(size=4, aes(fill=Genotype,shape=Genotype))+
+  scale_fill_manual(values=cols)+
+  scale_shape_manual(values=c(21,22,24))+
+  coord_flip()+
+  theme_bw()+
+  theme(axis.text.x=element_text(size=14))+
+  theme(axis.text.y=element_text(size=14))+
+  theme(axis.title.x=element_text(size=14))+
+  theme(axis.title.y=element_text(size=14))+
+  theme(legend.justification=c(1,1), legend.position=c(1,1))+
+  geom_errorbar(aes(ymin=Proportion+0.001-se, ymax=Proportion+0.001+se), width=.1)+
+  theme(legend.title = element_blank())+
+  scale_y_log10(breaks = trans_breaks("log10", function(x) 10^x),labels = trans_format("log10", math_format(10^.x)))+
+  theme(legend.text = element_text(size=12))
+fams
+dev.off()
+
+
+```
+
+
+
+
+
+
