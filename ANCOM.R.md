@@ -107,8 +107,7 @@ ancom.W = function(otu_data,var_data,
   diag(b)  <- NA
   ind.1    <- lower.tri(b)
   b[ind.1] <- t(b)[ind.1]
-
-  #########################################
+ 
   ### Conservative
   if(multcorr==1){
     W <- apply(b,1,function(x){
@@ -173,6 +172,55 @@ ANCOM.main = function(OTUdat,Vardat,
 }
 ```
 
-[ANCOM.R](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/ANCOM.R)
+The above script is also found here: [ANCOM.R](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/ANCOM.R)
 
-Once that has been run, you can 
+Once that has been run, you can apply to your dataset.
+
+In the following example, I am first aggragating my ASVs at the family level, so I will use ANCOM to test differentially abundant bacterial families. You can apply ANCOM at any level of classification that you want (ASV, genus, family), this will depend on your research questions.
+
+```R
+# Read in unfiltered ASV table (only chloroplasts and mitochondria removed)
+otu <- read.table("silva_nochloronomito_otu_table.txt",sep="\t",header=TRUE, row.names=1)
+taxon <- read.table("silva_nochloronomito_taxa_table.txt",sep="\t",header=TRUE,row.names=1)
+samples<-read.table("metadata.txt",sep="\t",header=T,row.names=1)
+
+# Create phyloseq object from 3 data tables
+OTU = otu_table(otu, taxa_are_rows=FALSE)
+taxon<-as.matrix(taxon)
+TAX = tax_table(taxon)
+sampledata = sample_data(samples)
+ps <- phyloseq(otu_table(otu, taxa_are_rows=FALSE), 
+               sample_data(samples), 
+               tax_table(taxon))
+ps
+get_taxa_unique(ps, "Family")
+
+# Group the ASVs based on family
+dat <- tax_glom(ps, taxrank = "Family")
+
+# Melt the data, so it's like a dataframe
+datm <- psmelt(dat)
+
+# Cast the new datatable with columns that are of interest. This will need to be modified for your project, example below from Nicole's nursery _Acropora_ project
+datc <- data.table::dcast(datm, Sample + Genotype + Colony ~ Family, value.var = 'Abundance', fun.aggregate = sum)
+
+# Get dimensions of the table
+dim(datc) 
+
+# Adjust column selection according to number of families (557 families plus three columns of metadata=560)
+otud <- datc[,c(1,4:560)] #select the first column, and then all of the taxa columns  
+colnames(otud)[1] <- "Sample.ID" #rename the first column to Sample.ID - this is to match ANCOM syntax
+
+metadat <- sample_data(ps) #get the sample data
+metadat <- as.data.frame(as.matrix(metadat)) #make into into a matrix
+# at this point, my sample id numbers are the row names, not a separate column, move row names to column with dplylr
+
+metadat <- tibble::rownames_to_column(metadat, "Sample.ID") #make sure the sample names column is called Sample.ID
+
+names(otud) <- make.names(names(otud)) #get the names from the table for 
+otu_test <- otud #rename otud to otu_test, for syntax in ANCOM
+
+metadat <- select(metadat, c("Sample.ID","Genotype","Colony")) # use select to only use treatment columns of interest
+map_test <- metadat #rename map_TEst
+Vardat <- map_test #specify that this for Vardat - ANCOM syntax
+```
