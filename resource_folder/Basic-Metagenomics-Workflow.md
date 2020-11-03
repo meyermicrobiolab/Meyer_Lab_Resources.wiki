@@ -192,6 +192,8 @@ cd $SLURM_SUBMIT_DIR
 
 module load binsanity
 simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_megahit_out/final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/Halodule/HH0818_simple.fasta
+module unload binsanity
+# will get perl error if not unloaded
 
 module load bowtie2
 mkdir HH0818_map/
