@@ -191,7 +191,7 @@ cd $SLURM_SUBMIT_DIR
 ###### You can simplify definition lines from the MegaHit assembly with binsanity as below or from IMG fastas using the sed one-liner in the wiki
 
 module load binsanity
-simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_megahit_out/final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/Halodule/HH0818_simple.fasta
+simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_megahit_out/HH0818_final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/Halodule/HH0818_simple.fasta
 module unload binsanity
 # will get perl error if not unloaded
 
