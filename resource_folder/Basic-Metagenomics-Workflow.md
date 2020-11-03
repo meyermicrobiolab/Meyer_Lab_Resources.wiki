@@ -200,9 +200,9 @@ bowtie2-build -f ../HH0818_simple.fasta map_HH0818
 bowtie2 -q --phred33 -x map_HH0818 -1 ../HH0818-QUALITY_PASSED_R1_cut.fastq.gz -2 ../HH0818-QUALITY_PASSED_R2_cut.fastq.gz -S map_HH0818.sam
 
 module load samtools
-samtools view -bS -o map_McAH.bam map_McAH.sam
-samtools sort map_McAH.bam -o map_McAH_sort.bam
-samtools index map_McAH_sort.bam
+samtools view -bS -o map_HH0818.bam map_HH0818.sam
+samtools sort map_HH0818.bam -o map_HH0818_sort.bam
+samtools index map_HH0818_sort.bam
 
 cd ../
 
