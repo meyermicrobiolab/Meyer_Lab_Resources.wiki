@@ -81,7 +81,15 @@ This is one that I do suggest running as a SLURM job just because of how long it
 
 ### Generate Genome Database
 
-You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example [external-genomes.txt](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/blob/master/Anvio/external-genomes.txt). Make sure you have this in the same folder as all of your .db files.
+You will need to make tab delimited text file called _external-genomes.txt_. At its simplest it should contain the name of the genome and its contig.db path. This is an example external-genomes.txt. 
+
+name	contigs_db_path
+Name_01	/path/to/contigs-01.db
+Name_02	/path/to/contigs-02.db
+Name_03	/path/to/contigs-03.db
+(…)	(…)
+
+Make sure you have this in the same folder as all of your .db files.
 
           module load anvio
           anvi-gen-genomes-storage -e external-genomes.txt -o _inputNameOfProject_-GENOMES.db --gene-caller Prodigal
