@@ -101,3 +101,5 @@
 * [Graduate students](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Graduate-Student-Funding-Opportunities)
 * [Harvard list of postdoctoral opportunities](https://research.fas.harvard.edu/postdoc_opportunities)
 * [Smith Fellows - David H. Smith Conservation Research Fellowship (post-doctoral)](https://conbio.org/mini-sites/smith-fellows/)
+
+### Microscopy Documents/Resources
