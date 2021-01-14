@@ -14,4 +14,5 @@ Filtration for DAPI Staining (Cell Counts)
 13.	Place a small drop of vectashield on top of the filter and cover with a cover slip. Gently press down on cover slip to spread vectashield across filter. Place a drop of immersion oil on top of cover slip and view under oil immersion on scope.
 14.	 View under UV filter on scope. 
 
+
 0.1 mg/mL = 100 μg/mL 
