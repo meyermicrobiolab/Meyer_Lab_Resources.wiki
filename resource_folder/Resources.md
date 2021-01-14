@@ -103,4 +103,4 @@
 * [Smith Fellows - David H. Smith Conservation Research Fellowship (post-doctoral)](https://conbio.org/mini-sites/smith-fellows/)
 
 ### Microscopy Documents/Resources
-* [DAPI staining/cell counts]
+* DAPI staining/cell counts
