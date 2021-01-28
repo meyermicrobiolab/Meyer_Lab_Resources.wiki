@@ -17,6 +17,9 @@ Type "BiocManager" into the "Package" blank and click "Install." BiocManager wil
 * phyloseq
 
 ```R
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
 BiocManager::install("dada2")
 ```
 ```R
