@@ -12,20 +12,17 @@ devtools::install_github("ggloor/ALDEx_bioc")
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```
 
-Type "BiocManager" into the "Package" blank and click "Install." BiocManager will allow you to install: 
+Type "BiocManager" into the "Package" blank and click "Install." BiocManager (aka Bioconductor) will allow you to install: 
 * dada2 
 * phyloseq
 
 ```R
-if (!requireNamespace("BiocManager", quietly = TRUE))
-    install.packages("BiocManager")
-
 BiocManager::install("dada2")
 ```
 ```R
-if(!requireNamespace("BiocManager")){
-  install.packages("BiocManager")
-}
+BiocManager::install("ShortRead")
+```
+```R
 BiocManager::install("phyloseq")
 ```
 
