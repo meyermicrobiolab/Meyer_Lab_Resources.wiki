@@ -23,6 +23,9 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 BiocManager::install("dada2")
 ```
 ```R
+if(!requireNamespace("BiocManager")){
+  install.packages("BiocManager")
+}
 BiocManager::install("phyloseq")
 ```
 
