@@ -10,8 +10,8 @@ Every year:
 
 International Meetings:
 
-* **[International Coral Reef Society](https://www.icrs2020.de/)** (meetings every 4 yrs); July 5-10, 2020, Bremen, Germany
-* **[International Symbiosis Society & Holobiont Mtg.](http://iss-symbiosis.org/)** (meetings every 3 yrs); July 18-23, 2021, Lyon, France
+* **[International Coral Reef Society](https://www.icrs2020.de/)** (meetings every 4 yrs); July 2022, Bremen, Germany
+* **[International Symbiosis Society & Holobiont Mtg.](http://iss-symbiosis.org/)** (meetings every 3 yrs)
 * **[International Society for Microbial Ecology](https://www.isme-microbes.org/symposia)** (meetings every 2 yrs); Summer 2022, Cape Town, South Africa
 
 National Meetings:
