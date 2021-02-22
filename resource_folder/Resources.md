@@ -8,7 +8,7 @@
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) 
 * [How to Learn Coding as a Biologist](https://medium.com/dev-genius/how-to-learn-coding-as-a-biologist-95032b67c971)
-* [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
+
 
 
 ### R Resouces
@@ -37,6 +37,7 @@
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
 * [From Data to Viz - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
+* [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [ggenes - plot gene clusters with customized gene lengths, colors](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
 
 ### Molecular Lab
@@ -46,21 +47,23 @@
 
 ### 16S Amplicon Library Analysis
 
-* [Phinch](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Phinch)
-*  [QIIME 2](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
 * [Start here with Amplicons](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-to-get-started-with-Amplicon-Analysis)
+* [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
+* [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
+* [Phinch](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Phinch)
+* [QIIME 2](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
 * [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
 * [DADA2 Tutorial](https://benjjneb.github.io/dada2/tutorial.html)
 * [Phyloseq Tutorials](https://joey711.github.io/phyloseq/tutorials-index.html)
 * [Intro to multivariate data analysis using vegan](https://github.com/gavinsimpson/intro-vegan-webinar-july-2020)
-* [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
-* [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [ANCOM function - must be run first before applying to data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/ANCOM.R)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 * [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
 * [Time Series Analysis](https://github.com/arcoenen/analyzing_microbiome_timeseries)
 * [Corncob tutorial](https://rdrr.io/github/bryandmartin/corncob/f/vignettes/corncob-intro.Rmd)
+* [Microbiome R pkg](https://microbiome.github.io/tutorials/)
+
 
 
 ### Genomic/MetaGenomic
