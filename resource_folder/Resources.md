@@ -6,7 +6,9 @@
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
+* [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) 
 * [How to Learn Coding as a Biologist](https://medium.com/dev-genius/how-to-learn-coding-as-a-biologist-95032b67c971)
+* [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 
 
 ### R Resouces
@@ -83,10 +85,8 @@
 
 * [**Writing tips**](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips) 
 * [How to Write a Response to Reviewers](https://telliamedrevisited.wordpress.com/2020/07/15/how-to-write-a-response-to-reviewers-in-ten-easy-steps/)
-* [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [Outreach Ideas](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Outreach-Ideas)
 * [Professional Development tools](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Professional-Development-tools)  
-* [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics)   
 * [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
 * [9 tips for successful postdoc](https://blog.addgene.org/nine-tips-for-a-successful-postdoctoral-experience?gclid=Cj0KCQjwivbsBRDsARIsADyISJ-asMkIhdfLD9WFboyv6PoGgex5w4RRMY-nwutcCLzoNMbUqSVeot4aAnDEEALw_wcB)  
 * [DiversifyMicrobiology - self-nominate (with PhD), search for seminar speakers, etc. includes links to other collections of diverse speakers too](https://diversifymicrobiology.github.io/)
