@@ -12,9 +12,7 @@ dis.treat2<-dis.treat[grepl("Montastraea cavernosa",dis.treat$Coral),]
 
 Subset more than one group at a time
 ```R
-
 psHighLow<-subset_samples(ps5acer2, treatment %in% c("0.5","6"))
-
 ```
 
 
