@@ -3,6 +3,8 @@ Bioinformatics Workshop I: Amplicons
 
 Working on small dataset from a tank-based [probiotics trial](https://github.com/meyermicrobiolab/Probiotics_Trials)
 
+[Zoom recording](https://ufl.zoom.us/rec/share/c5CWzXrSv5DL8Q3En4B7yu280xt_kbgI0xEc04Aw2_C7WgbwW2rXspsQsEsYvM_e.PDD-vcLs-ii76coB)
+
 ### 12/18/2020
 Outdoor potluck at Depot Park
 
