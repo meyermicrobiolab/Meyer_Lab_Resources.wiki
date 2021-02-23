@@ -10,6 +10,14 @@ OR
 dis.treat2<-dis.treat[grepl("Montastraea cavernosa",dis.treat$Coral),]
 ```
 
+Subset more than one group at a time
+```R
+
+psHighLow<-subset_samples(ps5acer2, treatment %in% c("0.5","6"))
+
+```
+
+
 
 **I want to create a new dataframe (dis.treat3), getting rid of the rows with "Orbicella faveolata"**
 ```R
