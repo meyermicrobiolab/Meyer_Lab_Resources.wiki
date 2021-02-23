@@ -1,3 +1,11 @@
+### 02/23/2021
+Bioinformatics Workshop I: Amplicons
+
+Working on small dataset from a tank-based [probiotics trial](https://github.com/meyermicrobiolab/Probiotics_Trials)
+
+### 12/18/2020
+Outdoor potluck at Depot Park
+
 ### 11/20/2020
 Monica will present on the disease outbreak in the coral nursery in Little Cayman
 
