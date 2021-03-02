@@ -31,11 +31,14 @@
 
 
 ### Rename a directory of fastq.gz files
-I wanted to add a suffix (here "-A") to my amplicon files after cutadapt.
+I wanted to add a suffix (here "-A") to my amplicon files after cutadapt. Use command line to navigate to the directory containing files to be edited then copy and paste in the following for forward reads:
 
 `for f in *R1_cut.fastq.gz; do`
     `mv -- "$f" "${f%_*_L001_R1_cut.fastq.gz}-A_R1_cut.fastq.gz"`
 `done`
+
+
+Now for the reverse reads:
 
 `for f in *R2_cut.fastq.gz; do`
     `mv -- "$f" "${f%_*_L001_R2_cut.fastq.gz}-A_R2_cut.fastq.gz"`
