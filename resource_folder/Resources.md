@@ -20,6 +20,7 @@
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
 * [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
 * [R Color Palettes: Paletteer](https://emilhvitfeldt.github.io/paletteer/)
+* [R Color Palettes: Woods Hole](https://github.com/shu251/PaletteWoodsHole)
 * [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) (for multi-panel ggplot2 figures)
 * [patchwork](https://github.com/thomasp85/patchwork) (also for multi-panel ggplot2 figures)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
