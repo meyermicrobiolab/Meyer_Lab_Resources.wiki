@@ -1,3 +1,11 @@
+### 03/23/2021
+Bioinformatics Workshop II: Genome Assembly
+
+[List of Probiotic Genomes to Assemble](https://uflorida-my.sharepoint.com/:x:/g/personal/juliemeyer_ufl_edu/EXjNkjEa0NRPmBfDwZBUSpoBhb3htrT4TIvvp0z38YgMew?e=iU1UP9)
+
+Zoom recording
+
+
 ### 02/23/2021
 Bioinformatics Workshop I: Amplicons
 
