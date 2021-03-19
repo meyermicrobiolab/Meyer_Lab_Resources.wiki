@@ -2,6 +2,9 @@ Our lab's research computing subscription supports a directory at /blue/juliemey
 Each lab member will have a home directory at /blue/juliemeyer/[user].
 Your user name is the same as your gatorlink id.
 
+When connecting via FTP, select SFTP (SSH Secure File Transfer Protocol). The server name will be **sftp.rc.ufl.edu**, use your own gatorlink id and password. 
+The first time you use Cyberduck you will need to navigate to the lab directory. In the main menu select **Go > Go to folder** and then type in the full path to the lab directory: **/blue/juliemeyer/**. You can create a bookmark that will reopen every time you open the program.
+
 # Logging into HiPerGator (hpg)
 First, you will need to request a UFRC (UF Research Computing) account. You will need a terminal program to talk to hpg and you will likely want an SFTP (secure file transfer protocol) program to look at the files on hpg. On a mac, I use iTerm for my terminal and Cyberduck for my sftp, but you may feel free to use other programs if you are more familiar with them. Options on windows machines will be different.
 
