@@ -48,7 +48,7 @@ pair_2 = MM17-34_S10_L001_R2_001.fastq.gz
 pwd; hostname; date
 
 module load fastqc
-#fastqc *.fastq.gz
+fastqc *.fastq.gz
 
 ### create config files for each library
 
