@@ -91,9 +91,9 @@ An example of SLURM script header for using the "burst" quality of service with 
 
 ```
 #!/bin/bash
-#SBATCH --job-name=map_binsanity_%j
-#SBATCH --output=map_binsanity_%j.log
-#SBATCH --error=map_binsanity_%j.err
+#SBATCH --job-name=map_%j
+#SBATCH --output=map_%j.log
+#SBATCH --error=map_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
 #SBATCH --ntasks=1
