@@ -52,7 +52,7 @@ fastqc *.fastq.gz
 
 ### create config files for each library
 
-module load gcc/5.2.0 illumina-utils/2.3
+module load illumina-utils/2.11
 iu-filter-quality-minoche --visualize-quality-curves config_iu_MM17-34.txt
 
 module load cutadapt
