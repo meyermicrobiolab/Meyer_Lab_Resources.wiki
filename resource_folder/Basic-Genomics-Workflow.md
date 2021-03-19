@@ -1,5 +1,15 @@
-# Steps
-1. [Quality Control](#Step-1-is-always-Quality-Control)
+# Prep work that we will do together during Genome Assembly Party March 2021
+* Learn how to open terminal and file transfer protocol; Connect to hipergator; [additional details on HiPerGator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
+* Learn about research computing subscription and SLURM: Subscription, BURST, Development Node
+* Move your pair of sequencing reads to your own directory
+* Open up a dev node session and run fastqc 
+* Download and examine fastqc results
+* Open a text editor and write config file and script.
+* Upload script to hipergator and submit job
+* Learn how to check status of jobs
+
+# Steps for Genome Assembly
+1. [Quality Control](#step-1-is-always-quality-control)
 2. [Assembly](#step-2-assembly)
 3. [Assess Genome Quality](#step-3-assess-genome-quality)
 
@@ -9,35 +19,33 @@ We use the "Minoche" filtering method from illumina-utils (https://github.com/me
 This is an example config file. Change the "project_name" to your sample name and replace email and full path as appropriate for your data. When sequencing on the NextSeq, you will get 4 R1 reads and 4 R2 reads for each sample, simply list them all in the config file. The output of quality-filtered reads will be just a single R1 and a single R2 for the sample. Repeat for each metagenome library.
 ```
 [general]
-project_name = McAH
+project_name = MM17-34
 researcher_email = juliemeyer@ufl.edu
-input_directory = /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
-output_directory = /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
+input_directory = /blue/juliemeyer/share/March2021_genome_assembly_party/
+output_directory = /blue/juliemeyer/share/March2021_genome_assembly_party/
 
 [files]
-pair_1 = McAH_S14_L001_R1_001.fastq.gz, McAH_S14_L002_R1_001.fastq.gz, McAH_S14_L003_R1_001.fastq.gz, McAH_S14_L004_R1_001.fastq.gz
-pair_2 = McAH_S14_L001_R2_001.fastq.gz, McAH_S14_L002_R2_001.fastq.gz, McAH_S14_L003_R2_001.fastq.gz, McAH_S14_L004_R2_001.fastq.gz
+pair_1 = MM17-34_S10_L001_R1_001.fastq.gz
+pair_2 = MM17-34_S10_L001_R2_001.fastq.gz
 ```
 
-
 ## Sample script with minoche filtering, followed by cutadapt.
-The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on cutadapt processed reads at the end. Cutadapt, as used here, only trims adaptors off of the reads, so the read count won't change. (To see how many reads were trimmed with cutadapt, the data will be reported in the job's .err file.) Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
 ```
 #!/bin/bash
-#SBATCH --job-name=metag_%j
-#SBATCH --output=metag_%j.log
-#SBATCH --error=metag_%j.err
+#SBATCH --job-name=QC_%j
+#SBATCH --output=QC_%j.log
+#SBATCH --error=QC_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=60gb
-#SBATCH --time=120:00:00
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
 
-#
 pwd; hostname; date
-
-cd $SLURM_SUBMIT_DIR
 
 module load fastqc
 #fastqc *.fastq.gz
@@ -45,20 +53,7 @@ module load fastqc
 ### create config files for each library
 
 module load gcc/5.2.0 illumina-utils/2.3
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McAH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McAI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McBH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McBI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD1.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD2.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD3.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD4.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McEH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McEI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McGH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McGNI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McLGH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McLGI.txt
+iu-filter-quality-minoche --visualize-quality-curves config_iu_MM17-34.txt
 
 module load cutadapt
 files_cut=`ls | grep "QUALITY_PASSED_R1.fastq.gz"`
@@ -75,9 +70,29 @@ module load fastqc
 fastqc *cut.fastq.gz
 ```
 
-
 # Step 2 Assembly
 
+```
+#!/bin/bash
+#SBATCH --job-name=assemble_%j
+#SBATCH --output=assemble_%j.log
+#SBATCH --error=assemble_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+pwd; hostname; date
+
+module load spades
+module load quast
+
+spades.py --isolate -1 MM17-34-QUALITY_PASSED_R1_cut.fastq.gz -2 MM17-34-QUALITY_PASSED_R2_cut.fastq.gz -o MM17_34_assembly/
+```
 
 
 # Step 3 Assess Genome Quality
