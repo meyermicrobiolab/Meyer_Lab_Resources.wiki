@@ -1,4 +1,4 @@
-## Steps
+# Steps
 1. [Quality Control](#step-1-is-always-quality-control)
 2. [Assembly](#step-2-assembly)
 3. [Pull genomes (MAGS) out of assembled metagenomes](#step-3-pull-genomes-out-of-assembled-metagenomes)
@@ -12,8 +12,8 @@ This is an example config file. Change the "project_name" to your sample name an
 [general]
 project_name = McAH
 researcher_email = juliemeyer@ufl.edu
-input_directory = /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
-output_directory = /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
+input_directory = /blue/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
+output_directory = /blue/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
 
 [files]
 pair_1 = McAH_S14_L001_R1_001.fastq.gz, McAH_S14_L002_R1_001.fastq.gz, McAH_S14_L003_R1_001.fastq.gz, McAH_S14_L004_R1_001.fastq.gz
