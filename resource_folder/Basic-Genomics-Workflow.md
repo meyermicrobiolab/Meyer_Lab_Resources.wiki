@@ -112,6 +112,8 @@ The two primary ways I like to assess genome quality are with 1) quast and 2) Mi
 * antiSMASH analysis
 * VFDB (Virulence Factor Database) for genera related to human pathogens: Rickettsia, Vibrio, Clostridia
 * anvi'o pangenome visualization
+* submit original sequencing reads to NCBI's Sequence Read Archive
+* submit genome to GenBank
 
 
 
