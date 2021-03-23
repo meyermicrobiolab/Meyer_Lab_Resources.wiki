@@ -98,13 +98,21 @@ quast.py -o quast_MM17-34  MM17_34_assembly/contigs.fasta
 The two primary ways I like to assess genome quality are with 1) quast and 2) MiGA. At the end of your assembly script, you will run quast, which will produce a pdf summary of the assembly statistics. This will let you know how well the assembly performed. A good assembly will result in a small number of very long contigs (contiguous sequences). A poor assembly will result in a large number of small contigs. Quast will allow you to assess this, providing total assembled length, length of longest contig, number of contigs, etc. To assess how well you have captured the genome content (based on single-copy genes) and to show taxonomic identity based on genome content, you will use [MiGA Online](http://microbial-genomes.org/). For MiGA, create a free account and upload your fasta file of the assembly under the "NCBI Prok" box. Wait awhile for it to run and check on your results later.
 
 # Files to keep for publication and posterity:
+* original sequencing reads
+* final quality-filtered reads used for assembly
 * fastqc of original raw sequencing reads
 * fastqc of final quality-filtered reads used for assembly
 * quast report (pdf)
 * fasta of assembled genome (rename it with strain name, for example, "MM17-34_contigs.fasta" instead of "contigs.fasta")
 * MiGA Online results: Genus (or lowest taxonomy with high certainty), % Completeness, % Contamination, Quality rating (High, Excellent)
 
-# What to do with an Assembled Genome
+# Next Steps with an Assembled Genome
+* annotation of genes - prokka
+* pangenome analysis - roary
+* antiSMASH analysis
+* VFDB (Virulence Factor Database) for genera related to human pathogens: Rickettsia, Vibrio, Clostridia
+* anvi'o pangenome visualization
+
 
 
 
