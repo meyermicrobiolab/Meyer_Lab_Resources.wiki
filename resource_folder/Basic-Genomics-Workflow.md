@@ -72,7 +72,7 @@ do
 	R1_cut=`echo $R1 | cut -d R -f1`R1_cut.fastq.gz
 	R2=`echo $R1 | cut -d R -f1`R2.fastq.gz
 	R2_cut=`echo $R1 | cut -d R -f1`R2_cut.fastq.gz
-	cutadapt -a CTGTCTCTTATACACATCT -A AGATGTGTATAAGAGACAG -o $R1_cut -p $R2_cut $R1 $R2
+	cutadapt -b CTGTCTCTTATACACATCT -B AGATGTGTATAAGAGACAG -o $R1_cut -p $R2_cut $R1 $R2
 done
 
 fastqc *_R*_cut.fastq.gz
