@@ -80,13 +80,16 @@ fastqc *trimmed_paired_R*.fastq.gz
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
+#!/usr/bin/env python
 
 pwd; hostname; date
 
 module load spades
+spades.py --isolate -1 MM17-34_trimmed_paired_R1.fastq.gz -2 MM17-34_trimmed_paired_R2.fastq.gz -o MM17_34_assembly/
+
 module load quast
 
-spades.py --isolate -1 MM17-34-trimmed_paired_R1_cut.fastq.gz -2 MM17-34-trimmed_paired_R2_cut.fastq.gz -o MM17_34_assembly/
+
 ```
 
 
