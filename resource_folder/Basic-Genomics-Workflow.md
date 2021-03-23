@@ -88,6 +88,7 @@ module load spades
 spades.py --isolate -1 MM17-34_trimmed_paired_R1.fastq.gz -2 MM17-34_trimmed_paired_R2.fastq.gz -o MM17_34_assembly/
 
 module load quast
+quast.py -o quast_MM17-34  MM17_34_assembly/contigs.fasta
 
 
 ```
@@ -100,7 +101,7 @@ The two primary ways I like to assess genome quality are with 1) quast and 2) Mi
 * fastqc of original raw sequencing reads
 * fastqc of final quality-filtered reads used for assembly
 * quast report (pdf)
-* fasta of assembled genome
+* fasta of assembled genome (rename it with strain name, for example, "MM17-34_contigs.fasta" instead of "contigs.fasta")
 * MiGA Online results: Genus (or lowest taxonomy with high certainty), % Completeness, % Contamination, Quality rating (High, Excellent)
 
 # What to do with an Assembled Genome
