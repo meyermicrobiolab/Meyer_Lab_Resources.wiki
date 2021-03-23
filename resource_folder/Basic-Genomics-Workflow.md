@@ -31,7 +31,7 @@ pair_1 = MM17-34_S10_L001_R1_001.fastq.gz
 pair_2 = MM17-34_S10_L001_R2_001.fastq.gz
 ```
 
-## Sample script for trimmomatic.
+## Sample script for minoche quality filtering and trimmomatic to remove illumina adaptors and nextera transposases
 
 ```
 #!/bin/bash
