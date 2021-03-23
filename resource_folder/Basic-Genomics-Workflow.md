@@ -75,7 +75,7 @@ do
 	cutadapt -a CTGTCTCTTATACACATCT -A AGATGTGTATAAGAGACAG -o $R1_cut -p $R2_cut $R1 $R2
 done
 
-fastqc *cut_R*.fastq.gz
+fastqc *_R*_cut.fastq.gz
 ```
 
 # Step 2 Assembly
