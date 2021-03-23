@@ -75,7 +75,7 @@ do
 	cutadapt -b CTGTCTCTTATACACATCT -B AGATGTGTATAAGAGACAG -o $R1_cut -p $R2_cut $R1 $R2
 done
 
-fastqc *_R*_cut.fastq.gz
+fastqc *cut.fastq.gz
 ```
 
 # Step 2 Assembly
@@ -99,7 +99,7 @@ pwd; hostname; date
 module load spades
 module load quast
 
-spades.py --isolate -1 MM17-34-QUALITY_PASSED_R1_cut.fastq.gz -2 MM17-34-QUALITY_PASSED_R2_cut.fastq.gz -o MM17_34_assembly/
+spades.py --isolate -1 MM17-34-trimmed_paired_R1_cut.fastq.gz -2 MM17-34-trimmed_paired_R2_cut.fastq.gz -o MM17_34_assembly/
 ```
 
 
