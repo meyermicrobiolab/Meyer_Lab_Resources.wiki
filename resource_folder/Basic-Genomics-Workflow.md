@@ -59,23 +59,10 @@ gzip *.fastq
 
 #remove illumina adaptors
 module load trimmomatic
-trimmomatic PE -phred33 -summary trim_stats.txt MM17-34-QUALITY_PASSED_R1.fastq.gz MM17-34-QUALITY_PASSED_R2.fastq.gz MM17-34_trimmed_paired_R1.fastq.gz MM17-34_trimmed_unpaired_R1.fastq.gz MM17-34_trimmed_paired_R2.fastq.gz MM17-34_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+trimmomatic PE -phred33 -summary trim_stats.txt MM17-34-QUALITY_PASSED_R1.fastq.gz MM17-34-QUALITY_PASSED_R2.fastq.gz MM17-34_trimmed_paired_R1.fastq.gz MM17-34_trimmed_unpaired_R1.fastq.gz MM17-34_trimmed_paired_R2.fastq.gz MM17-34_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 fastqc *trimmed_paired_R*.fastq.gz
 
-#remove nextera sequences
-module load cutadapt
-files_cut=`ls | grep "trimmed_paired_R1.fastq.gz"`
-
-for R1 in $files_cut
-do
-	R1_cut=`echo $R1 | cut -d R -f1`R1_cut.fastq.gz
-	R2=`echo $R1 | cut -d R -f1`R2.fastq.gz
-	R2_cut=`echo $R1 | cut -d R -f1`R2_cut.fastq.gz
-	cutadapt -b CTGTCTCTTATACACATCT -B AGATGTGTATAAGAGACAG -n 4 -o $R1_cut -p $R2_cut $R1 $R2
-done
-
-fastqc *cut.fastq.gz
 ```
 
 # Step 2 Assembly
