@@ -12,7 +12,10 @@ Bioinformatics Workshop II: Genome Assembly, following the [Basic Genomics Workf
 
 [List of Probiotic Genomes to Assemble](https://uflorida-my.sharepoint.com/:x:/g/personal/juliemeyer_ufl_edu/EXjNkjEa0NRPmBfDwZBUSpoBhb3htrT4TIvvp0z38YgMew?e=iU1UP9)
 
-Zoom recording
+Zoom recording 1 (group meeting)
+
+Zoom recording 2 (follow-up steps)
+
 
 
 ### 02/23/2021
