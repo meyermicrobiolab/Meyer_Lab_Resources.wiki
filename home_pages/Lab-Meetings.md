@@ -14,7 +14,7 @@ Bioinformatics Workshop II: Genome Assembly, following the [Basic Genomics Workf
 
 Zoom recording 1 (group meeting)
 
-Zoom recording 2 (follow-up steps)
+[Zoom recording 2 (follow-up steps)](https://ufl.zoom.us/rec/share/JlDFChpWAKoUc6DVpAzp0mbMtDUNvQsngdIkai9mT94a_FGWa8kznA5Dp1S8p-MK.wJ0B0agbQDaOcR86?startTime=1616589685000)
 
 
 
