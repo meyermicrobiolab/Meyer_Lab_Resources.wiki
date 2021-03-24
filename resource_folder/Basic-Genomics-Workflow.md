@@ -3,8 +3,7 @@
 * Learn about research computing subscription and SLURM: Subscription, BURST, Development Node
 * Move your pair of sequencing reads to your own directory
 * Open up a dev node session and run fastqc 
-`module load fastqc
-fastqc *fastq.gz` 
+`module load fastqc` then `fastqc *fastq.gz` 
 * Download and examine fastqc results
 * Open a text editor and write config file and script.
 * Upload script to hipergator and submit job
