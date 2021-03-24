@@ -1,5 +1,14 @@
+### 04/20/21
+Bioinformatics Workshop III: Making publication-ready figures using R and Inkscape
+
+[Get Inkscape here](https://inkscape.org/release/inkscape-1.0.2/)
+
+Zoom recording
+
+
+
 ### 03/23/2021
-Bioinformatics Workshop II: Genome Assembly
+Bioinformatics Workshop II: Genome Assembly, following the [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
 
 [List of Probiotic Genomes to Assemble](https://uflorida-my.sharepoint.com/:x:/g/personal/juliemeyer_ufl_edu/EXjNkjEa0NRPmBfDwZBUSpoBhb3htrT4TIvvp0z38YgMew?e=iU1UP9)
 
