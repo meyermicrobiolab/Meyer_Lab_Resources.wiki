@@ -109,3 +109,4 @@
 
 ### Microscopy Documents/Resources
 * [DAPI staining/cell counts](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/DAPI-staining-(cell-counts))
+* [e-book: Fluorescence In-Situ Hybridization (FISH) for Microbial Cells](https://link.springer.com/book/10.1007/978-1-0716-1115-9)
