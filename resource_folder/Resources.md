@@ -37,6 +37,7 @@
 * [IAN symbol library](https://ian.umces.edu/symbols/#_Overview)
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
+* [What to consider when visualizing data for colorblind readers](https://blog.datawrapper.de/colorblindness-part2/)
 * [From Data to Viz - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [ggenes - plot gene clusters with customized gene lengths, colors](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
