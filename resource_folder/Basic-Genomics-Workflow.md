@@ -13,6 +13,7 @@
 1. [Quality Control](#step-1-is-always-quality-control)
 2. [Assembly](#step-2-assembly)
 3. [Assess Genome Quality](#step-3-assess-genome-quality)
+4. [Generate Scripts and Files](#generate-scripts-and-files)
 
 # Step 1 is always Quality Control
 We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
@@ -99,6 +100,13 @@ I have previously added the quast function at the end of my assembly script, but
 module load quast
 quast.py -o quast_MM17-34  MM17_34_assembly/contigs.fasta
 ```
+# Generate Scripts and Files
+There is a python script in the repository for our resource page. You can download it [here](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/commit/5fca222ed55cfc1bf871595d2aec96eb6201b8a6). Place the file in the folder where all of your R1 and R2 reads are. Make sure that those are the only files in the folder. Then run the script.
+
+```
+python make_genome_assembly_files.py _your_email_here
+```
+It will generate config files for all your pairs, and the 3 batch files (1_qualityControl.txt, 2_assembly.txt, 3_quast.txt) to use. 
 
 # Files to keep for publication and posterity:
 * original sequencing reads
