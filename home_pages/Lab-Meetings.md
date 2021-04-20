@@ -3,7 +3,7 @@ Bioinformatics Workshop III: Making publication-ready figures using R and Inksca
 
 [Get Inkscape here](https://inkscape.org/release/inkscape-1.0.2/)
 
-Zoom recording
+[Zoom recording](https://ufl.zoom.us/rec/share/MEKB7fwiLkTQq4ehAJ7abfXIN7ShoJhl-GISE1Z8RZtux4eVq6G4dIAcgIj7YQ.bx9Ti3IsOwPwMzuV)
 
 [Riffomonas youtube channel (Pat Schloss)](https://www.youtube.com/channel/UCGuktEl5InrcxPfCjmPWxsA)
 
