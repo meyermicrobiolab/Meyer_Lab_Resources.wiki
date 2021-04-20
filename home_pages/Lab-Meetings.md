@@ -5,6 +5,9 @@ Bioinformatics Workshop III: Making publication-ready figures using R and Inksca
 
 Zoom recording
 
+[Riffomonas youtube channel (Pat Schloss)](https://www.youtube.com/watch?v=KzV6XJ6yxBw)
+
+
 
 
 ### 03/23/2021
