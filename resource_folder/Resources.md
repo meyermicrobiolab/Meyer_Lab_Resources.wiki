@@ -60,6 +60,7 @@
 * [Intro to multivariate data analysis using vegan](https://github.com/gavinsimpson/intro-vegan-webinar-july-2020)
 * [Phyloseq Object to LEfSe](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-Phyloseq-amplicon-data-for-LEfSe)
 * [ANCOM function - must be run first before applying to data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/ANCOM.R)
+* [MicroViz - microbiome data analysis](https://david-barnett.github.io/microViz/)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 * [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
 * [Time Series Analysis](https://github.com/arcoenen/analyzing_microbiome_timeseries)
