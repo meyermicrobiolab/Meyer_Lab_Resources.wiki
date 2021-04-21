@@ -7,6 +7,47 @@ Bioinformatics Workshop III: Making publication-ready figures using R and Inksca
 
 [Riffomonas youtube channel (Pat Schloss)](https://www.youtube.com/channel/UCGuktEl5InrcxPfCjmPWxsA)
 
+Thank you, Sara! ---> [how to export plots as .svg, .png, .jpeg, .tiff, etc.](https://r-coder.com/save-plot-r/): this turns out to be very similar to  exporting a pdf
+
+```r
+#export as pdf
+pdf("kor.pdf",width=11)
+
+#plotting commands
+p2<-ggplot(KORmetadat,aes(Date,CopyPERng))+
+  geom_boxplot()+
+  geom_jitter(aes(color=HealthState))+
+  facet_grid(.~Treatment)+
+  theme(axis.title.x=element_blank())+
+  theme_bw()+
+  theme(text=element_text(size=24,face="bold"))+
+  ylab("copies of korormicin per ng DNA")+
+  scale_color_manual(values=palette)
+p2
+
+#close the graphics device
+dev.off()
+```
+
+```r
+#export as svg (for inkscape)
+svg("kor.svg",width=11)
+
+#plotting commands
+p2<-ggplot(KORmetadat,aes(Date,CopyPERng))+
+  geom_boxplot()+
+  geom_jitter(aes(color=HealthState))+
+  facet_grid(.~Treatment)+
+  theme(axis.title.x=element_blank())+
+  theme_bw()+
+  theme(text=element_text(size=24,face="bold"))+
+  ylab("copies of korormicin per ng DNA")+
+  scale_color_manual(values=palette)
+p2
+
+#close the graphics device
+dev.off()
+```
 
 
 
