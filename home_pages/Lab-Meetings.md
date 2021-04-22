@@ -7,7 +7,7 @@ Bioinformatics Workshop III: Making publication-ready figures using R and Inksca
 
 [Riffomonas youtube channel (Pat Schloss)](https://www.youtube.com/channel/UCGuktEl5InrcxPfCjmPWxsA)
 
-Thank you, Sara! ---> [how to export plots as .svg, .png, .jpeg, .tiff, etc.](https://r-coder.com/save-plot-r/): this turns out to be very similar to  exporting a pdf
+Thank you, Sara! ---> [how to export plots as .svg, .png, .jpeg, .tiff, etc.](https://r-coder.com/save-plot-r/): the link (toward the bottom of the page) has other options for tweaking your exports, in my example below, I have only dictated the width, but the link shows how to add a background color, size of the page, etc. This turns out to be very similar to  exporting a pdf.
 
 ```r
 #export as pdf
