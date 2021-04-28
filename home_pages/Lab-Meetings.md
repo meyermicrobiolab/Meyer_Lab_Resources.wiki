@@ -10,7 +10,7 @@ Bioinformatics Workshop III: Making publication-ready figures using R and Inksca
 Thank you, Sara! ---> [how to export plots as .svg, .png, .jpeg, .tiff, etc.](https://r-coder.com/save-plot-r/): the link (toward the bottom of the page) has other options for tweaking your exports, in my example below, I have only dictated the width, but the link shows how to add a background color, size of the page, etc. This turns out to be very similar to  exporting a pdf.
 
 ```r
-#export as pdf
+# name the pdf to be exported
 pdf("kor.pdf",width=11)
 
 #plotting commands
@@ -30,7 +30,7 @@ dev.off()
 ```
 
 ```r
-#export as svg (for inkscape)
+# name the svg to be exported (for inkscape)
 svg("kor.svg",width=11)
 
 #plotting commands
