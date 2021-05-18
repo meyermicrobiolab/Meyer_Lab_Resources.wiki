@@ -16,7 +16,7 @@
 4. [Generate Scripts and Files](#generate-scripts-and-files)
 
 # Step 1 is always Quality Control
-We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
+We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by trimmomatic (http://www.usadellab.org/cms/index.php?page=trimmomatic) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
 
 This is an example config file. Change the "project_name" to your sample name and replace email and full path as appropriate for your data. When sequencing on the NextSeq, you will get 4 R1 reads and 4 R2 reads for each sample, simply list them all in the config file. The output of quality-filtered reads will be just a single R1 and a single R2 for the sample. Repeat for each metagenome library.
 ```
