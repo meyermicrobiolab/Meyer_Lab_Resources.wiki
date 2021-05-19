@@ -1,3 +1,9 @@
+### 05/18/21
+Monica & Rachel gave early practice talks of their ICRS presentations
+
+[Zoom recording](https://ufl.zoom.us/rec/share/NCX9vbR7WedRgaR7qbtt9jU32PhhgIEoU9GKHIlm0UFW0rNuUWw9Zsg1K_S0XoPA.sR7fUzs1UcQrxIuo)
+
+
 ### 04/20/21
 Bioinformatics Workshop III: Making publication-ready figures using R and Inkscape
 
