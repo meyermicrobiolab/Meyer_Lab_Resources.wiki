@@ -1,3 +1,11 @@
+### 07/2021
+Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0) on microbiome study biases
+
+
+### 06/15/21
+Emilee will give a presentation on her internship
+
+
 ### 05/18/21
 Monica & Rachel gave early practice talks of their ICRS presentations
 
