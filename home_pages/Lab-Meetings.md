@@ -5,6 +5,9 @@ Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articl
 ### 06/15/21
 Emilee will give a presentation on her internship
 
+[Zoom recording](https://ufl.zoom.us/rec/play/1djcn6odY3DY-oge7Oi4h7YHOiD47Qxjfovsxty07W0YBA29KlA04ksz3jjtP3uP4JKqg6T8FvU_LwDI.mzGd9KWOgZ4XPr1r)
+
+
 
 ### 05/18/21
 Monica & Rachel gave early practice talks of their ICRS presentations
