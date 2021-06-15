@@ -1,4 +1,4 @@
-### 07/2021
+### 07/20/21 *** date may be adjusted depending on ICRS virtual conference schedule
 Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0) on microbiome study biases
 
 
