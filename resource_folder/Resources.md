@@ -61,6 +61,7 @@
 * [MicroViz - microbiome data analysis](https://david-barnett.github.io/microViz/)
 * [Phinch](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Phinch)
 * [QIIME 2](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
+* [Qiime Pipeline (Prototype)](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Qiime-Pipeline-(Prototype))
 * [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
 * [Dirichlet Multinomial](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Dirichlet-Multinomial)
