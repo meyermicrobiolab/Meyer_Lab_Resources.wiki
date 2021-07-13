@@ -1,1 +1,47 @@
-Test
+Commands for this pipeline is based off this [tutorial](https://docs.qiime2.org/2021.4/tutorials/moving-pictures/). 
+
+## Step 1: Load Data
+The first step is to load our data into QIIME2 to make a QIIME artifact. This is the object that we will be performing our analysis on. You can find more information about loading data [here](https://docs.qiime2.org/2021.4/tutorials/importing/). Because our .fastq files are in phred33V2 format we will need to make a "manifest" file for our reads. The manifest is a .tsv (tab separated) in this format for all of the samples in your folder.
+```
+sample-id     forward-absolute-filepath     reverse-absolute-filepath
+mySample      mySample_R1.fastq.gz          mySample_R2.fastq.gz
+```
+
+Once you have your manifest file we are ready to import our .fastq files into Qiime with this command.
+
+```
+qiime tools import /
+--type 'SampleData[PairedEndSequencesWithQuality]' /
+--input-path myManifest.tsv /
+--output-path myArtifact.qza /
+--input-format PairedEndFastqManifestPhred33V2
+```
+
+## Step 2  : Demultiplexing? and Filtering/Trimming?
+This is where I get a little fuzzy on my understanding. Since we dont have barcodes in our samples do we need to Demux? I didnt in my walkthrough because in the Rscript you just go straight into filtering and trimming with Dada. Also reading the QIIME [documentation](https://docs.qiime2.org/2021.4/plugins/available/cutadapt/demux-paired/), we dont have a metadata file with the barcode mapped to sample. This makes me think that our samples are already demuxed? Qiime2 uses cutadapt for trimming so I used the sequences used in the [Basic Metagenome](https://docs.qiime2.org/2021.4/plugins/available/cutadapt/demux-paired/) tutorial that we have up already. Or have our samples already been cut and run through the above step? When I ran this it didnt say that any of the sequences were cut so this is probably an unnecessary step.
+
+```
+qiime cutadapt trim-paired \
+  --i-demultiplexed-sequences myArtifact.qza \
+  --p-adapter-f AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
+  --p-adapter-r AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT \
+  --p-error-rate 0.1 \
+  --o-trimmed-sequences trimmed-artifact.qza \
+  --verbose
+```
+
+## Step 2.5: Merging Reads
+Most of the DADA2 steps seem to be done with  `qiime dada2 denoise-paired` command. From the [documentation](https://docs.qiime2.org/2021.4/plugins/available/dada2/denoise-paired/) 'This method denoises paired-end sequences, dereplicates them, and filters chimeras'. Our output will be 3 artifacts. The table.qza is your FeatureTable[Frequency], rep-seq.qza is a FeatureTable[Sequence]. These are what are our OTU/ASV tables. _ I chose 150 to be truncated from the forward and reverse reads because the R command is maxLen=c(150,150). Expected errors are truncated at 2 by default, the same as the R parameter so i didnt include it, but I could just for the verbosity if needed._
+```
+qiime dada2 denoise-paired \
+  --i-demultiplexed-seqs myArtifact.qza \
+  --p-trunc-len-f 150 \
+  --p-trunc-len-r 150 \
+  --o-table table.qza \
+  --o-representative-sequences rep-seqs.qza \
+  --o-denoising-stats denoising-stats.qza
+```
+## Step 3:Taxonomy
+
+To assign taxonomy to our frequency table we will need to train a classifier type artifact. There is already a silva
+
