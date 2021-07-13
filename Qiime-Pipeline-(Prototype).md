@@ -1,10 +1,10 @@
 Commands for this pipeline is based off this [tutorial](https://docs.qiime2.org/2021.4/tutorials/moving-pictures/). 
 
 ## Step 1: Load Data
-The first step is to load our data into QIIME2 to make a QIIME artifact. This is the object that we will be performing our analysis on. You can find more information about loading data [here](https://docs.qiime2.org/2021.4/tutorials/importing/). Because our .fastq files are in phred33V2 format we will need to make a "manifest" file for our reads. The manifest is a .tsv (tab separated) in this format for all of the samples in your folder.
+The first step is to load our data into QIIME2 to make a QIIME artifact. This is the object that we will be performing our analysis on. You can find more information about loading data [here](https://docs.qiime2.org/2021.4/tutorials/importing/). Because our .fastq files are in phred33V2 format we will need to make a "manifest" file for our reads. The manifest is a .tsv (tab separated) in the format below for all of the samples in your folder. Keep in mind the path to your file must be the absolute path.
 ```
 sample-id     forward-absolute-filepath     reverse-absolute-filepath
-mySample      mySample_R1.fastq.gz          mySample_R2.fastq.gz
+mySample      $PWD/mySample_R1.fastq.gz     $PWD/mySample_R2.fastq.gz
 ```
 
 Once you have your manifest file we are ready to import our .fastq files into Qiime with this command.
