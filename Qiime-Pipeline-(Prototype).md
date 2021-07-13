@@ -43,5 +43,33 @@ qiime dada2 denoise-paired \
 ```
 ## Step 3:Taxonomy
 
-To assign taxonomy to our frequency table we will need to train a classifier type artifact. There is already a silva
+To assign taxonomy to our frequency table we will need to train a classifier type artifact. There is already a [SILVAv138 classifier](https://docs.qiime2.org/2021.4/data-resources/) available which is ready to use.  
+_more to come about training a 132 siilva training set to come._
+```
+qiime feature-classifier classify-sklearn \
+  --i-classifier silva-138-99-nb-classifier.qza \
+  --i-reads rep-seqs.qza \
+  --o-classification taxonomy.qza
 
+qiime metadata tabulate \
+  --m-input-file taxonomy.qza \
+  --o-visualization taxonomy.qzv
+```
+## Step 4: Robust Aitchison PCA
+Now we are ready to make our [Robust Aitchison PCA by using the DEICODE plugin](https://library.qiime2.org/plugins/deicode/19/). This plugin takes a FeatureTable[Frequency], and metadata (optional) and returns a beta diversity ordination file that we can then plot with the [emperor](https://docs.qiime2.org/2021.4/plugins/available/emperor/) plugin.
+
+```
+qiime deicode rpca \
+--i-table table.qza \
+--p-min-feature-count 10 \
+--p-min-sample-count 500 \
+--o-biplot ordination.qza \
+--o-distance-matrix distance.
+
+qiime emperor biplot \
+    --i-biplot ordination.qza \
+    --m-sample-metadata-file sample-metadata.tsv \
+    --m-feature-metadata-file taxonomy.qza \
+    --o-visualization biplot.qzv \
+    --p-number-of-features 8
+```
