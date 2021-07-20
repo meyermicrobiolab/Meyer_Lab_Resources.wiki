@@ -9,7 +9,7 @@ Potential follow-up papers to read:
 
 * [Gloor et al 2017](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full) compositional data
 
-* [McMurdie & Holmes 2014](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003531) Waste not, want not
+* [McMurdie & Holmes 2014](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003531) Waste not, want not (don't do subsampling of reads)
 
 
 ### 06/15/21
