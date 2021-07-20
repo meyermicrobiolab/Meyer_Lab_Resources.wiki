@@ -7,7 +7,7 @@ Potential follow-up papers to read:
 
 * [Salter et al 2014](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-014-0087-z) kit contaminants
 
-* [Gloor et al 2017] (https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full) compositional data
+* [Gloor et al 2017](https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full) compositional data
 
 
 ### 06/15/21
