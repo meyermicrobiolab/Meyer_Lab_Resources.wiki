@@ -1,7 +1,7 @@
 ### 07/20/21
 Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0) on microbiome study biases
 
-[zoom recording](https://ufl.zoom.us/rec/share/vcPRQteBRedEhGLZEpi2v6B5yjG_QWEC47RilD9rXgGXzB87OEyNr26Q--Mavkd5.DTMQ_w9GJjvt8xwp?startTime=1626803262000)
+[zoom recording](https://ufl.zoom.us/rec/play/Z5upVR79N_i4021EGLoZSVpHcvMldeIR3h3E-s8e1dS-twwlGqxO82FOrUhR1QXUQnUxhH_8CeogCLms.19_m0PCQ0RVTQNNz)
 
 Potential follow-up papers to read:
 
