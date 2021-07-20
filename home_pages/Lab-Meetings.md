@@ -3,9 +3,11 @@ Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articl
 
 Potential follow-up papers to read:
 
-* [Pratte & Kellogg 2021](https://www.frontiersin.org/articles/10.3389/fmars.2021.684161/full)
+* [Pratte & Kellogg 2021](https://www.frontiersin.org/articles/10.3389/fmars.2021.684161/full) preservation & extraction in coral microbiome 
 
-* [Salter et al 2014](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-014-0087-z)
+* [Salter et al 2014](https://bmcbiol.biomedcentral.com/articles/10.1186/s12915-014-0087-z) kit contaminants
+
+* [Gloor et al 2017] (https://www.frontiersin.org/articles/10.3389/fmicb.2017.02224/full) compositional data
 
 
 ### 06/15/21
