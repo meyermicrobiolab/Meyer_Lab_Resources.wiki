@@ -1,6 +1,8 @@
 ### 07/20/21
 Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0) on microbiome study biases
 
+[zoom recording](https://ufl.zoom.us/rec/share/vcPRQteBRedEhGLZEpi2v6B5yjG_QWEC47RilD9rXgGXzB87OEyNr26Q--Mavkd5.DTMQ_w9GJjvt8xwp?startTime=1626803262000)
+
 Potential follow-up papers to read:
 
 * [Pratte & Kellogg 2021](https://www.frontiersin.org/articles/10.3389/fmars.2021.684161/full) preservation & extraction in coral microbiome 
