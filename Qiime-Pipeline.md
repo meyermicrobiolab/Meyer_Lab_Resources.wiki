@@ -1,4 +1,4 @@
-Commands for this pipeline is based off this [tutorial for power users](https://docs.qiime2.org/2021.4/tutorials/qiime2-for-experienced-microbiome-researchers/) and this [overview workflow](https://docs.qiime2.org/2021.4/tutorials/overview/). I highly suggest going through those webpages if you want a little more background on the steps provided below. QIIME2 uses a unique type of .zip file called an Artifact for analysis. All artifacts have a .qza files extension. We can visualize these artifacts using different function calls that perform analysis on our artifacts to make a visualization with a .qzv file extension. We can view our .qzv files through the [link](view.qiime2.org).
+Commands for this pipeline is based off this [tutorial for power users](https://docs.qiime2.org/2021.4/tutorials/qiime2-for-experienced-microbiome-researchers/) and this [overview workflow](https://docs.qiime2.org/2021.4/tutorials/overview/). I highly suggest going through those webpages if you want a little more background on the steps provided below. QIIME2 uses a unique type of .zip file called an Artifact for analysis. All artifacts have a .qza files extension. We can visualize these artifacts using different function calls that perform analysis on our artifacts to make a visualization with a .qzv file extension. We can view our .qzv files through the [link](view.qiime2.org). There is a bash script at the end that combines all of the steps if you want to do it that way. You can also go step by step on the command line. 
 
 ## Step 1: Load Data
 The first step is to load our data into QIIME2 to make a QIIME artifact. This is the object that we will be performing our analysis on. You can find more information about loading data [here](https://docs.qiime2.org/2021.4/tutorials/importing/). Because our .fastq files are in phred33V2 format we will need to make a "manifest" file for our reads. The manifest is a .tsv (tab separated) in the format below for all of the samples in your folder. Keep in mind the path to your file must be the absolute path. **You will also have to do this for each folder of files that you have.**
@@ -13,29 +13,19 @@ Once you have your manifest files we are ready to import our .fastq files into Q
 qiime tools import \
 --type 'SampleData[PairedEndSequencesWithQuality]' \
 --input-path manifest.tsv \
---output-path artifact.qza \
+--output-path imported-seqs.qza \
 --input-format PairedEndFastqManifestPhred33V2
 ```
-We can view our data after importing by using 
 
-
-## Step 1.5  : Demultiplexing? and Filtering/Trimming?
-__*I get a little fuzzy here on my understanding. Since we dont have barcodes in our samples do we need to Demux? I didnt in my walkthrough because in the Rscript you just go straight into filtering and trimming with Dada. Also reading the QIIME [documentation](https://docs.qiime2.org/2021.4/plugins/available/cutadapt/demux-paired/), we dont have a metadata file with the barcode mapped to sample. This makes me think that our samples are already demuxed? These are the [types](https://docs.qiime2.org/2021.4/tutorials/importing/#sequence-data-with-sequence-quality-information-i-e-fastq) for importing if that helps. Qiime2 uses cutadapt for trimming so I used the sequences used in the [Basic Metagenome](https://docs.qiime2.org/2021.4/plugins/available/cutadapt/demux-paired/) tutorial that we have up already. Or have our samples already been cut and run through the above step? When I ran this it didnt say that any of the sequences were cut so this is probably an unnecessary step.*__
-
+You can check that the import worked using 
 ```
-qiime cutadapt trim-paired \
-  --i-demultiplexed-sequences artifact.qza \
-  --p-adapter-f AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
-  --p-adapter-r AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT \
-  --p-error-rate 0.1 \
-  --o-trimmed-sequences trimmed-artifact.qza \
-  --verbose
-```
+qiime tools peek imported-seqs.qza
+``` 
+
 
 ## Step 2: Denoising the Reads
 Most of the DADA2 steps seem to be done with  `qiime dada2 denoise-paired` command. From the [documentation](https://docs.qiime2.org/2021.4/plugins/available/dada2/denoise-paired/) 'This method denoises paired-end sequences, dereplicates them, and filters chimeras'. Our output will be 3 artifacts. The table.qza is your FeatureTable[Frequency], rep-seq.qza is a FeatureTable[Sequence]. These are individual OTU tables for each of our sample folders. This should be done for each of your folders of files. 
 
- __*I chose 150 to be truncated from the forward and reverse reads because the R command is maxLen=c(150,150). Expected errors are truncated at 2 by default, the same as the R parameter so i didnt include it, but I could just for the verbosity if needed.*__
 ```
 qiime dada2 denoise-paired \
   --i-demultiplexed-seqs artifact.qza \
@@ -45,6 +35,11 @@ qiime dada2 denoise-paired \
   --o-representative-sequences rep-seqs.qza \
   --o-denoising-stats denoising-stats.qza
 ```
+We can view our table (or ANY table of FeatureTable[Frequency]) by using 
+```
+qiime feature-table summarize --i-table table.qza [optional --m-sample-metadata-file meta-file.txt] --o-visualization table.qzv 
+```
+and then uploading our .qzv file to this [page](view.qiime2.org).
 
 ## Step 3: Merge Tables
 We need to merge our tables together so that we can perform the downstream analysis. In QIIME2 when we merge our Feature-Tables we are not allowed to have duplicate rows so we will have to use the built in `--p-overlap-method`. We can use either `'average', 'error_on_overlapping_feature', 'error_on_overlapping_sample', or 'sum'`.
@@ -66,7 +61,7 @@ Now we are ready to assign taxonomy.
 ## Step 4: Assigning Taxonomy
 
 There are [2 main ways to assign taxonomy](https://docs.qiime2.org/2021.4/tutorials/qiime2-for-experienced-microbiome-researchers/#assigning-taxonomy) in QIIME2, with a reference database, or with a pre-trained classifier. There is already a [SILVAv138 classifier](https://docs.qiime2.org/2021.4/data-resources/) available which is ready to use. This is the only step that I was unable to do through the command line. I had to make a separate bash script. 
-_more to come about training a 132 siilva training set to come._
+
 ```
 qiime feature-classifier classify-sklearn \
   --i-classifier silva-138-99-nb-classifier.qza \
@@ -77,6 +72,7 @@ qiime metadata tabulate \
   --m-input-file taxonomy.qza \
   --o-visualization taxonomy.qzv
 ```
+
 ## Step 5: Robust Aitchison PCA
 Now we are ready to make our [Robust Aitchison PCA by using the DEICODE plugin](https://library.qiime2.org/plugins/deicode/19/). This plugin takes a FeatureTable[Frequency], and metadata (optional) and returns a beta diversity ordination file that we can then plot with the [emperor](https://docs.qiime2.org/2021.4/plugins/available/emperor/) plugin.
 
@@ -94,4 +90,91 @@ qiime emperor biplot \
     --m-feature-metadata-file taxonomy.qza \
     --o-visualization biplot.qzv \
     --p-number-of-features 8
+```
+# Bash Script
+```
+#!/bin/bash
+#SBATCH --job-name=qiime_%j
+#SBATCH --output=qiime_%j.log
+#SBATCH --error=qimmw_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=your-email@ufl.edu
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+module load qiime2
+
+# STEP 1: IMPORT DATA ############################################
+# make sure you change the --input-path to the correct path and
+# do this for every folder of files that you have i recommend  
+# copying/pasting the command and change the name to the correct 
+# folders for organization but u can do it any way you want
+
+qiime tools import \
+	--type 'SampleData[PairedEndSequencesWithQuality]' \
+	--input-path folder1/manifest.tsv \
+	--output-path folder1/imported-seqs.qza \
+	--input-format PairedEndFastqManifestPhred33V2
+
+
+
+# STEP 2: DENOISE THE READS ######################################
+# remember to do this for each folder of samples 
+
+qiime dada2 denoise-paired \
+	--i-demultiplexed-seqs folder1/imported-seqs.qza \
+	--p-trunc-len-f 150 \
+	--p-trunc-len-r 150 \
+	--o-table table.qza \
+	--o-representative-sequences folder1/rep-seqs.qza \
+	--o-denoising-stats folder1/denoising-stats.qza
+
+
+
+# STEP 3 : MERGE THE TABLES ######################################
+# change the -i-tables/data to correct filenames and filepaths
+
+
+qiime feature-table merge \
+	--i-tables folder1/table.qza folder2/table.qza folder3/table.qza (etc.) \
+	--p-overlap-method 'average' \
+	--o-merged-table all-tables.qza
+
+qiime feature-table merge-seqs \
+	--i-data folder1/req-seqs.qza folder2/rep-seqs.qza folder3/rep-seqs.qza (etc.) \
+	--o-merged-table all-seqs.qza
+
+
+
+# STEP 4: ASSIGN THE TAXONOMY ####################################
+# make sure to download the classifier from https://docs.qiime2.org/2021.4/data-resources/
+
+qiime feature-classifier classify-sklearn \
+	--i-classifier silva-138-99-nb-classifier.qza \
+	--i-reads all-seqs.qza \
+	--o-classification taxonomy.qza
+
+qiime metadata tabulate \
+	--m-input-file taxonomy.qza \
+	--o-visualization taxonomy.qzv
+
+# STEP 5: Robust Aitchison PCA ####################################
+
+qiime deicode rpca \
+	--i-table all-tables.qza \
+	--p-min-feature-count 10 \
+	--p-min-sample-count 500 \
+	--o-biplot ordination.qza \
+	--o-distance-matrix distance.qza
+ 
+qiime emperor biplot \
+	--i-biplot ordination.qza \
+     --m-sample-metadata-file sample-metadata.tsv \
+     --m-feature-metadata-file taxonomy.qza \
+     --o-visualization biplot.qzv \
+     --p-number-of-features 8
 ```
