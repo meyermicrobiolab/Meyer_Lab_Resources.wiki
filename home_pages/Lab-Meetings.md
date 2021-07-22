@@ -1,3 +1,9 @@
+### 08/17/21
+Agenda:
+* Everyone will give a quick update to the group of what they are working on
+* Example questions for qualifying exams - JM will provide examples and describe the breadth/depth of good answers
+
+
 ### 07/20/21
 Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0) on microbiome study biases
 
