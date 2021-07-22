@@ -169,7 +169,6 @@ qiime feature-table merge \
 qiime feature-table merge-seqs \
 	--i-data cutadapt_NS1968R_Tank/rep-seqs.qza cutadapt_NS2051_Tank/rep-seqs.qza cutadapt_NS1995_Tank/rep-seqs.qza (etc.) \
 	--o-merged-data all-seqs.qza
-S15_L001_R1_cut.fastq.gz
 
 
 # STEP 4: ASSIGN THE TAXONOMY ####################################
