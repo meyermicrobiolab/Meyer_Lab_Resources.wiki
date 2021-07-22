@@ -15,7 +15,9 @@ echo $PWD/$file >> list.txt
 done
 
 echo -e "sample-id\tforward-absolute-filepath\treverse-absolute-filepath" > manifest.tsv
-sort -u list.txt | paste - - - >> manifest.tsv
+awk '(NR+1) % 4' list.txt | paste - - - >> manifest.tsv
+rm list.txt
+
 ```
 Once you have your manifest files we are ready to import our .fastq files into Qiime with this command.
 
@@ -134,8 +136,8 @@ do
 		done
 
 	echo -e "sample-id\tforward-absolute-filepath\treverse-absolute-filepath" > manifest.tsv
-	sort -u list.txt | paste - - - >> manifest.tsv
-
+        awk '(NR+1) % 4' list.txt | paste - - - >> manifest.tsv
+        rm list.txt
 
 	qiime tools import \
 		--type 'SampleData[PairedEndSequencesWithQuality]' \
