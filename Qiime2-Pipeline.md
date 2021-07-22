@@ -65,7 +65,7 @@ qiime feature-table merge \
 For merging the sequences we don't have to worry about overlapping. 
 ```
 qiime feature-table merge-seqs \
-  --i-data req-seqs1.qza rep-seqs.qza rep-seqs3.qza (etc.) \
+  --i-data rep-seqs1.qza rep-seqs.qza rep-seqs3.qza (etc.) \
   --o-merged-table all-seqs.qza
 ```
 Now we are ready to assign taxonomy.
@@ -167,7 +167,7 @@ qiime feature-table merge \
 	--o-merged-table all-tables.qza
 
 qiime feature-table merge-seqs \
-	--i-data cutadapt_NS1968R_Tank/req-seqs.qza cutadapt_NS2051_Tank/rep-seqs.qza cutadapt_NS1995_Tank/rep-seqs.qza (etc.) \
+	--i-data cutadapt_NS1968R_Tank/rep-seqs.qza cutadapt_NS2051_Tank/rep-seqs.qza cutadapt_NS1995_Tank/rep-seqs.qza (etc.) \
 	--o-merged-data all-seqs.qza
 S15_L001_R1_cut.fastq.gz
 
