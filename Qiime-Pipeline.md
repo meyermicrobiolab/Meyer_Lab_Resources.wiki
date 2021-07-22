@@ -6,7 +6,17 @@ The first step is to load our data into QIIME2 to make a QIIME artifact. This is
 sample-id     forward-absolute-filepath     reverse-absolute-filepath
 mySample      $PWD/mySample_R1.fastq.gz     $PWD/mySample_R2.fastq.gz
 ```
+Ive written this script that you can run in your folders of files to make the manifest. 
+```
+for file in *.gz
+do
+echo echo ${file%%_*} >> list.txt
+echo $PWD/$file >> list.txt
+done
 
+echo -e "sample-id\tforward-absolute-filepath\treverse-absolute-filepath" > manifest.tsv
+sort -u list.txt | paste - - - >> manifest.tsv
+```
 Once you have your manifest files we are ready to import our .fastq files into Qiime with this command.
 
 ```
@@ -98,7 +108,7 @@ qiime emperor biplot \
 #SBATCH --output=qiime_%j.log
 #SBATCH --error=qimmw_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=your-email@ufl.edu
+#SBATCH --mail-user=your_email@email.com
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
 #SBATCH --mem-per-cpu=50gb
@@ -108,30 +118,40 @@ qiime emperor biplot \
 
 module load qiime2
 
-# STEP 1: IMPORT DATA ############################################
-# make sure you change the --input-path to the correct path and
-# do this for every folder of files that you have i recommend  
-# copying/pasting the command and change the name to the correct 
-# folders for organization but u can do it any way you want
-
-qiime tools import \
-	--type 'SampleData[PairedEndSequencesWithQuality]' \
-	--input-path folder1/manifest.tsv \
-	--output-path folder1/imported-seqs.qza \
-	--input-format PairedEndFastqManifestPhred33V2
+# STEP 1 & 2: MAKE MANIFEST & IMPORT DATA & DENOISE READS  ############################################
+# This will make the manifest, import, and denoise your data in the same step.
 
 
 
-# STEP 2: DENOISE THE READS ######################################
-# remember to do this for each folder of samples 
+for directory in */
+do
+	cd $directory
 
-qiime dada2 denoise-paired \
-	--i-demultiplexed-seqs folder1/imported-seqs.qza \
-	--p-trunc-len-f 150 \
-	--p-trunc-len-r 150 \
-	--o-table table.qza \
-	--o-representative-sequences folder1/rep-seqs.qza \
-	--o-denoising-stats folder1/denoising-stats.qza
+	for file in *.gz
+	do
+		echo echo ${file%%_*} >> list.txt
+		echo $PWD/$file >> list.txt
+		done
+
+	echo -e "sample-id\tforward-absolute-filepath\treverse-absolute-filepath" > manifest.tsv
+	sort -u list.txt | paste - - - >> manifest.tsv
+
+
+	qiime tools import \
+		--type 'SampleData[PairedEndSequencesWithQuality]' \
+		--input-path manifest.tsv \
+		--output-path imported-seqs.qza \
+		--input-format PairedEndFastqManifestPhred33V2
+
+	qiime dada2 denoise-paired \
+		--i-demultiplexed-seqs imported-seqs.qza \
+		--p-trunc-len-f 150 \
+		--p-trunc-len-r 150 \
+		--o-table table.qza \
+		--o-representative-sequences rep-seqs.qza \
+		--o-denoising-stats denoising-stats.qza
+	cd ..
+done
 
 
 
@@ -140,14 +160,14 @@ qiime dada2 denoise-paired \
 
 
 qiime feature-table merge \
-	--i-tables folder1/table.qza folder2/table.qza folder3/table.qza (etc.) \
+	--i-tables cutadapt_NS1968R_Tank/table.qza cutadapt_NS2051_Tank/table.qza cutadapt_NS1995_Tank/table.qza (etc.) \
 	--p-overlap-method 'average' \
 	--o-merged-table all-tables.qza
 
 qiime feature-table merge-seqs \
-	--i-data folder1/req-seqs.qza folder2/rep-seqs.qza folder3/rep-seqs.qza (etc.) \
-	--o-merged-table all-seqs.qza
-
+	--i-data cutadapt_NS1968R_Tank/req-seqs.qza cutadapt_NS2051_Tank/rep-seqs.qza cutadapt_NS1995_Tank/rep-seqs.qza (etc.) \
+	--o-merged-data all-seqs.qza
+S15_L001_R1_cut.fastq.gz
 
 
 # STEP 4: ASSIGN THE TAXONOMY ####################################
@@ -170,11 +190,10 @@ qiime deicode rpca \
 	--p-min-sample-count 500 \
 	--o-biplot ordination.qza \
 	--o-distance-matrix distance.qza
- 
+
 qiime emperor biplot \
 	--i-biplot ordination.qza \
-     --m-sample-metadata-file sample-metadata.tsv \
+     --m-sample-metadata-file metadata_tank.txt \
      --m-feature-metadata-file taxonomy.qza \
      --o-visualization biplot.qzv \
      --p-number-of-features 8
-```
