@@ -6,6 +6,7 @@ We can break down the Qiime2 pipeline into four main steps
 3. [Merge the tables](#step-3-merge-tables)
 4. [Assigning Taxonomy](#step-4-assigning-taxonomy)
 5. [Make the Robust Aitchison PCA](#step-5-robust-aitchison-pca)
+6. [Port into R](#step-6-port-into-R]
 
 ## Step 1: Load Data
 The first step is to load our data into QIIME2 to make a QIIME artifact. This is the object that we will be performing our analysis on. You can find more information about loading data [here](https://docs.qiime2.org/2021.4/tutorials/importing/). Because our .fastq files are in phred33V2 format we will need to make a "manifest" file for our reads. The manifest is a .tsv (tab separated) in the format below for all of the samples in your folder. Keep in mind the path to your file must be the absolute path. **You will also have to do this for each folder of files that you have.**
@@ -110,6 +111,10 @@ qiime emperor biplot \
     --o-visualization biplot.qzv \
     --p-number-of-features 8
 ```
+### Step 6: Port into R
+Porting data into R is made pretty simple with [this plugin](https://github.com/jbisanz/qiime2R), which taes our .qza files and unzips them for importing into R while maintaining their metadata (the whole point of Qiime2). This section is based off of [this tutorial](https://forum.qiime2.org/t/tutorial-integrating-qiime2-and-r-for-data-visualization-and-analysis-using-qiime2r/4121) that also has tips for making some great visuals, and tips on other export features. 
+To install the plugin make sure that you have `devtools` installed into R. Then
+
 ## Bash Script
 ```
 #!/bin/bash
