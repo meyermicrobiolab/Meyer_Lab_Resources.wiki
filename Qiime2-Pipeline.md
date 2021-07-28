@@ -1,4 +1,4 @@
-Commands for this pipeline is based off this [tutorial for power users](https://docs.qiime2.org/2021.4/tutorials/qiime2-for-experienced-microbiome-researchers/) and this [overview workflow](https://docs.qiime2.org/2021.4/tutorials/overview/). I highly suggest going through those webpages if you want a little more background on the steps provided below. QIIME2 uses a unique type of .zip file called an Artifact for analysis. All artifacts have a .qza files extension. We can visualize these artifacts using different function calls that perform analysis on our artifacts to make a visualization with a .qzv file extension. We can view our .qzv files through the [link](view.qiime2.org). There is a [bash script](#bash-script) at the end that combines all of the steps if you want to do it that way. You can also go step by step on the command line. 
+Commands for this pipeline is based off this [tutorial for power users](https://docs.qiime2.org/2021.4/tutorials/qiime2-for-experienced-microbiome-researchers/) and this [overview workflow](https://docs.qiime2.org/2021.4/tutorials/overview/). I highly suggest going through those webpages if you want a little more background on the steps provided below. QIIME2 uses a unique type of .zip file called an Artifact for analysis. All artifacts have a .qza files extension. We can visualize these artifacts using different function calls that perform analysis on our artifacts to make a visualization with a .qzv file extension. We can view our .qzv files through the [link](view.qiime2.org). There is a [**bash script**](#bash-script) at the end that combines all of the steps if you want to do it that way. You can also go step by step on the command line. 
 
 We can break down the Qiime2 pipeline into four main steps
 1. [Load the Data](#step-1-load-data)
@@ -6,7 +6,7 @@ We can break down the Qiime2 pipeline into four main steps
 3. [Merge the tables](#step-3-merge-tables)
 4. [Assigning Taxonomy](#step-4-assigning-taxonomy)
 5. [Make the Robust Aitchison PCA](#step-5-robust-aitchison-pca)
-6. [Port into R](#step-6-port-into-R]
+6. [Port into R](#step-6-port-into-r) 
 
 ## Step 1: Load Data
 The first step is to load our data into QIIME2 to make a QIIME artifact. This is the object that we will be performing our analysis on. You can find more information about loading data [here](https://docs.qiime2.org/2021.4/tutorials/importing/). Because our .fastq files are in phred33V2 format we will need to make a "manifest" file for our reads. The manifest is a .tsv (tab separated) in the format below for all of the samples in your folder. Keep in mind the path to your file must be the absolute path. **You will also have to do this for each folder of files that you have.**
@@ -111,10 +111,48 @@ qiime emperor biplot \
     --o-visualization biplot.qzv \
     --p-number-of-features 8
 ```
-### Step 6: Port into R
-Porting data into R is made pretty simple with [this plugin](https://github.com/jbisanz/qiime2R), which taes our .qza files and unzips them for importing into R while maintaining their metadata (the whole point of Qiime2). This section is based off of [this tutorial](https://forum.qiime2.org/t/tutorial-integrating-qiime2-and-r-for-data-visualization-and-analysis-using-qiime2r/4121) that also has tips for making some great visuals, and tips on other export features. 
-To install the plugin make sure that you have `devtools` installed into R. Then
 
+## Step 6: Port Into R
+
+Porting data into R is made pretty simple with [this plugin](https://github.com/jbisanz/qiime2R), which taes our .qza files and unzips them for importing into R while maintaining their metadata (the whole point of Qiime2). 
+To install the plugin make sure that you have `devtools` installed into R. Then we can install using 
+```
+if (!requireNamespace("devtools", quietly = TRUE)){install.packages("devtools")}
+devtools::install_github("jbisanz/qiime2R") # current version is 0.99.20
+```
+the plugin takes the qiime artifact, unzips them, and stores their metadata and data in a names list with 
+
+    artifact$data - the raw data ex OTU table as matrix or tree in phylo format
+    artifact$uuid - the unique identifer of the artifact
+    artifact$type - the semantic type of the object (ex FeatureData[Sequence])
+    artifact$format - the format of the qiime artifact
+    artifact$provenance - information tracking how the object was created
+    artifact$contents - a table of all the files contained within the artifact and their file size
+    artifact$version - the reported version for the artifact, a warning error may be thrown if a new version. 
+
+You can access this information by accessing the table as you would any list in R.
+
+```
+library(qiime2R)
+#Reading in the FeatureTable[Frequency]
+tables<-read_qza("all-tables.qza")
+tables<-tables$data
+
+## Reading in Metadata I do regularly
+meta <- read.csv("metadata_tank.txt",sep="\t")
+
+# Read in taxonomy
+taxonomy<-read_qza("taxonomy.qza")
+taxonomy<-parse_taxonomy(Q_taxonomy$data)
+
+# port directly into a phyloseq object
+ps<-qza_to_phyloseq(
+  features="all-tables.qza",
+  taxonomy = "taxonomy.qza",
+  metadata = "metadata_tank.txt"
+)
+```
+Now you can continue to use your data as a phyloseq object in R.
 ## Bash Script
 ```
 #!/bin/bash
