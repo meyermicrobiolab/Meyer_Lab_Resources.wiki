@@ -120,7 +120,7 @@ To install the plugin make sure that you have `devtools` installed into R. Then 
 if (!requireNamespace("devtools", quietly = TRUE)){install.packages("devtools")}
 devtools::install_github("jbisanz/qiime2R") # current version is 0.99.20
 ```
-the plugin takes the qiime artifact, unzips them, and stores their metadata and data in a names list with 
+the plugin reads the qiime artifact with `read_qza`, unzips them, and stores their metadata and data in a names list with these categories 
 
     artifact$data - the raw data ex OTU table as matrix or tree in phylo format
     artifact$uuid - the unique identifer of the artifact
