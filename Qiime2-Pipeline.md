@@ -94,7 +94,7 @@ qiime metadata tabulate \
 ```
 
 ## Step 5: Robust Aitchison PCA
-Now we are ready to make our [Robust Aitchison PCA by using the DEICODE plugin](https://library.qiime2.org/plugins/deicode/19/). This plugin takes a FeatureTable[Frequency], and metadata (optional) and returns a beta diversity ordination file that we can then plot with the [emperor](https://docs.qiime2.org/2021.4/plugins/available/emperor/) plugin.
+Now we are ready to make our [Robust Aitchison PCA by using the DEICODE plugin](https://library.qiime2.org/plugins/deicode/19/). This plugin takes a FeatureTable[Frequency], and metadata (optional) and returns a beta diversity ordination file that we can then make a bi-plot or a sample plot with [emperor](https://docs.qiime2.org/2021.4/plugins/available/emperor/) plugin.
 
 ```
 qiime deicode rpca \
@@ -110,6 +110,12 @@ qiime emperor biplot \
     --m-feature-metadata-file taxonomy.qza \
     --o-visualization biplot.qzv \
     --p-number-of-features 8
+
+qiime emperor plot \
+     --i-pcoa ordination.qza \
+     --m-metadata-file metadata_tank.txt \ 
+     --p-ignore-pcoa-features  True \
+     --o-visualization sample-plot.qzvqiime emperor plot 
 ```
 
 ## Step 6: Port Into R
@@ -258,3 +264,9 @@ qiime emperor biplot \
      --m-feature-metadata-file taxonomy.qza \
      --o-visualization biplot.qzv \
      --p-number-of-features 8
+
+qiime emperor plot \
+     --i-pcoa ordination.qza \
+     --m-metadata-file metadata_tank.txt \ 
+     --p-ignore-pcoa-features  True \
+     --o-visualization sample-plot.qzv
