@@ -114,7 +114,7 @@ qiime emperor biplot \
 
 ## Step 6: Port Into R
 
-Porting data into R is made pretty simple with [this plugin](https://github.com/jbisanz/qiime2R), which taes our .qza files and unzips them for importing into R while maintaining their metadata (the whole point of Qiime2). 
+Porting data into R is made pretty simple with the plugin, [qiime2R](https://github.com/jbisanz/qiime2R), which takes our .qza files and unzips them for importing into R while maintaining their metadata (the whole point of Qiime2). 
 To install the plugin make sure that you have `devtools` installed into R. Then we can install using 
 ```
 if (!requireNamespace("devtools", quietly = TRUE)){install.packages("devtools")}
@@ -151,6 +151,16 @@ ps<-qza_to_phyloseq(
   taxonomy = "taxonomy.qza",
   metadata = "metadata_tank.txt"
 )
+
+# grab the biplot information, the data here is a list of 4 the Eigvals, Proportions Explained, Species, and Vectors
+# just use whatever you need
+ordination <- read_qza("ordination.qza")
+ordination <- ordination$data
+eigvals <- ordination$Eigvals
+propExp<-ordination$ProportionExplained
+species <- ordination$Species
+vectors <- ordination$Vectors
+
 ```
 Now you can continue to use your data as a phyloseq object in R.
 ## Bash Script
@@ -243,7 +253,7 @@ qiime deicode rpca \
 	--o-distance-matrix distance.qza
 
 qiime emperor biplot \
-	--i-biplot ordination.qza \
+     --i-biplot ordination.qza \
      --m-sample-metadata-file metadata_tank.txt \
      --m-feature-metadata-file taxonomy.qza \
      --o-visualization biplot.qzv \
