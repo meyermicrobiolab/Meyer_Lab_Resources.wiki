@@ -79,6 +79,7 @@
 * [Kostas lab tools - MiGA, ANI, non-pareil](http://enve-omics.ce.gatech.edu/)
 * [MiGA online](http://microbial-genomes.org/) (id and check completeness of MAGs)
 * [antiSMASH](https://antismash.secondarymetabolites.org/#!/start)
+* [antiSMASH Results Webscraper](https://github.com/meyermicrobiolab/antismashWebscraper)
 * [BiG-SCAPE](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/BiG-SCAPE-for-visualizing-Biosynthetic-Gene-Clusters)
 * [Meren lab's Intro to Microbial 'Omics](http://merenlab.org/momics/)
 * [workflow for metagenomes in anvi'o](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/anvi'o-workflow-for-metagenomes)
