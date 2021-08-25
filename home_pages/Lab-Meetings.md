@@ -3,7 +3,6 @@ Agenda:
 * Everyone will give a quick update to the group of what they are working on
 * Review lab expectations and best practices
 * Discuss frequency/content of upcoming lab meetings.
-* Example questions for qualifying exams - JM will provide examples and describe the breadth/depth of good answers
 
 
 ### 07/20/21
