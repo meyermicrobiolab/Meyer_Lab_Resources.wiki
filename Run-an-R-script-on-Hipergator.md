@@ -3,7 +3,8 @@ If you have >100 samples from your illumina amplicon sequencing run, you will mo
 
 Example of a bash script (using burst) to run an R script:
 
-```#!/bin/bash
+```
+#!/bin/bash
 #SBATCH --job-name=qualityfilter_%j
 #SBATCH --output=qualityfilter_%j.log
 #SBATCH --error=qualityfilter_%j.err
@@ -28,10 +29,11 @@ Rscript dada2_hipergator.R
 
 
 
-You will Dalso need the separate file named in the bash script that contains the R code. An example of the beginning of an R code is shown below. **Don't forget to update the path name for the directory with all of your fastq files**
+You will also need the separate file named in the bash script that contains the R code. An example of the beginning of an R code is shown below. **Don't forget to update the path name for the directory with all of your fastq files**
 
 
-```library(dada2) 
+```
+library(dada2) 
 library(ggplot2)
 
 
