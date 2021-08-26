@@ -25,6 +25,8 @@
 * [patchwork](https://github.com/thomasp85/patchwork) (also for multi-panel ggplot2 figures)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 * [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
+* **Help, I've got way too many amplicon sequences to run on my laptop** [run an R script on hipergator](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Run-an-R-script-on-Hipergator)
+
 
 ### Statistics
 
