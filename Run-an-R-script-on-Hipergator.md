@@ -83,7 +83,7 @@ write.table(track, "dada_read_stats1.txt",sep="\t",col.names=NA)
 saveRDS(seqtab, "~/Desktop/BS2s/cutadapt_NS2107_BS2_August/seqtab.rds")
 ```
 
-I would recommend running the dada2 steps - through taxonomy assignment and fixing the NAs in the taxa table on hipergator (shown below). Make sure you have the taxonomy training set in your directory (adjust path name). As of summer 2021, the most current taxonomy database you should be using is silva v138.1 (available in blue/juliemeyer/share). Be sure to save your R data (.rds file) and text files at the end.
+I would recommend running the dada2 steps through taxonomy assignment and fixing the NAs in the taxa table on hipergator (shown below). Make sure you have the taxonomy training set in your directory (adjust path name). As of summer 2021, the most current taxonomy database you should be using is silva v138.1 (available in blue/juliemeyer/share). Be sure to save your R data (.rds file) and text files at the end.
 
 ```
 taxa <- assignTaxonomy(seqtab.nochim, "blue/juliemeyer/juliemeyer/silva_nr99_v138.1_train_set.fa.gz", multithread=TRUE)
