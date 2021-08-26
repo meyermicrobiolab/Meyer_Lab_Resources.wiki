@@ -1,4 +1,4 @@
-If you have >100 samples from your illumina amplicon sequencing run, you will most likely need to run dada2 (to pick ASVs and assign taxonomy) on hipergator instead of your local computer. In addition to a directory with your paired fastq files that have been through cutadapt to remove primers and illumina adaptors, you will need 2 files: **a bash script** and **an r script**.
+If you have >100 samples from your illumina amplicon sequencing run, you will most likely need to run dada2 (to pick ASVs and assign taxonomy) on hipergator instead of your laptop. In addition to a directory with your paired fastq files that have been through cutadapt to remove primers and illumina adaptors, you will need 2 files: **a bash script** and **an r script**.
 
 
 Example of a bash script (using burst) to run an R script:
@@ -96,6 +96,45 @@ taxon$Family[is.na(taxon$Family)] <- taxon$Order[is.na(taxon$Family)]
 taxon$Genus[is.na(taxon$Genus)] <- taxon$Family[is.na(taxon$Genus)]
 write.table(taxon,"silva_taxa_table.txt",sep="\t",col.names=NA)
 write.table(seqtab.nochim, "silva_otu_table.txt",sep="\t",col.names=NA)
+```
+
+Now you are ready to open the asv table and taxonomy table, along with your metadata, on your local computer and create a phyloseq object. I use phyloseq to remove chloroplasts and mitochondria, then export the asv and taxonomy tables again, along with the asv table converted to relative abundance for future reference.
+
+```
+# Create phyloseq object from otu and taxonomy tables from dada2, along with the sample metadata.
+otu <- read.table("silva_otu_table.txt",sep="\t",header=TRUE, row.names=1)
+taxon <- read.table("silva_taxa_table.txt",sep="\t",header=TRUE,row.names=1)
+samples<-read.table("BS2_metadata.txt",sep="\t",header=T,row.names=1)
+OTU = otu_table(otu, taxa_are_rows=FALSE)
+taxon<-as.matrix(taxon)
+TAX = tax_table(taxon)
+sampledata = sample_data(samples)
+ps <- phyloseq(otu_table(otu, taxa_are_rows=FALSE), 
+               sample_data(samples), 
+               tax_table(taxon))
+ps
+# remove chloroplasts and mitochondria and Eukaryota
+get_taxa_unique(ps, "Family") 
+get_taxa_unique(ps, "Order") 
+get_taxa_unique(ps, "Kingdom") 
+ps <- subset_taxa(ps, Family !="Mitochondria")
+ps <- subset_taxa(ps, Order !="Chloroplast")
+ps <- subset_taxa(ps, Kingdom !="Eukaryota")
+ps <- subset_taxa(ps, Kingdom !="NA")
+get_taxa_unique(ps, "Family") 
+get_taxa_unique(ps, "Order") 
+get_taxa_unique(ps, "Kingdom")
+ps 
+# Now export cleaned otu and taxa tables from phyloseq for future reference
+otu = as(otu_table(ps), "matrix")
+taxon = as(tax_table(ps), "matrix")
+metadata = as(sample_data(ps), "matrix")
+write.table(otu,"silva_nochloronomito_otu_table.txt",sep="\t",col.names=NA)
+write.table(taxon,"silva_nochloronomito_taxa_table.txt",sep="\t",col.names=NA)
+# export ASV table as relative abundance
+ps_ra<-transform_sample_counts(ps, function(OTU) OTU/sum(OTU))
+otu_ra = as(otu_table(ps_ra), "matrix")
+write.table(otu_ra,"silva_nochloronomito_otu_table_RA.txt",sep="\t",col.names=NA)
 ```
 
 
