@@ -5,7 +5,7 @@ Agenda:
 * Review [lab expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations) and [best practices](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Best-Practices-in-the-Lab)
 * Discuss frequency/content of upcoming lab meetings.
 
-[zoom recording](https://ufl.zoom.us/rec/play/-SagQRAthMShDVCI3KtEuQJZe4td064BL1aMhyAqdPg3yCTvoQODdRb558KiEo1cJwJkhj4gMeVFbTCj.upds6HH92fQf83n8)
+[zoom recording](https://ufl.zoom.us/rec/play/O9hGj9O7XQUejEUPn_qfwAV7whS6vOmh-GSmTl1EY85L1AYTizp-JWuLZ3iq12fIVUJQWyHaat4yOr_a.n2O0SDxtOVPNV8BY)
 
 
 
