@@ -1,5 +1,6 @@
 ### Friday, 08/27/21
 Agenda:
+* Quick "state of the lab" by JM
 * Everyone will give a quick update to the group of what they are working on
 * Review lab expectations and best practices
 * Discuss frequency/content of upcoming lab meetings.
