@@ -5,6 +5,9 @@ Agenda:
 * Review [lab expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations) and [best practices](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Best-Practices-in-the-Lab)
 * Discuss frequency/content of upcoming lab meetings.
 
+[zoom recording](https://ufl.zoom.us/rec/share/gp-4PSaIX0b2l8GWoMuYQpUl0o0hHOfJwzM6kGfbZZk0fXPzyu5IpZ1rCv7Xr1zk.CIAHJT_-PpgFEZ-L?startTime=1630080664000)
+
+
 
 ### 07/20/21
 Discussion of [Nearing paper](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-021-01059-0) on microbiome study biases
