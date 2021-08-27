@@ -2,7 +2,7 @@
 Agenda:
 * Quick "state of the lab" by JM
 * Everyone will give a quick update to the group of what they are working on
-* Review lab expectations and best practices
+* Review [lab expectations](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Meyer-Lab-Expectations) and [best practices](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Best-Practices-in-the-Lab)
 * Discuss frequency/content of upcoming lab meetings.
 
 
