@@ -30,7 +30,7 @@
 
 ### Statistics
 
-* [GUSTME](https://mb3is.megx.net/gustame)
+* [GUSTA ME](https://mb3is.megx.net/gustame)
 * [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536)
 * [Common stats mistakes to watch out for](https://elifesciences.org/articles/48175)
 
