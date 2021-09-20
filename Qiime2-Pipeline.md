@@ -18,7 +18,7 @@ Ive written this script that you can run in your folders of files to make the ma
 ```
 for file in *.gz
 do
-echo echo ${file%%_*} >> list.txt
+echo echo(remove this second cho?) ${file%%_*} >> list.txt
 echo $PWD/$file >> list.txt
 done
 
