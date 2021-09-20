@@ -48,7 +48,7 @@ Most of the DADA2 steps seem to be done with  `qiime dada2 denoise-paired` comma
 
 ```
 qiime dada2 denoise-paired \
-  --i-demultiplexed-seqs artifact.qza \
+  --i-demultiplexed-seqs imported-seqs.qza \
   --p-trunc-len-f 150 \
   --p-trunc-len-r 150 \
   --o-table table.qza \
@@ -197,7 +197,7 @@ do
 
 	for file in *.gz
 	do
-		echo echo ${file%%_*} >> list.txt
+		echo (maybe remove this  ill check later)echo ${file%%_*} >> list.txt
 		echo $PWD/$file >> list.txt
 		done
 
