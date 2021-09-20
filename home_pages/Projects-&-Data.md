@@ -1,38 +1,43 @@
-## Stony Coral Tissue Loss Disease (SCTLD)
-_In situ_ Microbiome survey, Florida, [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
+# Stony Coral Tissue Loss Disease (SCTLD)
+## _In situ_ Microbiome survey, Florida, [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
 * [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 
-_Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625269)
+## _Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625269)
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2020.569354/full)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
-Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
-* paper in progress
+## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
+### Tank trials
+* paper on McH1-7 tank trials (Scientific Advances)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=639770) - _Pseudoalteromonas_ str. McH1-7 sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly/GCA_013366255.1) - _Pseudoalteromonas_ str. McH1-7 assembled genome
+### Fields Trials
+* spaceholder for paper on BS2 site trials
+* Project Code
+* SRA data
 
-Other Probiotic strains - TBD
+## Other Probiotic strains - TBD
 * SRA Data - sequencing reads (TBD)
 * Genome Assembies - assembled genomes (TBD)
 
-Disease Transmission Metagenomes
+## Disease Transmission Metagenomes
 * SRA Data - sequencing reads - not yet deposited (JM)
 * GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
 
-## Nursery Acropora
+# Nursery Acropora
 * [Paper in PeerJ](https://peerj.com/articles/9635/)
 * [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
-## Hypoxia and coral microbiome
+# Hypoxia and coral microbiome
 * space holder for paper
 * space holder for project code
 * [SRA Data, Bioproject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 
-## Black Band Disease
+# Black Band Disease
 * [SRA Data, Bioproject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Paper - Microbiome shifts](https://www.nature.com/articles/ismej2015184)
 * [Paper - Comparative metagenomics](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
@@ -43,24 +48,24 @@ Disease Transmission Metagenomes
 * SRA Data - BBD in Siderastrea ---Amplicons: [Bioproject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID)
 
-## Comparative Genomics of Coral Epibionts
+# Comparative Genomics of Coral Epibionts
 * [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
 * [SRA Data, Bioproject PRJNA269585 - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
 * [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
 
-## Cyanobacterial Genomes
+# Cyanobacterial Genomes
 * [SRA Data, Bioproject PRJNA394723](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
 
-## Dark Spot
+# Dark Spot
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2016.00893/full)
 * [SRA Data, Bioproject PRJNA308473](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA308473)
 
-## Porites Lesions
+# Porites Lesions
 * [Paper in PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100316)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
 
-## STA Amplicons
+# STA Amplicons
 * [SRA Data - STA amplicons](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA526496)
 * SRA Data - STA metagenomes ---NOT YET DEPOSITED (Hanh)
 
