@@ -174,7 +174,7 @@ Now you can continue to use your data as a phyloseq object in R.
 #!/bin/bash
 #SBATCH --job-name=qiime_%j
 #SBATCH --output=qiime_%j.log
-#SBATCH --error=qimmw_%j.err
+#SBATCH --error=qimme_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=your_email@email.com
 #SBATCH --ntasks=1
@@ -260,13 +260,13 @@ qiime deicode rpca \
 
 qiime emperor biplot \
      --i-biplot ordination.qza \
-     --m-sample-metadata-file metadata_tank.txt \
+     --m-sample-metadata-file metadata.txt \
      --m-feature-metadata-file taxonomy.qza \
      --o-visualization biplot.qzv \
      --p-number-of-features 8
 
 qiime emperor plot \
      --i-pcoa ordination.qza \
-     --m-metadata-file metadata_tank.txt \ 
+     --m-metadata-file metadata.txt \ 
      --p-ignore-pcoa-features  True \
      --o-visualization sample-plot.qzv
