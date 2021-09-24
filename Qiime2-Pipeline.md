@@ -3,7 +3,7 @@ Commands for this pipeline is based off this [tutorial for power users](https://
 We can break down the Qiime2 pipeline into four main steps
 1. [Load the Data](#step-1-load-data)
 2. [Denoising the Reads](#step-2-denoising-the-reads)
-3. [Merge the tables](#step-3-merge-tables)
+3. [Optional: Merge the tables](#step-3-merge-tables)
 4. [Assigning Taxonomy](#step-4-assigning-taxonomy)
 5. [Make the Robust Aitchison PCA](#step-5-robust-aitchison-pca)
 6. [Port into R](#step-6-port-into-r) 
@@ -62,7 +62,7 @@ qiime feature-table summarize --i-table table.qza [optional --m-sample-metadata-
 and then uploading our .qzv file to this [page](view.qiime2.org).
 
 ## Step 3: Merge Tables
-We need to merge our tables together so that we can perform the downstream analysis. In QIIME2 when we merge our Feature-Tables we are not allowed to have duplicate rows so we will have to use the built in `--p-overlap-method`. We can use either `'average', 'error_on_overlapping_feature', 'error_on_overlapping_sample', or 'sum'`.
+This step is optional and if you only performed the analysis on one collection of files you should skip this step. We need to merge our tables together so that we can perform the downstream analysis. In QIIME2 when we merge our Feature-Tables we are not allowed to have duplicate rows so we will have to use the built in `--p-overlap-method`. We can use either `'average', 'error_on_overlapping_feature', 'error_on_overlapping_sample', or 'sum'`.
 
 ```
 qiime feature-table merge \
