@@ -8,72 +8,56 @@
 We use the "Minoche" filtering method from illumina-utils (https://github.com/merenlab/illumina-utils), followed by cutadapt (https://cutadapt.readthedocs.io/en/stable/) to make sure there are no illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). **To begin, create a config file for each of your samples.**
 
 This is an example config file. Change the "project_name" to your sample name and replace email and full path as appropriate for your data. When sequencing on the NextSeq, you will get 4 R1 reads and 4 R2 reads for each sample, simply list them all in the config file. The output of quality-filtered reads will be just a single R1 and a single R2 for the sample. Repeat for each metagenome library.
+
 ```
 [general]
-project_name = McAH
-researcher_email = juliemeyer@ufl.edu
-input_directory = /blue/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
-output_directory = /blue/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/
+project_name = 14-73
+researcher_email = stephaniemiller1294@gmail.com
+input_directory = /blue/juliemeyer/stephlei/ToxicCyanos/
+output_directory = /blue/juliemeyer/stephlei/ToxicCyanos/
 
 [files]
-pair_1 = McAH_S14_L001_R1_001.fastq.gz, McAH_S14_L002_R1_001.fastq.gz, McAH_S14_L003_R1_001.fastq.gz, McAH_S14_L004_R1_001.fastq.gz
-pair_2 = McAH_S14_L001_R2_001.fastq.gz, McAH_S14_L002_R2_001.fastq.gz, McAH_S14_L003_R2_001.fastq.gz, McAH_S14_L004_R2_001.fastq.gz
+pair_1 = 14-73_S9_L001_R1_001.fastq.gz, 14-73_S9_L002_R1_001.fastq.gz
+pair_2 = 14-73_S9_L001_R2_001.fastq.gz, 14-73_S9_L002_R2_001.fastq.gz
 ```
 
 
-## Sample script with minoche filtering, followed by cutadapt.
-The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on cutadapt processed reads at the end. Cutadapt, as used here, only trims adaptors off of the reads, so the read count won't change. (To see how many reads were trimmed with cutadapt, the data will be reported in the job's .err file.) Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
+## Sample script with minoche filtering, followed by trimmomatic.
+The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on trimmomatic processed reads at the end. Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
 ```
-#!/bin/bash
-#SBATCH --job-name=metag_%j
-#SBATCH --output=metag_%j.log
-#SBATCH --error=metag_%j.err
+!/bin/bash
+#SBATCH --job-name=QC_%j
+#SBATCH --output=QC_%j.log
+#SBATCH --error=QC_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=60gb
-#SBATCH --time=120:00:00
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
 
-#
 pwd; hostname; date
 
-cd $SLURM_SUBMIT_DIR
-
 module load fastqc
-#fastqc *.fastq.gz
+fastqc *.fastq.gz
 
 ### create config files for each library
 
-module load gcc/5.2.0 illumina-utils/2.3
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McAH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McAI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McBH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McBI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD1.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD2.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD3.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McD4.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McEH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McEI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McGH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McGNI.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McLGH.txt
-iu-filter-quality-minoche --visualize-quality-curves config_iu_McLGI.txt
+module load illumina-utils/2.11
+iu-filter-quality-minoche --visualize-quality-curves config_14-73.txt
+iu-filter-quality-minoche --visualize-quality-curves config_16-8.txt
+gzip *.fastq
 
-module load cutadapt
-files_cut=`ls | grep "QUALITY_PASSED_R1.fastq.gz"`
+#remove illumina adaptors
+module load trimmomatic
+trimmomatic PE -phred33 -summary 14-73_trim_stats.txt 14-73-QUALITY_PASSED_R1.fastq.gz 14-73-QUALITY_PASSED_R2.fastq.gz 14-73_trimmed_paired_R1.fastq.gz 14-73_trimmed_unpaired_R1.fastq.gz 14-73_trimmed_paired_R2.fastq.gz 14-73_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+trimmomatic PE -phred33 -summary 16-8_trim_stats.txt 16-8-QUALITY_PASSED_R1.fastq.gz 16-8-QUALITY_PASSED_R2.fastq.gz 16-8_trimmed_paired_R1.fastq.gz 16-8_trimmed_unpaired_R1.fastq.gz 16-8_trimmed_paired_R2.fastq.gz 16-8_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
-for R1 in $files_cut
-do
-	R1_cut=`echo $R1 | cut -d R -f1`R1_cut.fastq.gz
-	R2=`echo $R1 | cut -d R -f1`R2.fastq.gz
-	R2_cut=`echo $R1 | cut -d R -f1`R2_cut.fastq.gz
-	cutadapt -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC -A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT -o $R1_cut -p $R2_cut $R1 $R2
-done
+fastqc *trimmed_paired_R*.fastq.gz
 
-module load fastqc
-fastqc *cut.fastq.gz
 ```
 
 # Step 2 Assembly
@@ -88,71 +72,23 @@ My current favorite assembler is megahit, but I have also used IDBA-UD and metaS
 #SBATCH --error=metag_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=60gb
-#SBATCH --time=31-00:00:00
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
 
-#
 pwd; hostname; date
-
-cd $SLURM_SUBMIT_DIR
 
 module load megahit
 module load quast
 
-megahit -1 McAH-QUALITY_PASSED_R1_cut.fastq.gz -2 McAH-QUALITY_PASSED_R2_cut.fastq.gz -o McAH_megahit_out/ --min-contig-len 1000
-quast.py -o quast_McAH_Megahit McAH_megahit_out/final.contigs.fa
-```
+megahit -1 14-73_trimmed_paired_R1.fastq.gz -2 14-73_trimmed_paired_R2.fastq.gz -o 14-73_megahit_out/ --min-contig-len 1000
+quast.py -o quast_14-73_Megahit 14-73_megahit_out/final.contigs.fa
 
-Really large metagenome libraries (ex. 95 million reads, > 7GB fastq files) may fail to assemble---for these, you need to break it up into smaller assemblies and then merge the assemblies. You may also want to merge assemblies depending on the structure of your project. Note, you may not need to do any merging of assemblies. (**FYI, word on the street is that merged assemblies are not useful for binning MAGs**). The first step for merging assemblies will be to concatenate all of the fasta files from the different assemblies. However, each contig in the merged file must have a unique identifier. For example, the definition lines (the line that starts with ">", aka the "carrot") of sequences from a Megahit assembly might look like this: 
-```
->k141_13 flag=1 multi=100.0000 len=1013
-
-```
-But you have done 15 metagenome assemblies with megahit and it is certain that there is another contig that is named k141_13 and there is a chance that it happens to also be the same length and the definition lines would be identical. Minimus cannot deal with duplicated contig names (and why should it?). If you used a script to simplify the definition lines before merging (using binsanity or anvi'o) you would definitely end up with duplicate contig names. 
-
-_IN DEVELOPMENT Here is a small script you can run from the command line on a folder of fastas to create unique definition lines from a bunch of assemblies._
-
-## OPTIONAL - Sample script for merging assemblies.
-
-```
-#!/bin/bash
-#SBATCH --job-name=minimus_%j
-#SBATCH --output=minimus_%j.log
-#SBATCH --error=minimus_%j.err
-#SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=60gb
-#SBATCH --time=31-00:00:00
-
-#
-pwd; hostname; date
-
-cd $SLURM_SUBMIT_DIR
-
-# combine assemblies by seagrass species
-cat S*_final.contigs.fa > Syringodium_primary_contigs.fasta
-
-# remove contigs that have complete overlaps
-module load cdhit
-cd-hit-est -i Syringodium_primary_contigs.fasta -o Syringodium_primary_contigs.99.fasta -T 90 -M 500000 -c 0.99 -n 10
-
-# simplify the definition lines of the fasta file
-module load binsanity
-simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringodium_primary_contigs.99.fasta -o /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Syringodium_primary_simple.fasta
-
-# merging assemblies with minimus2
-module load amos
-toAmos -s Syringodium_primary_simple.fasta -o Syringodium_primary_simple.afg
-
-minimus2 Syringodium_primary_simple -D OVERLAP=100 MINID=95
-
-cat Syringodium_primary_simple.fasta Syringodium_primary_simple.singletons.seq > Syringodium_secondary_contigs.fasta
-
-# assess quality of merged assembly
-module load quast
-quast.py -o quast_Syringodium_secondary_contigs Syringodium_secondary_contigs.fasta
+megahit -1 16-8_trimmed_paired_R1.fastq.gz -2 16-8_trimmed_paired_R2.fastq.gz -o 16-8_megahit_out/ --min-contig-len 1000
+quast.py -o quast_16-8_Megahit 16-8_megahit_out/final.contigs.fa
 ```
 
 # Step 3 Pull genomes out of assembled metagenomes
@@ -177,51 +113,47 @@ Then, you are mapping the reads to the assembled metagenome so that MetaBAT will
 #SBATCH --error=map_bin_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --nodes 1
-#SBATCH --mem-per-cpu=60gb
-#SBATCH --time=31-00:00:00
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --mem-per-cpu=50gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
 
-#
 pwd; hostname; date
 
-cd $SLURM_SUBMIT_DIR
-
-
-###### REQUIRES CONTIG FILE (your assembled metagenome in fasta file) WITH SIMPLE DEF LINES
-###### You can simplify definition lines from the MegaHit assembly with binsanity as below or from IMG fastas using the sed one-liner in the wiki
-
+# simplify the definition lines of the fasta file
 module load binsanity
-simplify-fasta -i /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_megahit_out/HH0818_final.contigs.fa -o /ufrc/juliemeyer/juliemeyer/DISEASE_METAGENOMES_NS1448/Halodule/HH0818_simple.fasta
-module unload binsanity
-# will get perl error if not unloaded
+simplify-fasta -i /blue/juliemeyer/stephlei/ToxicCyanos/14-73_contigs.fa -o /blue/juliemeyer/stephlei/ToxicCyanos/14-73_simple.fasta
 
+# map sequencing reads to assembly with simplified definition line
 module load bowtie2
-mkdir HH0818_map/
-cd HH0818_map/
-bowtie2-build -f ../HH0818_simple.fasta map_HH0818
-bowtie2 -q --phred33 -x map_HH0818 -1 ../HH0818-QUALITY_PASSED_R1_cut.fastq.gz -2 ../HH0818-QUALITY_PASSED_R2_cut.fastq.gz -S map_HH0818.sam
+mkdir 14-73_map/
+
+cd 14-73_map/
+bowtie2-build -f ../14-73_simple.fasta map_14-73
+bowtie2 -q --phred33 -x map_14-73 -1 ../14-73_trimmed_paired_R1.fastq.gz -2 ../14-73_trimmed_paired_R2.fastq.gz -S map_14-73.sam
 
 module load samtools
-samtools view -bS -o map_HH0818.bam map_HH0818.sam
-samtools sort map_HH0818.bam -o map_HH0818_sort.bam
-samtools index map_HH0818_sort.bam
+samtools view -bS -o map_14-73.bam map_14-73.sam
+samtools sort map_14-73.bam -o map_14-73_sort.bam
+samtools index map_14-73_sort.bam
 
 cd ../
 
 module load metabat/2.13
-jgi_summarize_bam_contig_depths --outputDepth HH0818_depth.txt /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/HH0818_map/*sort.bam
+jgi_summarize_bam_contig_depths --outputDepth 14-73_depth.txt blue/juliemeyer/stephlei/ToxicCyanos/14-73_map/*sort.bam
 
-metabat2 -i HH0818_final.contigs.fa -o metabat_HH0818 -a HH0818_depth.txt -t 24
+metabat2 -i 14-73_contigs.fa -o metabat_14-73 -a 14-73_depth.txt -t 24
 
-mkdir metabat_HH0818_fastas
-mv metabat*fa metabat_HH0818_fastas
-cd metabat_HH0818_fastas
+mkdir metabat_14-73_fastas
+mv metabat*fa metabat_14-73_fastas
 
 module load checkm
-checkm lineage_wf -t 8 -x fa /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/ /ufrc/juliemeyer/juliemeyer/SEAGRASS_METAGENOMES_NS1460/Halodule/metabat_HH0818_fastas/checkm/
+checkm lineage_wf -t 8 -x fa /blue/juliemeyer/stephlei/ToxicCyanos/metabat_14-73_fastas/ /blue/juliemeyer/stephlei/ToxicCyanos/metabat_14-73_fastas/checkm/
 ```
 
-*Keep the sorted bam file from the mapping. You will also have a directory of the fasta file for each MAG (bin). The checkm summary will tell you the broad taxonomy of each MAG, plus the completeness and contamination of the genome (a population genome). The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful. This works from the command line, but doesn't seem to work within the script.
+*Keep the sorted bam file from the mapping. You will also have a directory of the fasta files for each MAG (bin). The checkm summary will tell you the broad taxonomy of each MAG, plus the completeness and contamination of the genome (a population genome). The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful. This works from the command line, but doesn't seem to work within the script.
 
 ```
 cp map_bin_*.log HH0818_checkm.txt
