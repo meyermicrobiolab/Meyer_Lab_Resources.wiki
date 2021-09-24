@@ -46,7 +46,7 @@
 * [SRA Data - Metatranscriptomics paper ---NEED TO ADD FLORIDA SAMPLES- Julie](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
 * Spacerholder for SID BBD paper
 * SRA Data - BBD in Siderastrea ---Amplicons: [Bioproject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
-* Genbank Data - Roseofilum MAGs (SSID and non-SSID)
+* Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 
 # Comparative Genomics of Coral Epibionts
 * [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
