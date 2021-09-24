@@ -44,7 +44,7 @@ pwd; hostname; date
 module load fastqc
 fastqc *.fastq.gz
 
-### create config files for each library
+### don't forget to first create config files for each library; put the config files in the same directory as your reads
 
 module load illumina-utils/2.11
 iu-filter-quality-minoche --visualize-quality-curves config_14-73.txt
