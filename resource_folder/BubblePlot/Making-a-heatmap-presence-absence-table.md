@@ -1,3 +1,9 @@
+# Example 1: Metagenomic Data
+## JULIE NEEDS TO UPDATE THIS WITH AN EXAMPLE FROM METAGENOMES
+
+
+
+# Example 2: Compiling Genome Data from Virulence Factor Database
 ## Introduction
 This tutorial uses data that has been split already into presence/absence tables of the predicted gene (there will be multiple), a single key text file that includes the VFClass and Virulence Factor of the genes, and a single metadata text file. For example one of the presence/absence tables
 
