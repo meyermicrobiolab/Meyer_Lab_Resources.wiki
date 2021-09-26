@@ -68,7 +68,7 @@ keyed_VFclass_meta$radius <- sqrt(keyed_VFclass_meta$VFclass_Count / pi )
 keyed_VFclass_meta$Sample<-factor(keyed_VFclass_meta$Sample, levels=c("OfT6_17","OfT6_21","OfT7_21","MCA25","MCA32","Of7_15","Of14_4","McD22_P3","OCN008","OCN014","P1","BAA_450"))
 ```
 ## Plot the Data
-Plot the summary
+Plot the summary: this is the first way Julie learned to do a bubble plot, but there are alternate ways (as in first example)
 ```
 ggplot(keyed_VFclass_meta,aes(Sample,VFclass,fill=host_health))+
   scale_y_discrete(limits = rev(levels(keyed_VFclass_meta$VFclass)))+
