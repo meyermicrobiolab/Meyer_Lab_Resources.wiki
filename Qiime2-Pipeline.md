@@ -126,7 +126,7 @@ To install the plugin make sure that you have `devtools` installed into R. Then 
 if (!requireNamespace("devtools", quietly = TRUE)){install.packages("devtools")}
 devtools::install_github("jbisanz/qiime2R") # current version is 0.99.20
 ```
-the plugin reads the qiime artifact with `read_qza`, unzips them, and stores their metadata and data in a names list with these categories 
+the plugin reads qiime artifacts with `read_qza`, unzips them, and stores their metadata and data in a names list with these categories 
 
     artifact$data - the raw data ex OTU table as matrix or tree in phylo format
     artifact$uuid - the unique identifer of the artifact
@@ -136,7 +136,7 @@ the plugin reads the qiime artifact with `read_qza`, unzips them, and stores the
     artifact$contents - a table of all the files contained within the artifact and their file size
     artifact$version - the reported version for the artifact, a warning error may be thrown if a new version. 
 
-You can access this information by accessing the table as you would any list in R.
+You can access this information by accessing the table as you would any list in R. We can do this with any .qza file including our ordination.qza files. This means we can also make our sample-plot without ever making a phyloseq object!
 
 ```
 library(qiime2R)
@@ -265,6 +265,7 @@ qiime emperor biplot \
      --o-visualization biplot.qzv \
      --p-number-of-features 8
 
+#Sample PCA plot that only plots one value for the community
 qiime emperor plot \
      --i-pcoa ordination.qza \
      --m-metadata-file metadata.txt \ 
