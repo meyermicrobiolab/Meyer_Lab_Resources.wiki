@@ -62,7 +62,7 @@
 * [ANCOM function - must be run first before applying to data](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/ANCOM.R)
 * [MicroViz - microbiome data analysis](https://david-barnett.github.io/microViz/)
 * [Phinch](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Phinch)
-* [QIIME 2](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
+* [QIIME 2 to R](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/QIIME-2)
 * [Qiime2 Pipeline](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Qiime2-Pipeline)
 * [minimalR: tutorials from Schloss lab on making common microbiome figures in R](http://www.riffomonas.org/minimalR/)
 * [LEfSe on Galaxy](http://huttenhower.sph.harvard.edu/galaxy/)
