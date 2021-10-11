@@ -9,7 +9,11 @@
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
-## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin, [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
+## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin
+### Genomes
+* Probiotic strain _Pseudoalteromonas_ McH1-7 Genome: [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
+* Potential pathogenic strain _Leisingera_ McT4-56 Genome: [Bioproject PRJNA769041](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769041)
+* Potential pathogenic strain _Alteromonas_ McT4-15 Genome: [Bioproject PRJNA769042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769042)
 ### Tank trials
 * paper on McH1-7 tank trials (Scientific Advances)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=639770) - _Pseudoalteromonas_ str. McH1-7 sequencing reads
