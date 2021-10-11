@@ -18,7 +18,7 @@
 * Potential pathogenic strain _Alteromonas_ McT4-15 Genome: [Bioproject PRJNA769042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769042)
 
 ### Fields Trials
-* spaceholder for paper on BS2 site trials
+* spaceholder for paper on 3 field site trials: BS2, BS3, and Keys 
 * Project Code
 * SRA data
 
