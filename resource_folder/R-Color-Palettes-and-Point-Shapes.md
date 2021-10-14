@@ -39,5 +39,27 @@ library(randomcoloR)
 n <- 99
 palette <- distinctColorPalette(n)
 ```
-You can rerun the last line to get a new selection of colors. ***To do: figure out a way to save the combination you liked to repeat the figure later.
+You can rerun the last line to get a new selection of colors. When you have found one you like, you can save the palette like this:
+
+```R
+sink("palette.txt")
+print(palette)
+sink()
+```
+It saves a list - but it isn't comma separated. If you open the text file it will look something like this:
+
+[1] "#D7B490" "#7692C0" "#DE463F" "#E0D9CF" "#5DE9CE" "#E69EDA" "#6875DA" "#5DA0ED" "#C2E6A4" "#59735F" "#6DE2E6"
+[12] "#D48B3F" "#98AFA2" "#B2CAE6" "#E3B1B2" "#6446E1" "#AB67E0" "#E6CF85" "#9FF044" "#55EFA0" "#7EDE9F" "#8AAA58"
+[23] "#E34AD1" "#E14682" "#D9E74A" "#E7D8EA" "#A2E982" "#E5E7C1" "#61C4E6" "#B7E8E6" "#9B8399" "#A6E7C7" "#DCE67E"
+[34] "#5BB49F" "#AF90DE" "#E5C042" "#DDBFED" "#DF8870" "#96476E" "#E38399" "#C636EF" "#E47AD5" "#4FD75D"
+
+But you can take that list and set it as a new palette for future use (by removing the line numbers and adding commas):
+
+```R
+palette<-c("#D7B490","#7692C0","#DE463F","#E0D9CF","#5DE9CE","#E69EDA","#6875DA","#5DA0ED","#C2E6A4","#59735F","#6DE2E6","#D48B3F","#98AFA2",
+           "#B2CAE6","#E3B1B2","#6446E1","#AB67E0","#E6CF85","#9FF044","#55EFA0","#7EDE9F","#8AAA58","#E34AD1","#E14682","#D9E74A","#E7D8EA",
+           "#A2E982","#E5E7C1","#61C4E6","#B7E8E6","#9B8399","#A6E7C7","#DCE67E","#5BB49F","#AF90DE","#E5C042","#DDBFED","#DF8870","#96476E",
+           "#E38399","#C636EF","#E47AD5","#4FD75D")
+```
+
 
