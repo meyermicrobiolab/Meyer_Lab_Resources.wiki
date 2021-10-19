@@ -26,7 +26,7 @@ pair_2 = 14-73_S9_L001_R2_001.fastq.gz, 14-73_S9_L002_R2_001.fastq.gz
 The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on trimmomatic processed reads at the end. Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
 ```
-!/bin/bash
+#!/bin/bash
 #SBATCH --job-name=QC_%j
 #SBATCH --output=QC_%j.log
 #SBATCH --error=QC_%j.err
