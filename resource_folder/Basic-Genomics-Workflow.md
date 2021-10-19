@@ -40,14 +40,10 @@ pair_2 = MM17-34_S10_L001_R2_001.fastq.gz
 #SBATCH --error=QC_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=2
-#SBATCH --mem-per-cpu=50gb
+#SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
-
-pwd; hostname; date
 
 module load fastqc
 fastqc *.fastq.gz
@@ -76,15 +72,10 @@ fastqc *trimmed_paired_R*.fastq.gz
 #SBATCH --error=assemble_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=2
-#SBATCH --mem-per-cpu=50gb
+#SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
-#!/usr/bin/env python
-
-pwd; hostname; date
 
 module load spades
 spades.py --isolate -1 MM17-34_trimmed_paired_R1.fastq.gz -2 MM17-34_trimmed_paired_R2.fastq.gz -o MM17_34_assembly/
