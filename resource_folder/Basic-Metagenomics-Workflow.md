@@ -32,14 +32,10 @@ The memory per cpu in this example is the maximum values for our research subscr
 #SBATCH --error=QC_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=2
-#SBATCH --mem-per-cpu=50gb
+#SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
-
-pwd; hostname; date
 
 module load fastqc
 fastqc *.fastq.gz
@@ -78,8 +74,6 @@ My current favorite assembler is megahit, but I have also used IDBA-UD and metaS
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
-
-pwd; hostname; date
 
 module load megahit
 module load quast
