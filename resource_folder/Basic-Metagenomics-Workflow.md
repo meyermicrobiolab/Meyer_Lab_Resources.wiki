@@ -68,9 +68,7 @@ My current favorite assembler is megahit, but I have also used IDBA-UD and metaS
 #SBATCH --error=metag_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=2
-#SBATCH --mem-per-cpu=50gb
+#SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
@@ -107,14 +105,10 @@ Then, you are mapping the reads to the assembled metagenome so that MetaBAT will
 #SBATCH --error=map_bin_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=2
-#SBATCH --mem-per-cpu=50gb
+#SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
-
-pwd; hostname; date
 
 # simplify the definition lines of the fasta file
 module load binsanity
