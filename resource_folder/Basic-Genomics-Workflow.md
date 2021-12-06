@@ -1,4 +1,4 @@
-# Prep work that we will do together during Genome Assembly Party March 2021
+# Prep work (Genome Assembly Party March 2021)
 * Learn how to open terminal and file transfer protocol; Connect to hipergator; [additional details on HiPerGator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
 * Learn about research computing subscription and SLURM: Subscription, BURST, Development Node
 * Move your pair of sequencing reads to your own directory
