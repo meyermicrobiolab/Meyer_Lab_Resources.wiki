@@ -113,10 +113,12 @@ quast.py -o quast_MM17-34  MM17_34_assembly/contigs.fasta
 * annotation of genes - prokka
 * pangenome analysis - roary
 * antiSMASH analysis
+* carbohydrate active enzymes (CAZyme annotation) - [dbCA metaserver](https://bcb.unl.edu/dbCAN2/)
 * VFDB (Virulence Factor Database) for genera related to human pathogens: Rickettsia, Vibrio, Clostridia
 * anvi'o pangenome visualization
 * submit original sequencing reads to NCBI's Sequence Read Archive
 * submit genome to GenBank
+* optional: submit genome to IMG for comparative tools, looking at gene neighborhoods, multiple annotations (COG, KEGG, pfam, enzyme #s, etc),  map gene presence on KEGG pathways.
 
 
 
