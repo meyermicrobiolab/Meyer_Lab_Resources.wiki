@@ -52,6 +52,7 @@
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 
 # Comparative Genomics of Coral Epibionts
+* [Sweet et al meta-analysis of cultured coral-associated bacteria with 74 genomes](https://journals.asm.org/doi/10.1128/mSystems.01249-20#B90)
 * [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
 * [SRA Data, Bioproject PRJNA269585 - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
