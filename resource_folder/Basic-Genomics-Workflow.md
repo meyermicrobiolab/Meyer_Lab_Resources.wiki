@@ -110,15 +110,28 @@ quast.py -o quast_MM17-34  MM17_34_assembly/contigs.fasta
 * MiGA Online results: Genus (or lowest taxonomy with high certainty), % Completeness, % Contamination, Quality rating (High, Excellent)
 
 # Next Steps with an Assembled Genome
-* annotation of genes - prokka
-* pangenome analysis - roary
-* antiSMASH analysis
-* carbohydrate active enzymes (CAZyme annotation) - [dbCA metaserver](https://bcb.unl.edu/dbCAN2/)
-* VFDB (Virulence Factor Database) for genera related to human pathogens: Rickettsia, Vibrio, Clostridia
-* anvi'o pangenome visualization
-* submit original sequencing reads to NCBI's Sequence Read Archive
-* submit genome to GenBank
-* optional: submit genome to IMG for comparative tools, looking at gene neighborhoods, multiple annotations (COG, KEGG, pfam, enzyme #s, etc),  map gene presence on KEGG pathways.
+* **annotation of genes** - prokka (hipergator), submit to IMG/MER (see below)
+```
+module load prokka
+prokka --outdir samplename_prokka/ --prefix samplename samplename.fasta
+```
+* **pangenome analysis** (**only for genomes in the same genus**) - roary (input = directory of .gff files from prokka)
+```
+module load roary
+roary -e --mafft -i 90 -r *.gff
+
+module load fasttree
+FastTree -nt -gtr core_gene_alignment.aln > core_gene_tree.newick
+```
+visualize the output of [roary with phandango](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Roary-and-Phandango)
+
+* **Find antibiotics & secondary metabolites:** antiSMASH analysis - [web-based](https://antismash.secondarymetabolites.org/) or on hipergator
+* **Find carbohydrate active enzymes (CAZyme annotation)** - [dbCA metaserver](https://bcb.unl.edu/dbCAN2/)
+* Find Virulence Factors for genera related to human pathogens (Rickettsia, Vibrio, Clostridia): [VFDB (Virulence Factor Database)](http://www.mgc.ac.cn/VFs/main.htm) 
+* [anvi'o pangenome tutorial for visualization](https://merenlab.org/2016/11/08/pangenomics-v2/)
+* **submit original sequencing reads to NCBI's Sequence Read Archive**
+* **submit genome to GenBank**
+* optional: submit genome to IMG/MER for comparative tools, looking at gene neighborhoods, multiple annotations (COG, KEGG, pfam, enzyme #s, etc),  map gene presence on KEGG pathways.
 
 
 
