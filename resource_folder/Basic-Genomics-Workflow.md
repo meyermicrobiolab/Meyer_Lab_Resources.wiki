@@ -110,7 +110,7 @@ quast.py -o quast_MM17-34  MM17_34_assembly/contigs.fasta
 * MiGA Online results: Genus (or lowest taxonomy with high certainty), % Completeness, % Contamination, Quality rating (High, Excellent)
 
 # Next Steps with an Assembled Genome
-* **annotation of genes** - prokka (hipergator) - will give you annotated .fna, annotated .faa, total genome length, total coding sequences (CDS), etc and/or submit to IMG/MER (see below) that will give similar products (but it takes time to go through their system).
+* **annotation of genes** - **prokka (hipergator)** - will give you annotated .fna, annotated .faa, total genome length, total coding sequences (CDS), etc and/or submit to **IMG/MER (see below)** that will give similar products (but it takes time to go through their system).
 ```
 module load prokka
 prokka --outdir samplename_prokka/ --prefix samplename samplename.fasta
