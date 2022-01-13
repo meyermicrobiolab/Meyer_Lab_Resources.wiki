@@ -24,7 +24,7 @@
 
 ## Other Probiotic strains - TBD
 * SRA Data - sequencing reads (TBD)
-* Genome Assembies - assembled genomes (TBD)
+* Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
 
 ## Disease Transmission Metagenomes
 * SRA Data - sequencing reads - not yet deposited (JM)
