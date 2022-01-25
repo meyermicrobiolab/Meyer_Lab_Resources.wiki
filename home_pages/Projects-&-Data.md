@@ -12,7 +12,8 @@
 ## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin
 
 ### Tank trials (original description of McH1-7 as probiotic treatment for SCTLD)
-* paper on McH1-7 tank trials (Scientific Advances)
+* paper on McH1-7 genome and tank trials
+* Tank trials 16S sequencing reads:
 * Probiotic strain _Pseudoalteromonas_ McH1-7 Genome: [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
 * Potential pathogenic strain _Leisingera_ McT4-56 Genome: [Bioproject PRJNA769041](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769041)
 * Potential pathogenic strain _Alteromonas_ McT4-15 Genome: [Bioproject PRJNA769042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769042)
