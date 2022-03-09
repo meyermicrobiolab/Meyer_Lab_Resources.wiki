@@ -83,6 +83,15 @@ megahit -1 16-8_trimmed_paired_R1.fastq.gz -2 16-8_trimmed_paired_R2.fastq.gz -o
 quast.py -o quast_16-8_Megahit 16-8_megahit_out/final.contigs.fa
 ```
 
+# Files to keep for publication and posterity:
+* original sequencing reads
+* final quality-filtered reads used for assembly
+* fastqc of original raw sequencing reads
+* fastqc of final quality-filtered reads used for assembly
+* quast report (pdf)
+* fasta of assembled genome (rename it with strain name, for example, "MM17-34_contigs.fasta" instead of "contigs.fasta")
+
+
 # Step 3 Pull genomes out of assembled metagenomes
 There are many ways to analyze metagenomic data, but the most likely first thing you will want to do with the assemblies is pull out MAGs. This will complement analysis of assembled metagenomes. Hopefully you will get a few high quality MAGs for each metagenome, from the most dominant organisms in your sample.
 
