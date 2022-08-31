@@ -3,11 +3,11 @@
 * If you made the mess, you are responsible for cleaning it up. This includes washing dishes and putting them away, autoclaving waste, cleaning up old PCR tubes from the freezer, etc.
 * Do not store aquarium supplies at the sink and do not stack the aquarium parts on top of clean molecular biology supplies.
 * Cleaned dishes should be promptly put away once they are dry. 
-* If you used the last of something, replace it and don’t leave the empty container lying around. ***Also tell me when something is getting low so I can reorder.
+* If you used the last of something, replace it and don’t leave the empty container lying around. ***Also tell PI when something is getting low so I can reorder.
 * Absolutely no food dishes in the lab area. Use the kitchenette down the hall to clean your dishes. This is a safety violation.
 * Absolutely no unlabeled liquids in the lab. This is a safety violation.
 * All solutions should be dated and initialed.
-* Write the date received on all chemicals and kits as they arrive in the lab. Please be aware that the most expensive supplies (Qiagen kits, sterivex filters, biopsy punches) may be designated by project - let me know when these arrive.
+* Write the date received on all chemicals and kits as they arrive in the lab. Please be aware that the most expensive supplies (Qiagen kits, sterivex filters, biopsy punches) may be designated by project - let PI know when these arrive.
 * Please date and initial all PCR racks, etc in the freezer.
 * Liquids may not be stored above shoulder height. This is a safety violation.
 * Do not put general trash like paper towels and scraps of paper in the bags for waste to be autoclaved. This is a safety violation.
@@ -28,7 +28,8 @@
 * 70% ethanol kills cells – it does not remove DNA; bleach destroys everything (cells, nucleic acids, proteins)
 * RNAses are everywhere – if you are working with RNA, clean gloves and surfaces with RNAse Away and use only RNAse/DNAse-free water and tubes.
 * When we are doing projects with illumina sequencing, contamination will easily enter your samples. Dust and spores floating in the air will contaminate media, solutions, tubes, tips, etc. An open container is a contaminated container unless you are using an open flame (which causes the air to flow up and away from your samples) or if you are using a laminar flow or PCR hood (neither of which we have). We can use the biosafety cabinet, but it is designed to keep air from flowing out of it, it is not specifically designed to keep your items contamination free. To use the biosafety cabinet to diminish the chance of contamination, it must first be thoroughly sterilized (spray down with bleach, let it sit a few minutes, then spray down with ethanol to remove the leftover bleach which has the potential to destroy your sample’s DNA). Similarly, wipe down your pipettors, tips boxes, and tube racks with bleach and then ethanol. Do not soak the pipettors in any type of liquid – put the bleach on a paper towel and use that to wipe the pipettor clean. You can then turn on the UV light to sterilize the outside of your supplies. Do not UV enzymes, dNTPs, master mix, or primers as this will damage them. You may UV water. Do not depend on the UV for all sterilization, as it cannot reach all surfaces. Once everything is sterile inside the cabinet, you can use the blower to keep the air inside the cabinet separate from air inside the lab.
-* Make sure you process an extraction blank for each project and each qiagen kit. This means you take out an extra tube and process it alongside your samples - it just doesn't get any biomass at the beginning.
-* Do not carry extra solutions from one Qiagen kit to the next. When you open a new kit, use all the new kit components. Label the box and bottles with opened date. The kits should already have a received date too.
-* For all work bound for illumine sequencing, use the T3 tubes. Take one 50-pack for your own use and keep it sterile (don’t reach in with gloves, don’t leave it open).
+* Make sure you process an extraction blank for each project and each Qiagen/Zymo extraction kit. This means you take out an extra tube and process it alongside your samples - it just doesn't get any biomass at the beginning.
+* **Do not carry extra solutions from one kit to the next**. When you open a new kit, use all the new kit components. Label the box and bottles with opened date. The kits should already have a received date too.
+* For all work bound for illumina sequencing, use the T3 tubes. Take one 50-pack for your own use and keep it sterile (don’t reach in with gloves, don’t leave it open).
 * Gloves are not sterile out of the box. If you are working with sensitive samples – for example, scraping biomass off a coral fragment during which you may have to touch the sample, you should first clean your gloves with bleach and then ethanol (while on your hands).
+* Do not reuse gloves and do not leave used gloves laying around on bench tops. Gloves are very cheap - your samples are not. 
