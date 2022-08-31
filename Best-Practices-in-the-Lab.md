@@ -33,3 +33,9 @@
 * For all work bound for illumina sequencing, use the T3 tubes. Take one 50-pack for your own use and keep it sterile (don’t reach in with gloves, don’t leave it open).
 * Gloves are not sterile out of the box. If you are working with sensitive samples – for example, scraping biomass off a coral fragment during which you may have to touch the sample, you should first clean your gloves with bleach and then ethanol (while on your hands).
 * Do not reuse gloves and do not leave used gloves laying around on bench tops. Gloves are very cheap - your samples are not. 
+
+# Lab Notebooks
+* All lab notebooks officially belong to the University of Florida. They do not leave the lab when you do.
+* All lab notebooks should be backed up with digital copies. You are responsible for photographing your lab notebook. There is a lab ipad available for this or use your phone. Deposit lab notebook pages into the lab's one drive. You will be able to take digital copies of your notebooks when you graduate.
+* All writing should be legible at all times. 
+* Always put more information than you think will be necessary in your lab notebook - you never know when minor observations turn out to be very important. Best practices will include writing the lot numbers of the kits used. You don't need to re-write kit instructions, but note the version number of the instructions. For example, all Qiagen kits have dated protocols. 
