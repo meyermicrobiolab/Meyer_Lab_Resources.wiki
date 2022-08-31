@@ -35,7 +35,26 @@
 * Do not reuse gloves and do not leave used gloves laying around on bench tops. Gloves are very cheap - your samples are not. 
 
 # Lab Notebooks
-* All lab notebooks officially belong to the University of Florida. They do not leave the lab when you do.
+* All lab notebooks officially belong to the University of Florida. They do not leave the lab when you graduate or move on to another position.
 * All lab notebooks should be backed up with digital copies. You are responsible for photographing your lab notebook. There is a lab ipad available for this or use your phone. Deposit lab notebook pages into the lab's one drive. You will be able to take digital copies of your notebooks when you graduate.
 * All writing should be legible at all times. 
 * Always put more information than you think will be necessary in your lab notebook - you never know when minor observations turn out to be very important. Best practices will include writing the lot numbers of the kits used. You don't need to re-write kit instructions, but note the version number of the instructions. For example, all Qiagen kits have dated protocols. 
+
+
+# Data storage
+## Amplicons
+* Do not use a capital "R" in sample names submitted for amplicon sequencing. Lowercase "r" is fine. The uppercase R interferes with the loop in the cutadapt script.
+* Keep sequencing data files compressed (.fastq.gz) to maximize storage space.
+* All raw sequencing reads will be delivered to the PI through hipergator and immediately backed up on an external hard drive.
+* Raw data is delivered as separate folders for each sample name, containing forward and reverse reads. For your project it is your responsibility to move all reads to one directory. When this has been completed, let me know and I will back up the single directory as well --- these files will be submitted to NCBI before manuscripts are submitted for peer review.
+
+## Genomes, Metagenomes, and Metatranscriptomes
+* Keep sequencing data files compressed (.fastq.gz) to maximize storage space.
+* All raw sequencing reads will be delivered to the PI through hipergator and immediately backed up on an external hard drive.
+* Raw data files will be submitted to NCBI before manuscripts are submitted for peer review.
+* See workflows for QC files that you should keep in perpetuity.
+
+## On Hipergator
+* Our research computing subscription pays for a limited amount of storage on hipergator.
+* Keep sequencing data files compressed (.fastq.gz) to maximize storage space. Most command line programs we use can access the data without expanding the files.
+* Backup original files, important intermediate files, and final files on an external hard drive (provided by the lab). Do not keep all intermediate files.
