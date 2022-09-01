@@ -58,3 +58,6 @@
 * Our research computing subscription pays for a limited amount of storage on hipergator.
 * Keep sequencing data files compressed (.fastq.gz) to maximize storage space. Most command line programs we use can access the data without expanding the files.
 * Backup original files, important intermediate files, and final files on an external hard drive (provided by the lab). Do not keep all intermediate files.
+
+## On MEYER_LAB-OneDrive
+* This directory is a shared directory from the PI's one drive. Do not remove files from here. Feel free to download copies of what you need.
