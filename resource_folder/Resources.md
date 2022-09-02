@@ -4,7 +4,7 @@
 * [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
 * [Trainings and Quick Start Videos for help with HiPer Gator](https://help.rc.ufl.edu/doc/Training)
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
-* [Need to change the name of your files before R? Using the terminal & HiPerGator to change the name of your files.](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Need-to-change-the-name-of-your-files-before-R%3F-Using-the-terminal-&-HiPerGator-to-change-the-name-of-your-files.)
+* [Need to change the name of your files before R? Using command line to change the name of your files in HiPerGator.](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Need-to-change-the-name-of-your-files-before-R%3F-Using-command-line-to-change-the-name-of-your-files-in-HiPerGator.)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) 
