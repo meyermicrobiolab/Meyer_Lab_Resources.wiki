@@ -53,7 +53,7 @@ https://ufl.zoom.us/rec/share/xbh4h_rUbf3iOQT5nbiPoVSa4GZ4oi8wFjrYtUTYEX5lKkqUAx
 
 
 ### 16S Amplicon Library Analysis
-
+* [How To: Cut-Adapt for 16S Analysis](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-To:-Cut-Adapt-for-16S-Analysis)
 * [Start here with Amplicons](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-to-get-started-with-Amplicon-Analysis)
 * [Sorting Samples by Metadata](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
