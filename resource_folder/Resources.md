@@ -29,6 +29,7 @@
 * **Help, I've got way too many amplicon sequences to run on my laptop** [run an R script on hipergator](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Run-an-R-script-on-Hipergator)
 * [How to use github desktop to collaborate on repositories](
 https://ufl.zoom.us/rec/share/xbh4h_rUbf3iOQT5nbiPoVSa4GZ4oi8wFjrYtUTYEX5lKkqUAxwDuYzPZhDaVN8D.bxMiFmn5VhoZVRM9?startTime=1632245140000)
+* [Riffomonas on YouTube](https://www.youtube.com/c/RiffomonasProject)
 
 
 
