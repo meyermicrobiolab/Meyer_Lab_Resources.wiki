@@ -3,7 +3,7 @@
 * If you made the mess, you are responsible for cleaning it up. This includes washing dishes and putting them away, autoclaving waste, cleaning up old PCR tubes from the freezer, etc.
 * Do not store aquarium supplies at the sink and do not stack the aquarium parts on top of clean molecular biology supplies.
 * Cleaned dishes should be promptly put away once they are dry. 
-* If you used the last of something, replace it and don’t leave the empty container lying around. ***Also tell PI when something is getting low so I can reorder.
+* If you used the last of something, replace it and don’t leave the empty container lying around. ***Also tell PI when something is getting low so I can reorder. Send the catalog number of the item for re-ordering.
 * Absolutely no food dishes in the lab area. Use the kitchenette down the hall to clean your dishes. This is a safety violation.
 * Absolutely no unlabeled liquids in the lab. This is a safety violation.
 * All solutions should be dated and initialed.
