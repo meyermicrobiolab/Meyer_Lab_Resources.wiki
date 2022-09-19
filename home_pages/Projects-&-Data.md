@@ -27,9 +27,9 @@
 * SRA Data - sequencing reads (TBD)
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
 
-## Disease Transmission Metagenomes
-* SRA Data - sequencing reads - not yet deposited (JM)
-* GenBank Data - metagenome assembled genomes (MAGs) - not yet deposited (JM)
+## Disease Transmission Metagenomes [Bioproject PRJNA875070](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
+* SRA Data - sequencing reads
+* GenBank Data - metagenome assembled genomes (MAGs)
 
 # Nursery Acropora
 * [Paper in PeerJ](https://peerj.com/articles/9635/)
