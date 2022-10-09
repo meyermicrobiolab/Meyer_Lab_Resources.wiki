@@ -107,6 +107,8 @@ https://ufl.zoom.us/rec/share/xbh4h_rUbf3iOQT5nbiPoVSa4GZ4oi8wFjrYtUTYEX5lKkqUAx
 * [9 tips for successful postdoc](https://blog.addgene.org/nine-tips-for-a-successful-postdoctoral-experience?gclid=Cj0KCQjwivbsBRDsARIsADyISJ-asMkIhdfLD9WFboyv6PoGgex5w4RRMY-nwutcCLzoNMbUqSVeot4aAnDEEALw_wcB)  
 * [DiversifyMicrobiology - self-nominate (with PhD), search for seminar speakers, etc. includes links to other collections of diverse speakers too](https://diversifymicrobiology.github.io/)
 * [Strategies and support for Black, Indigenous, and people of colour in ecology and evolutionary biology (in Nature journal)](https://www.nature.com/articles/s41559-020-1252-0)
+* [Examples of successful job application packets: Industry, PUI, R1](https://github.com/RILAB/statements/tree/master/job_applications)
+
 
 ### Academic resources
 * [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
