@@ -112,6 +112,7 @@ https://ufl.zoom.us/rec/share/xbh4h_rUbf3iOQT5nbiPoVSa4GZ4oi8wFjrYtUTYEX5lKkqUAx
 
 ### Academic resources
 * [PhD Roadmap with UF grad student resources](http://graduateschool.ufl.edu/media/graduate-school/pdf-files/phd-roadmap.pdf)
+* [Navigating Grad School: A Professional Development Workbook](https://digitalcommons.usf.edu/msc_facpub/2536/)
 * [Search UF dissertations to see examples](https://cms.uflib.ufl.edu/etd/department#I)
 * [What to bring to a meeting with your advisor](http://www.avasthilab.org/2017/03/14/what-to-bring-to-a-meeting-with-your-advisor/)
 * [Preparing for Qualifying Exams](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Preparing-for-Qualifying-Exams)
