@@ -35,7 +35,7 @@ https://ufl.zoom.us/rec/share/xbh4h_rUbf3iOQT5nbiPoVSa4GZ4oi8wFjrYtUTYEX5lKkqUAx
 
 ### Statistics
 
-* [GUSTA ME](https://mb3is.megx.net/gustame)
+* [GUSTA ME](https://sites.google.com/site/mb3gustame/home)
 * [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536)
 * [Common stats mistakes to watch out for](https://elifesciences.org/articles/48175)
 
