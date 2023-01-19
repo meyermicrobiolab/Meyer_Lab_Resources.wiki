@@ -8,3 +8,5 @@ If you want to sort samples/groups with just ggplot2 (not using phyloseq object)
 ```R
 dataframe$column <- factor(dataframe$column, levels = c("this", "that", "the other"))
 ```
+
+What if you want to get rid of certain samples by metadata? See [this trick](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Subsetting-Samples-from-a-Phyloseq-Object)
