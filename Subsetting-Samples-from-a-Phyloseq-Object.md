@@ -2,7 +2,7 @@ After you have run dada (ASV picking) and taxonomy assignment, sometimes you wan
 
 For example, below I wanted to plot only MCAV samples instead of all coral species. My original phyloseq object is called "ps_ra" for phyloseq with relative abundances (to plot stacked bar charts). My new phyloseq object is "ps_ra_mcav" to just get the MCAV samples. "Coral" is the column name in the metadata - be sure this matches exactly to the metadata file. The same with the value "Montastraea cavernosa" - if it isn't spelled/capitalized exactly the same as the metadata file, the command will fail.
 
-**IMPORTANT: you can only have one matching pattern at a time. For example, I cannot pick "Montastraea cavernosa" and "Orbicella faveolata" at the same time. You can easily make a new column in your metadata with "keep" or "don't keep", etc. Remake your phyloseq object with the new metadata and then do your subsetting.**
+**IMPORTANT: you can only have one matching pattern at a time.** For example, I cannot pick "Montastraea cavernosa" and "Orbicella faveolata" at the same time. You can easily make a new column in your metadata with "keep" or "don't keep", etc. Remake your phyloseq object with the new metadata and then do your subsetting.
 
 
 ``` R
