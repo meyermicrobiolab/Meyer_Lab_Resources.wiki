@@ -6,7 +6,12 @@
 
 2. Your 16S reads will be in one of the folders in the shared folder. Find your reads. 
 
-3. Your forward and reverse reads for each sample will be organized into a folder dedicated to that sample. In order to work with the reads, they must be taken out of their folders. Take the reads and move them into the larger folder. 
+3. Your forward and reverse reads for each sample will be organized into a folder dedicated to that sample. In order to work with the reads, they must be taken out of their folders. Take the reads and move them into the larger folder. Alli found the code to do this on the command line or in your script before running cutadapt.
+
+```
+mv **/*.fastq.gz /path/to/single/target/directory/
+```
+
 
 4. Once reads are moved from their individual folders, transfer them to your own personal folder (don't forget the blanks!). This will be your working directory.
 
