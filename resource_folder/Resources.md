@@ -9,6 +9,7 @@
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) 
 * [How to Learn Coding as a Biologist](https://medium.com/dev-genius/how-to-learn-coding-as-a-biologist-95032b67c971)
+* [Submitting Sequences to NCBI](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Submitting-Sequences-to-NCBI)
 
 
 
