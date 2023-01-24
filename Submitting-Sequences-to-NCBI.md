@@ -1,4 +1,4 @@
-##Submitting Sequences to GenBank
+## Submitting Sequences to GenBank
 Here is a presentation done by Sydney that outlines how to submit sequences to GenBank. The example is for 16S data, but the general steps are followed for other sequencing types.
 
 [Sequencing Submission instructions here](https://uflorida-my.sharepoint.com/:p:/g/personal/juliemeyer_ufl_edu/EYHtyQ7I-9FIpQE5NJbTMrcBJqQ-EsoE_sJYHRxHddcYtA?e=9MBSbr)
