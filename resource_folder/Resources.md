@@ -17,7 +17,7 @@
 
 * [swirl](https://swirlstats.com/students.html) (learn R)
 * [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
-* [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) (book - making the best figures)
+* [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) (book - making the best figures)
 * [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
 * [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
