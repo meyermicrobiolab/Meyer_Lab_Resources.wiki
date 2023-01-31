@@ -48,7 +48,7 @@
 * [Paper - Looekeyolide biosynthesis](https://pubs.acs.org/doi/10.1021/acs.jnatprod.8b00804)
 * Spaceholder for Metatranscriptomics paper
 * [SRA Data - Metatranscriptomics paper ---NEED TO ADD FLORIDA SAMPLES- Julie](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
-* Spacerholder for SID BBD paper
+* [Paper - Cryptic diversity in SSID](https://www.mdpi.com/1660-3397/21/2/76)
 * SRA Data - BBD in Siderastrea ---Amplicons: [Bioproject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 
