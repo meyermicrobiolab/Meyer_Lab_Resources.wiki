@@ -19,8 +19,8 @@
 * Potential pathogenic strain _Alteromonas_ McT4-15 Genome: [Bioproject PRJNA769042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769042)
 
 ### Fields Trials
-* spaceholder for paper on 3 field site trials: BS2, BS3, and Keys 
-* Project Code
+* spaceholder for paper on field site trials: BS1, BS2, BS3, and Keys 
+* [Project Code](https://github.com/meyermicrobiolab/McH1-7_Probiotics_Field_Trials)
 * SRA data
 
 ## Other Probiotic strains - TBD
@@ -29,6 +29,7 @@
 
 ## Disease Transmission Metagenomes [Bioproject PRJNA875070](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
 * [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
+* [Original sequencing reads in dropbox](https://www.dropbox.com/home/SEQUENCING_DATA_RAW_READS/SCLTD_Metagenomes_OriginalSequencingReads_NS1448_NS1698)
 
 # Nursery Acropora
 * [Paper in PeerJ](https://peerj.com/articles/9635/)
