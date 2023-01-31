@@ -28,8 +28,7 @@
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
 
 ## Disease Transmission Metagenomes [Bioproject PRJNA875070](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
-* SRA Data - sequencing reads
-* GenBank Data - metagenome assembled genomes (MAGs)
+* [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
 
 # Nursery Acropora
 * [Paper in PeerJ](https://peerj.com/articles/9635/)
