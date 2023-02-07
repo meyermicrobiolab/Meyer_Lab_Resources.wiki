@@ -46,6 +46,7 @@ https://ufl.zoom.us/rec/share/xbh4h_rUbf3iOQT5nbiPoVSa4GZ4oi8wFjrYtUTYEX5lKkqUAx
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
 * [What to consider when visualizing data for colorblind readers](https://blog.datawrapper.de/colorblindness-part2/)
+* [Coloring for Colorblindness - put in your own palette to see how others can see them](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40-%23107a86-%236581b2)
 * [From Data to Viz - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
 * [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [ggenes - plot gene clusters with customized gene lengths, colors](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
