@@ -98,6 +98,7 @@
 * [BioBakery - Huttenhower lab](https://bitbucket.org/biobakery/biobakery/wiki/Home)
 * [Roary and Phandango](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Roary-and-Phandango)
 * [clinker - gene cluster visualization tool](https://github.com/gamcil/clinker)
+* [IMG Comparative Genomics/Metagenomics Workshop 2023 Resources](https://uflorida-my.sharepoint.com/:f:/g/personal/juliemeyer_ufl_edu/Eufwwj7jXJhAvJmGgBGAedMBcsqe_ETtECqzQb1u4WWfNw?e=cPSdyy)
 
 ### Personal and Professional Development
 
