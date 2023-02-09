@@ -11,7 +11,11 @@
 * [How to Learn Coding as a Biologist](https://medium.com/dev-genius/how-to-learn-coding-as-a-biologist-95032b67c971)
 * [Submitting Sequences to NCBI](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Submitting-Sequences-to-NCBI)
 
+### Statistics
 
+* [GUSTA ME](https://sites.google.com/site/mb3gustame/home)
+* [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536)
+* [Common stats mistakes to watch out for](https://elifesciences.org/articles/48175)
 
 ### R Resouces (see also 16S resources below)
 
@@ -19,10 +23,6 @@
 * [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) (book - making the best figures)
 * [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
-* [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
-* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
-* [R Color Palettes: Paletteer](https://emilhvitfeldt.github.io/paletteer/)
-* [R Color Palettes: Woods Hole](https://github.com/shu251/PaletteWoodsHole)
 * [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) (for multi-panel ggplot2 figures)
 * [patchwork](https://github.com/thomasp85/patchwork) (also for multi-panel ggplot2 figures)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
@@ -30,16 +30,14 @@
 * **Help, I've got way too many amplicon sequences to run on my laptop** [run an R script on hipergator](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Run-an-R-script-on-Hipergator)
 * [Riffomonas on YouTube](https://www.youtube.com/c/RiffomonasProject)
 
-
-
-### Statistics
-
-* [GUSTA ME](https://sites.google.com/site/mb3gustame/home)
-* [Multi-variate stats review paper](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.13536)
-* [Common stats mistakes to watch out for](https://elifesciences.org/articles/48175)
+### Colors in R
+* [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
+* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
+* [R Color Palettes: Paletteer](https://emilhvitfeldt.github.io/paletteer/)
+* [R Color Palettes: Woods Hole](https://github.com/shu251/PaletteWoodsHole)
+* [colorBlindness Guide](https://cran.r-project.org/web/packages/colorBlindness/vignettes/colorBlindness.html)
 
 ### Graphics
-
 * [IAN symbol library](https://ian.umces.edu/symbols/#_Overview)
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
