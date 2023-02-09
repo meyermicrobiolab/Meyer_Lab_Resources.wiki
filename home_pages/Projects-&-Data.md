@@ -1,13 +1,15 @@
 # Stony Coral Tissue Loss Disease (SCTLD)
 
 ## Disease Transmission Metagenomes [Bioproject PRJNA875070](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
+* spaceholder for paper
 * [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
-* [Original sequencing reads in dropbox](https://www.dropbox.com/home/SEQUENCING_DATA_RAW_READS/SCLTD_Metagenomes_OriginalSequencingReads_NS1448_NS1698)
+* [Project code](https://github.com/meyermicrobiolab/SCTLD_metagenomes)
+
 
 ## _In situ_ Microbiome survey, Florida, [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
-* [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
+* [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
 
 ## _Vibrio corallilyticus_ comparative genomics, [Bioproject PRJNA625269](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625269)
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2020.569354/full)
@@ -28,8 +30,8 @@
 
 ### Fields Trials
 * spaceholder for paper on field site trials: BS1, BS2, BS3, and Keys 
-* [Project Code](https://github.com/meyermicrobiolab/McH1-7_Probiotics_Field_Trials)
 * SRA data
+* [Project Code](https://github.com/meyermicrobiolab/McH1-7_Probiotics_Field_Trials)
 
 ## Other Probiotic strains - TBD
 * SRA Data - sequencing reads (TBD)
@@ -46,9 +48,16 @@
 * [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892)
 
 # Hypoxia and coral microbiome
-* space holder for paper
-* space holder for project code
+## Pilot tent experiment (2019 collections)
+* space holder for paper #1
 * [SRA Data, BioProject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
+* [Project code](https://github.com/meyermicrobiolab/Panama_Hypoxia)
+## Field Survey (2021 collections)
+* SRA Data
+## Tent & transplant experiments (2022 collections)
+* SRA Data
+## Tank experiments (2022 collections)
+
 
 # Black Band Disease
 * [SRA Data, BioProject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
@@ -61,7 +70,6 @@
 * SRA Data - BBD in Siderastrea ---Amplicons: [BioProject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [BioProject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [BioProject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 
-
 # Cyanobacterial Genomes
 * [SRA Data, Bioproject PRJNA394723](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
 
@@ -70,7 +78,6 @@
 * [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
-
 # Dark Spot
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2016.00893/full)
 * [SRA Data, Bioproject PRJNA308473](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA308473)
@@ -78,8 +85,4 @@
 # Porites Lesions
 * [Paper in PLOS ONE](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0100316)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
-
-# STA Amplicons
-* [SRA Data - STA amplicons](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA526496)
-* SRA Data - STA metagenomes ---NOT YET DEPOSITED (Hanh)
 
