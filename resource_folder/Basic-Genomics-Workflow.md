@@ -1,14 +1,3 @@
-# Prep work (Genome Assembly Party March 2021)
-* Learn how to open terminal and file transfer protocol; Connect to hipergator; [additional details on HiPerGator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
-* Learn about research computing subscription and SLURM: Subscription, BURST, Development Node
-* Move your pair of sequencing reads to your own directory
-* Open up a dev node session and run fastqc 
-`module load fastqc` then `fastqc *fastq.gz` 
-* Download and examine fastqc results
-* Open a text editor and write config file and script.
-* Upload script to hipergator and submit job
-* Learn how to check status of jobs
-
 # Steps for Genome Assembly
 1. [Quality Control](#step-1-is-always-quality-control)
 2. [Assembly](#step-2-assembly)
