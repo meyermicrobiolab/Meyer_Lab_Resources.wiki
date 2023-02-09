@@ -1,4 +1,9 @@
 # Stony Coral Tissue Loss Disease (SCTLD)
+
+## Disease Transmission Metagenomes [Bioproject PRJNA875070](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
+* [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
+* [Original sequencing reads in dropbox](https://www.dropbox.com/home/SEQUENCING_DATA_RAW_READS/SCLTD_Metagenomes_OriginalSequencingReads_NS1448_NS1698)
+
 ## _In situ_ Microbiome survey, Florida, [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
 * [Project Code](https://github.com/meyermicrobiolab/Stony-Coral-Tissue-Loss-Disease-SCTLD-Project)
@@ -30,10 +35,6 @@
 * SRA Data - sequencing reads (TBD)
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
 
-## Disease Transmission Metagenomes [Bioproject PRJNA875070](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
-* [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
-* [Original sequencing reads in dropbox](https://www.dropbox.com/home/SEQUENCING_DATA_RAW_READS/SCLTD_Metagenomes_OriginalSequencingReads_NS1448_NS1698)
-
 # Probiotics & Comparative Genomics of Coral Epibionts
 * [Sweet et al meta-analysis of cultured coral-associated bacteria with 74 genomes](https://journals.asm.org/doi/10.1128/mSystems.01249-20#B90)
 * [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
@@ -41,22 +42,24 @@
 * [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
 * [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
 
+# OFAV Resilience (RRC)
+* [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892)
 
 # Hypoxia and coral microbiome
 * space holder for paper
 * space holder for project code
-* [SRA Data, Bioproject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
+* [SRA Data, BioProject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 
 # Black Band Disease
-* [SRA Data, Bioproject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
+* [SRA Data, BioProject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [Paper - Microbiome shifts](https://www.nature.com/articles/ismej2015184)
 * [Paper - Comparative metagenomics](https://www.frontiersin.org/articles/10.3389/fmicb.2017.00618/full)
 * [Paper - Looekeyolide biosynthesis](https://pubs.acs.org/doi/10.1021/acs.jnatprod.8b00804)
 * Spaceholder for Metatranscriptomics paper
 * [SRA Data - Metatranscriptomics paper ---NEED TO ADD FLORIDA SAMPLES- Julie](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA338755)
 * [Paper - Cryptic diversity in SSID](https://www.mdpi.com/1660-3397/21/2/76)
-* SRA Data - BBD in Siderastrea ---Amplicons: [Bioproject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
-* Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
+* SRA Data - BBD in Siderastrea ---Amplicons: [BioProject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [BioProject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
+* Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [BioProject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 
 
 # Cyanobacterial Genomes
