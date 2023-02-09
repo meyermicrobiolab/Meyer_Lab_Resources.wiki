@@ -9,6 +9,9 @@
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
+## Antimicrobial Resistance
+* SRA Data for RNAseq and Amplicons Bioproject PRJNA931253
+
 ## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin
 
 ### Tank trials (original description of McH1-7 as probiotic treatment for SCTLD)
@@ -31,10 +34,13 @@
 * [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
 * [Original sequencing reads in dropbox](https://www.dropbox.com/home/SEQUENCING_DATA_RAW_READS/SCLTD_Metagenomes_OriginalSequencingReads_NS1448_NS1698)
 
-# Nursery Acropora
-* [Paper in PeerJ](https://peerj.com/articles/9635/)
-* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
-* [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
+# Probiotics & Comparative Genomics of Coral Epibionts
+* [Sweet et al meta-analysis of cultured coral-associated bacteria with 74 genomes](https://journals.asm.org/doi/10.1128/mSystems.01249-20#B90)
+* [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
+* [SRA Data, Bioproject PRJNA269585 - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
+* [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
+* [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
+
 
 # Hypoxia and coral microbiome
 * space holder for paper
@@ -52,15 +58,15 @@
 * SRA Data - BBD in Siderastrea ---Amplicons: [Bioproject PRJNA645365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA645365) and Metagenomes: [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 * Genbank Data - Roseofilum MAGs (SSID and non-SSID) also in [Bioproject PRJNA647383](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647383)
 
-# Comparative Genomics of Coral Epibionts
-* [Sweet et al meta-analysis of cultured coral-associated bacteria with 74 genomes](https://journals.asm.org/doi/10.1128/mSystems.01249-20#B90)
-* [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
-* [SRA Data, Bioproject PRJNA269585 - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
-* [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
-* [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
 
 # Cyanobacterial Genomes
 * [SRA Data, Bioproject PRJNA394723](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
+
+# Nursery Acropora
+* [Paper in PeerJ](https://peerj.com/articles/9635/)
+* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
+* [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
+
 
 # Dark Spot
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2016.00893/full)
