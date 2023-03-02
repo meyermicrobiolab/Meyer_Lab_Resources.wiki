@@ -114,6 +114,9 @@ FastTree -nt -gtr core_gene_alignment.aln > core_gene_tree.newick
 ```
 visualize the output of [roary with phandango](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Roary-and-Phandango)
 
+* Pangenomes: calculate Average Nucleotide Identity (ANI) [pairwise](http://enve-omics.ce.gatech.edu/ani/) or [in batches](http://enve-omics.ce.gatech.edu/g-matrix/)
+* Pangenomes: [calculate digital DNA-DNA Hybridization (dDDH)](https://ggdc.dsmz.de/ggdc.php#)
+
 * **Find antibiotics & secondary metabolites:** antiSMASH analysis - [web-based](https://antismash.secondarymetabolites.org/) or on hipergator
 * **Find carbohydrate active enzymes (CAZyme annotation)** - [dbCA metaserver](https://bcb.unl.edu/dbCAN2/)
 * Find Virulence Factors for genera related to human pathogens (Rickettsia, Vibrio, Clostridia): [VFDB (Virulence Factor Database)](http://www.mgc.ac.cn/VFs/main.htm) 
