@@ -61,6 +61,8 @@
 * SRA Data
 ## Tank experiments (2022 collections)
 
+# Aiptasia
+* SRA Data
 
 # Black Band Disease
 * [SRA Data, BioProject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
