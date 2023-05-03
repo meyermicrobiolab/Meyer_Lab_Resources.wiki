@@ -76,6 +76,14 @@ module load spades
 spades.py --isolate -1 MM17-34_trimmed_paired_R1.fastq.gz -2 MM17-34_trimmed_paired_R2.fastq.gz -o MM17_34_assembly/
 ```
 
+The default for this spades assembly is to keep all contigs, no matter how small. However, typically we do not have a use for contigs > 1,000 bp. You can use anvio to remove the small contigs. An example of this script is below. Anvio can be run on hipergator or locally.
+
+```
+module load anvio/7.1
+anvi-script-reformat-fasta Pseudoalteromonas_BZA4_wshort.fa -o Pseudoalteromonas_BZA4.fa -l 1000 
+```
+
+
 
 # Step 3 Assess Genome Quality
 The two primary ways I like to assess genome quality are with 1) quast and 2) MiGA. At the end of your assembly script, you will run quast, which will produce a pdf summary of the assembly statistics. This will let you know how well the assembly performed. A good assembly will result in a small number of very long contigs (contiguous sequences). A poor assembly will result in a large number of small contigs. Quast will allow you to assess this, providing total assembled length, length of longest contig, number of contigs, etc. To assess how well you have captured the genome content (based on single-copy genes) and to show taxonomic identity based on genome content, you will use [MiGA Online](http://microbial-genomes.org/). For MiGA, create a free account and upload your fasta file of the assembly under the "NCBI Prok" box. Wait awhile for it to run and check on your results later.
