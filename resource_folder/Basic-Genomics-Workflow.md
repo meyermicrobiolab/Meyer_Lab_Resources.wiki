@@ -76,7 +76,7 @@ module load spades
 spades.py --isolate -1 MM17-34_trimmed_paired_R1.fastq.gz -2 MM17-34_trimmed_paired_R2.fastq.gz -o MM17_34_assembly/
 ```
 
-The default for this spades assembly is to keep all contigs, no matter how small. However, typically we do not have a use for contigs > 1,000 bp. You can use anvio to remove the small contigs. An example of this script is below. Anvio can be run on hipergator or locally.
+The default for this spades assembly is to keep all contigs, no matter how small. However, typically we do not have a use for contigs < 1,000 bp. I believe NCBI will make you remove them before they can be uploaded. You can use anvio to remove the small contigs. An example of this script is below. Anvio can be run on hipergator or locally.
 
 ```
 module load anvio/7.1
