@@ -117,3 +117,27 @@ The following script will give a summary of the storage being used by the group,
 module load dibig_tools
 qu juliemeyer
 ```
+
+# What are your "wall hours"?
+We can see how much time we spend running jobs on hipergator. You need to specify the time frame by changing the Start and End times in the code below.
+
+
+```
+sreport -t Hours cluster AccountUtilizationByUser Start=2023-03-01T00:00:00 End=2023-03-31T23:59:59 Accounts=juliemeyer
+```
+
+Here is an example of the output for March 2023 (using the line of code above): 
+```
+--------------------------------------------------------------------------------
+Cluster/Account/User Utilization 2023-03-01T00:00:00 - 2023-03-31T23:59:59 (2674800 secs)
+Usage reported in CPU Hours
+--------------------------------------------------------------------------------
+  Cluster         Account     Login     Proper Name     Used   Energy
+--------- --------------- --------- --------------- -------- --------
+hipergat+      juliemeyer                              24120        0
+hipergat+      juliemeyer   acauvin     Alli Cauvin      923        0
+hipergat+      juliemeyer e.quinta+ Elena Quintani+       68        0
+hipergat+      juliemeyer ewelinar+   Ewelina Rubin    23054        0
+hipergat+      juliemeyer juliemey+     Julie Meyer       75        0
+```
+
