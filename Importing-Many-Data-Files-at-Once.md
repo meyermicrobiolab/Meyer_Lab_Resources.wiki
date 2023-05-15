@@ -5,8 +5,9 @@ For some projects, you may have hundreds of samples with their own data files. I
 
 **Then, you want to make sure you have the tidyverse package installed and loaded in R Studio.**
 
-`install.packages("tidyverse")
-library(tidyverse)`
+`install.packages("tidyverse")`
+
+`library(tidyverse)`
 
 **Load the data files into R using the following code:**
 
