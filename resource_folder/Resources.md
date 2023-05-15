@@ -29,6 +29,7 @@
 * [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
 * **Help, I've got way too many amplicon sequences to run on my laptop** [run an R script on hipergator](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Run-an-R-script-on-Hipergator)
 * [Riffomonas on YouTube](https://www.youtube.com/c/RiffomonasProject)
+* [Importing Many Data Files Simultaneously](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Importing-Many-Data-Files-at-Once)
 
 ### Colors in R
 * [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
