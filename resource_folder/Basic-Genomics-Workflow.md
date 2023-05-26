@@ -88,7 +88,7 @@ anvi-script-reformat-fasta Pseudoalteromonas_BZA4_wshort.fa -o Pseudoalteromonas
 # Step 3 Assess Genome Quality
 The two primary ways I like to assess genome quality are with 1) quast and 2) MiGA. At the end of your assembly script, you will run quast, which will produce a pdf summary of the assembly statistics. This will let you know how well the assembly performed. A good assembly will result in a small number of very long contigs (contiguous sequences). A poor assembly will result in a large number of small contigs. Quast will allow you to assess this, providing total assembled length, length of longest contig, number of contigs, etc. To assess how well you have captured the genome content (based on single-copy genes) and to show taxonomic identity based on genome content, you will use [MiGA Online](http://microbial-genomes.org/). For MiGA, create a free account and upload your fasta file of the assembly under the "NCBI Prok" box. Wait awhile for it to run and check on your results later.
 
-I have previously added the quast function at the end of my assembly script, but for some reason I am currently getting an error. While I figure that out, it does run fine on the development node. Switch to the development node `module load ufrc` then `srundev`. Quast is very quick so you won't need more than the default 10 minutes. When you are on the development node type load the quast module and then enter the quast command, changing "MM17-34" to your strain name.
+After assembly, run quast to generate a report that gives you information about about the quality of your assembly.
 
 ```
 module load quast
