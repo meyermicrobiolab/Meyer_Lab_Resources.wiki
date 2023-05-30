@@ -6,10 +6,11 @@
 
 2. Your 16S reads will be in one of the folders in the shared folder. Find your reads. 
 
-3. Your forward and reverse reads for each sample will be organized into a folder dedicated to that sample. In order to work with the reads, they must be taken out of their folders. Take the reads and move them into the larger folder. Alli found the code to do this on the command line or in your script before running cutadapt. Add another `/*` for each level of directory that needs to be moved (this depends on your starting point).
+3. Your forward and reverse reads for each sample will be organized into a folder dedicated to that sample. In order to work with the reads, they must be taken out of their folders. Take the reads and move them into the larger folder. Alli found the code to do this on the command line or in your script before running cutadapt. Add another `/*` for each level of directory that needs to be moved (this depends on your starting point). The example below assumes you are starting at a directory that contains a directory of sequencing results (for example, you are in /blue/juliemeyer/share and you see listed a directory like NS3211....). 
 
 ```
-mv **/*.fastq.gz /path/to/single/target/directory/
+mkdir /blue/juliemeyer/share/newdirectory
+mv **/*/*.fastq.gz /blue/juliemeyer/share/newdirectory
 ```
 
 
