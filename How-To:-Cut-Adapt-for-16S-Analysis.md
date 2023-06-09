@@ -14,11 +14,12 @@ Sequencing data is delivered from ICBR to the lab hipergator account. It will be
 cd /blue/juliemeyer/share
 ```
 
-You should see the directory that contains your sequencing results named something like "NS3211". The names from the sequencing center will be longer, I am using NS3211 as an example. From the terminal, use the following script to create a new directory where you will put all of the sequencing reads and then move them into it. The example below assumes you are starting at /blue/juliemeyer/share and you see listed the directory "NS3211" that contains your sequencing reads. Replace "newdirectory" with a name that makes sense for you.
+You should see the directory that contains your sequencing results named something like "NS3211". The names from the sequencing center will be longer, I am using NS3211 as an example. From the terminal, use the following script to create a new directory where you will put all of the sequencing reads and then move them into it. The example below assumes you are starting at /blue/juliemeyer/share and you see listed the directory "NS3211" that contains your sequencing reads. Replace "newdirectory" with a name that makes sense for you. Use the move command in linux (`mv`) to move all files ending in .fastq.gz (`*.fastq.gz`) to the new directory. In the example directory "NS3211" contains a bunch of subdirectories - we are telling hipergator to look in all subdirectories of NS3211 with `/*/`. The asterisk is a wildcard that means all or any matches. 
+
 
 ```
 mkdir /blue/juliemeyer/share/newdirectory
-mv **/NS3211/*.fastq.gz /blue/juliemeyer/share/newdirectory
+mv NS3211/*/*.fastq.gz /blue/juliemeyer/share/newdirectory
 ```
 
 4. Once reads are moved from their individual folders into one folder, transfer them to your own personal folder (don't forget the sequenced extraction blanks!). The script below will move the whole directory if the sequencing run has only your samples on it. This will be your working directory.
