@@ -10,14 +10,14 @@ Every year:
 
 International Meetings:
 
-* **[International Coral Reef Society](https://www.icrs2020.de/)** (meetings every 4 yrs); July 2022, Bremen, Germany
+* **[International Coral Reef Society](https://www.icrs2020.de/)** (meetings every 4 yrs); Summer 2026, New Zealand
 * **[International Symbiosis Society & Holobiont Mtg.](http://iss-symbiosis.org/)** (meetings every 3 yrs)
-* **[International Society for Microbial Ecology](https://www.isme-microbes.org/symposia)** (meetings every 2 yrs); Summer 2022, Cape Town, South Africa
+* **[International Society for Microbial Ecology](https://www.isme-microbes.org/symposia)** (meetings every 2 yrs); Summer 2024, Cape Town, South Africa; Summer 2026, New Zealand
 
 National Meetings:
 
-* **[Conference on Beneficial Microbes](https://uwmadison.eventsair.com/2020-beneficial-microbes-conference/)**; July 2022, Madison, WI
+* **[Conference on Beneficial Microbes](https://uwmadison.eventsair.com/2020-beneficial-microbes-conference/)**
 
 Others:
 
-* **[Reef Futures Conference](https://www.icriforum.org/events/reef-futures-2021/)** (Coral restoration focus); Dec 17-21,2021, Key Largo, FL
+* **[Reef Futures Conference](https://www.icriforum.org/events/reef-futures-2021/)** (Coral restoration focus)
