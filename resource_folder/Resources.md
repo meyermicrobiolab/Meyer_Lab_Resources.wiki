@@ -44,6 +44,9 @@
 
 ### Graphics
 * [IAN symbol library](https://ian.umces.edu/symbols/#_Overview)
+* [free icons - bioicons](https://bioicons.com/)
+* [free icons - healthicons](https://healthicons.org/)
+* [free icons - reactome](https://reactome.org/icon-lib)
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
 * [From Data to Viz - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
