@@ -43,7 +43,7 @@
 
 
 ### Graphics
-* [IAN symbol library](https://ian.umces.edu/symbols/#_Overview)
+* [IAN symbol library - free academic resource, ecology, landscapes, organisms](https://ian.umces.edu/symbols/#_Overview)
 * [free icons - bioicons](https://bioicons.com/)
 * [free icons - healthicons](https://healthicons.org/)
 * [free icons - reactome](https://reactome.org/icon-lib)
