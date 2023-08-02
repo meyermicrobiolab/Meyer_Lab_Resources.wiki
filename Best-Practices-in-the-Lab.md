@@ -45,12 +45,12 @@
 ## Amplicons
 * Do not use a capital "R" in sample names submitted for amplicon sequencing. Lowercase "r" is fine. The uppercase R interferes with the loop in the cutadapt script.
 * Keep sequencing data files compressed (.fastq.gz) to maximize storage space.
-* All raw sequencing reads will be delivered to the PI through hipergator and immediately backed up on an external hard drive.
+* All raw sequencing reads will be delivered to the PI through hipergator and immediately backed up on dropbox and an external hard drive.
 * Raw data is delivered as separate folders for each sample name, containing forward and reverse reads. For your project it is your responsibility to move all reads to one directory. When this has been completed, let me know and I will back up the single directory as well --- these files will be submitted to NCBI before manuscripts are submitted for peer review.
 
 ## Genomes, Metagenomes, and Metatranscriptomes
 * Keep sequencing data files compressed (.fastq.gz) to maximize storage space.
-* All raw sequencing reads will be delivered to the PI through hipergator and immediately backed up on an external hard drive.
+* All raw sequencing reads will be delivered to the PI through hipergator and immediately backed up on dropbox and an external hard drive.
 * Raw data files will be submitted to NCBI before manuscripts are submitted for peer review.
 * See workflows for QC files that you should keep in perpetuity.
 
