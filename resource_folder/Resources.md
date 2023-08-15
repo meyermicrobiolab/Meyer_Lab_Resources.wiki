@@ -20,6 +20,7 @@
 ### R Resouces (see also 16S resources below)
 
 * [swirl](https://swirlstats.com/students.html) (learn R)
+* [R-Studio Bootcamp](https://uflorida-my.sharepoint.com/:w:/g/personal/juliemeyer_ufl_edu/EcXdLOeo3PFMpUdw6z2reLkBYpM7cWqYmb6K5djfToqPJA?e=bvRRR2) (short and sweet R-studio bootcamp worksheet for running R-studio)
 * [Cookbook for R](http://www.cookbook-r.com/) (book - graphics with ggplot2)
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/) (book - making the best figures)
 * [R for Data Science](https://r4ds.had.co.nz/) (book - using the "tidyverse")
