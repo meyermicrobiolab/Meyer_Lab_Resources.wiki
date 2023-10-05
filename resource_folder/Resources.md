@@ -106,6 +106,7 @@
 * [BioBakery - Huttenhower lab](https://bitbucket.org/biobakery/biobakery/wiki/Home)
 * [Roary and Phandango](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Roary-and-Phandango)
 * [clinker - gene cluster visualization tool](https://github.com/gamcil/clinker)
+* [Genome Taxonomy Database](https://gtdb.ecogenomic.org/)
 
 
 ### Personal and Professional Development
