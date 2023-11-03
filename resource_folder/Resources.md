@@ -43,6 +43,7 @@
 * [What to consider when visualizing data for colorblind readers](https://blog.datawrapper.de/colorblindness-part2/)
 * [Coloring for Colorblindness - put in your own palette to see how others can see them](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40-%23107a86-%236581b2)
 * [Mapping continuous variables to phylogenetic trees](http://blog.phytools.org/2023/03/mapping-value-of-continuous-trait-at.html)
+* [R pkg with more colorblind-friendly palettes - up to 9 colors](https://github.com/JLSteenwyk/ggpubfigs)
 
 
 ### Graphics
