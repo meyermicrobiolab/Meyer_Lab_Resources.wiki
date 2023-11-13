@@ -81,9 +81,6 @@ An example of SLURM script header for using our regular investment with maximum 
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
 #SBATCH --mem-per-cpu=30gb
-#SBATCH --time=31-00:00:00
-
-pwd; hostname; date
 
 ```
 
@@ -99,17 +96,14 @@ An example of SLURM script header for using the "burst" quality of service with 
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=2
 #SBATCH --mem-per-cpu=50gb
-#SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
-
-pwd; hostname; date
 
 ```
 
 
 # HPG storage limits
-We have a storage limit on HiPerGator of **4 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.
+We have a storage limit on HiPerGator of **8 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.
 
 ## How much storage is being used by our group?
 The following script will give a summary of the storage being used by the group, our total storage allotment, and the percentage of storage being used.
