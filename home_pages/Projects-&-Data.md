@@ -17,7 +17,7 @@
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
 ## Antimicrobial Resistance
-* SRA Data for RNAseq and Amplicons [Bioproject PRJNA931253 reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA931253?reviewer=a1c2k5ksguag7hr57fjes0rkg5)
+* SRA Data for RNAseq and Amplicons [Bioproject PRJNA931253](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA931253)
 
 ## Metatranscriptomics of SCTLD impacted colonies FL Keys 2022
 * SRA Data [Bioproject PRJNA950916](https://submit.ncbi.nlm.nih.gov/subs/sra/SUB12991834/overview)
