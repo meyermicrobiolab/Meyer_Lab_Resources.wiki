@@ -22,7 +22,10 @@ pair_2 = 14-73_S9_L001_R2_001.fastq.gz, 14-73_S9_L002_R2_001.fastq.gz
 ```
 
 
-## Sample script with minoche filtering, followed by trimmomatic.
+## Sample script with minoche filtering, followed by trimmomatic. 
+
+Note: using only trimmomatic may also work well - assess how many reads you lose during the quality filtering to determine if you need a finer tool or coarser tool.
+
 The memory per cpu in this example is the maximum values for our research subscription. If you need more memory, you have the option to submit a script with "burst" (basically a low-priority, but high memory scheduler). See UFRC page here: https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM for more details. Also note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on trimmomatic processed reads at the end. Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
 ```
@@ -56,6 +59,17 @@ fastqc *trimmed_paired_R*.fastq.gz
 
 ```
 
+## Estimate your sequencing effort 
+
+Use the program nonpareil with quality-filtered reads (and after mapping to host/algal symbiont genomes, if applicable).
+```
+gunzip *.fastq.gz
+module load nonpareil/3.3.4
+nonpareil -s McAH_nonclad_1.fastq -T kmer -f fastq -b McAH
+gzip *.fastq
+```
+
+
 # Step 2 Assembly
 My current favorite assembler is megahit, but I have also used IDBA-UD and metaSPAdes. Here is an example script for megahit. A decent sized metagenome sequencing reads (ex. ~3GB each for R1 and R2 quality-filtered and cutadapt processed fastq files or ~40 million reads) will probably take a few days to assemble. Follow the assembly with "quast" to get an idea of how well the assembly worked. You are looking for fewer, longer contigs rather than tons of little contigs (< 5Kbp). A good metagenome assembly will have the longest contig in the hundreds of thousands of basepairs. 
 
@@ -88,6 +102,7 @@ quast.py -o quast_16-8_Megahit 16-8_megahit_out/final.contigs.fa
 * final quality-filtered reads used for assembly
 * fastqc of original raw sequencing reads
 * fastqc of final quality-filtered reads used for assembly
+* nonpareil estimates of sequencing coverage
 * quast report (pdf)
 * fasta of assembled genome (rename it with strain name, for example, "MM17-34_contigs.fasta" instead of "contigs.fasta")
 
