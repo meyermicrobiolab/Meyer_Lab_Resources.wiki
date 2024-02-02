@@ -114,6 +114,7 @@
 
 * [**Writing tips**](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Writing-tips) 
 * [How to Write a Response to Reviewers](https://telliamedrevisited.wordpress.com/2020/07/15/how-to-write-a-response-to-reviewers-in-ten-easy-steps/)
+* [Recipe for a Proposal](https://franciskadevries.wordpress.com/2022/01/16/)
 * [Outreach Ideas](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Outreach-Ideas)
 * [Professional Development tools](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Professional-Development-tools)  
 * [Work-life balance / self-care](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Work-life-balance---self-care)
