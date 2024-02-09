@@ -8,7 +8,7 @@ See [HiPerGator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resou
 1. [Quality Control](#step-1-is-always-quality-control)
 
 # Step 1 is always Quality Control
-We use **fastqc** and **Trimmomatic** to make sure there are no Illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors). To begin, first run **fastqc** to quality control and get the number of reads in your dataset _before_ trimming adapters. Note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on trimmomatic processed reads at the end. Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
+We use **fastqc** and **Trimmomatic** to quality filter and remove Illumina adaptor sequences on the raw reads (ICBR does NOT remove adaptors), respectively. To begin, first run **fastqc** to quality control and get the number of reads in your dataset _before_ trimming adapters. Note that I collect qc data on the raw reads at the beginning, on minoche filtered reads in the middle (minoche filtering will give a stats reports automatically), and on trimmomatic processed reads at the end. Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 ```
 #!/bin/bash
 #SBATCH --job-name=fastqc%j
