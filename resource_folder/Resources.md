@@ -91,7 +91,7 @@
 
 * [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
-* Basic Metatranscriptomics Workflow
+* [Basic Metatranscriptomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metatranscriptomics-Workflow)
 * [Series of youtube tutorials for using IMG resources](https://www.youtube.com/playlist?list=PLkxZMDuKlaKuk4zSG-aXssQnrBednVXYQ)
 * [IMG Comparative Genomics/Metagenomics Workshop 2023 Resources](https://uflorida-my.sharepoint.com/:f:/g/personal/juliemeyer_ufl_edu/Eufwwj7jXJhAvJmGgBGAedMBcsqe_ETtECqzQb1u4WWfNw?e=cPSdyy)
 * [Kostas lab tools - MiGA, ANI, non-pareil](http://enve-omics.ce.gatech.edu/)
