@@ -72,4 +72,4 @@ where both reads survived the processing, and 2 for corresponding 'unpaired' out
 read survived, but the partner read did not). Name the input forward file using the `-basein` flag where the reverse file can be
 determined automatically. The second file is determined by looking for common patterns of file naming, and changing the appropriate character to reference the reverse file. You must explicitly name all output files.
 
-After this, you should move your trimmed files into a different folder/directory. This is simply done by using the `mv` (move) command.
+After this, you should move your trimmed files into a different folder/directory. This is simply done by using the `mv` (move) command. You will then run fastqc and generate a multiqc html file for your _paired, trimmed_ sequences. 
