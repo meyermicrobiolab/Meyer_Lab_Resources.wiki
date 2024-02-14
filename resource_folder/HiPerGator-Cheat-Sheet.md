@@ -100,6 +100,11 @@ An example of SLURM script header for using the "burst" quality of service with 
 #SBATCH --qos=juliemeyer-b
 
 ```
+When running a SLURM script on a Windows computer, you must run a Dos to Unix command to make sure that the computer can read your script. When you save your code on a Windows computer, it adds a few extra components that make it unreadable to HiPerGator. Before you submit your 'sbatch', first run: 
+```
+dos2unix script.txt
+```
+
 
 
 # HPG storage limits
