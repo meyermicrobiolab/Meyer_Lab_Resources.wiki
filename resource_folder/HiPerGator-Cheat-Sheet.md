@@ -64,6 +64,11 @@ Shows the job IDs for an **individual** user as denoted by the -u flag, replace 
      scancel [jobid]
 Where the [jobid] is the job you want to cancel
 
+When running a SLURM script on a Windows computer, you must run a Dos to Unix command to make sure that the computer can read your script. When you save your code on a Windows computer, it adds a few extra components that make it unreadable to HiPerGator. Before you submit your `sbatch`, first run: 
+```
+dos2unix script.txt
+```
+
 ### UFRC investment limits
 Our research computing investment has limits on the amount of memory we can use. If one member is using the full memory ~60gb allotted for our investment on a running script, no new jobs for our lab group will start until the first job is finished. Thus, communication and collaboration among the lab members is important. The maximum wall time (on one script) for our group investment is 31 days. 
 
@@ -100,12 +105,6 @@ An example of SLURM script header for using the "burst" quality of service with 
 #SBATCH --qos=juliemeyer-b
 
 ```
-When running a SLURM script on a Windows computer, you must run a Dos to Unix command to make sure that the computer can read your script. When you save your code on a Windows computer, it adds a few extra components that make it unreadable to HiPerGator. Before you submit your 'sbatch', first run: 
-```
-dos2unix script.txt
-```
-
-
 
 # HPG storage limits
 We have a storage limit on HiPerGator of **8 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.
