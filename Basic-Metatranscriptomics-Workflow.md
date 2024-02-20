@@ -40,6 +40,8 @@ multiqc .
 ```
 This will give you a multiqc report in the same directory you were working in. **Save this file.** Note that I collect qc data on the raw reads at the beginning here, and on Trimmomatic processed reads at the end. Best practice is to keep all of this qc data, as you should be reporting, at a minimum, how many reads went into your assemblies.
 
+Note: if you want to leave the development node and return to the login mode to submit a bash script to SLURM, simply type "exit" and hit return on the command line.
+
 After this, run **Trimmomatic** on your fastq.gz files:
 ```#!/bin/bash
 #SBATCH --job-name=trim_ssid
