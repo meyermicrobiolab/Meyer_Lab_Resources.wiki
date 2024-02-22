@@ -10,10 +10,15 @@ Corncob is a great tool for differential abundance. Some of the positive aspects
 * built for microbiome-based research (16S, whole genome sequencing (WGS))
 * works on a phyloseq object with raw counts making it relatively easy to use
 * works with BOTH continuous or categorical variables
-* can test both abundance and variance, so you could also ask "is the variance in taxon x changing across a given covariate?"
+* can test both abundance and variance, so you could also ask "is the variance in taxon x changing across a given covariate?"     
+
 Some negative to neutral aspects of Corncob:    
 * Tends to output fewer results than other tools (i.e. DESeq2)
-* Results generally better at capturing more abundant taxa 
+* Results generally better at capturing more abundant taxa     
+
+Some additional tutorials/help from the developers of Corncob:
+* [Corncob vignette tutorial](https://statdivlab.github.io/corncob/articles/corncob-intro.html)
+* [Citation](https://projecteuclid.org/journals/annals-of-applied-statistics/volume-14/issue-1/Modeling-microbial-abundances-and-dysbiosis-with-beta-binomial-regression/10.1214/19-AOAS1283.full)
 
 ### Corncob - continuous variable
 The following is code for using Corncob with a **continuous** variable. In this case, I was asking the question: *What taxa were differentially abundant in response to ammonium enrichment?*     
@@ -83,3 +88,6 @@ mcav.da <- differentialTest(formula = ~ healthstate + reef_site,
                              data = ps_mcav,
                              fdr_cutoff = 0.05)
 ```
+## DESeq2
+
+## ALDEx2
