@@ -84,6 +84,7 @@
 * [Time Series Analysis](https://github.com/arcoenen/analyzing_microbiome_timeseries)
 * [Corncob tutorial](https://rdrr.io/github/bryandmartin/corncob/f/vignettes/corncob-intro.Rmd)
 * [Microbiome R pkg](https://microbiome.github.io/tutorials/)
+* [Differential Abundance Tools & Code](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Differential-Abundance-%E2%80%90-Options-and-Code)
 
 
 
