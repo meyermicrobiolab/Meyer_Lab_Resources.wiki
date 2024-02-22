@@ -4,6 +4,11 @@ Differential abundance tests are common analyses we employ to identify microbial
 
 Our lab members have used the following tools: Corncob, DESeq2, and ALDEx2. We have also tried ANCOM-BC (or ANCOM-II?), but struggled to get the tool to work. Under each tool, we will provide example code and pros/cons of the tool.   
 
+**Contents**
+* [Corncob](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Differential-Abundance-%E2%80%90-Options-and-Code#corncob)
+* DESeq2
+* ALDEx2
+
 ## Corncob
 
 Corncob is a great tool for differential abundance. Some of the positive aspects of Corncob:      
