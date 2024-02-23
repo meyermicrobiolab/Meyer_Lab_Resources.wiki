@@ -106,7 +106,8 @@ Some of the cons of DESeq2:
 
 Citation: [https://genomebiology.biomedcentral.com/counter/pdf/10.1186/gb-2010-11-10-r106.pdf](https://genomebiology.biomedcentral.com/counter/pdf/10.1186/gb-2010-11-10-r106.pdf)
 
-`##############################################
+```
+##############################################
 ## DESeq2 analysis
 ##############################################
 # check to see that you are using the full dataset (ps), not the low abundance ASV filtered dataset (ps5)
@@ -120,6 +121,7 @@ head(sample_data(ps)$Region, 10)
 # DESEQ2 analysis on Dcyl Samples
 dds = phyloseq_to_deseq2(ps, ~ Region)
 dds
+
 #filter rows with very few counts
 dds <- dds[ rowSums(counts(dds)) > 5, ]
 cts <- counts(dds)
@@ -132,10 +134,12 @@ sigtab = res[which(res$padj < alpha), ]
 sigtab = cbind(as(sigtab, "data.frame"), as(tax_table(ps)[rownames(sigtab), ], "matrix"))
 head(sigtab)
 dim(sigtab)
+
 #save table of results
 sig = as(sigtab, "matrix")
 write.table(sig,"DESeq2_results.txt",sep="\t",col.names=NA)
 sig_dif<- read.table("DESeq2_results.txt", header = TRUE)
-colnames(sig_dif)[1]<- "ASV"`
+colnames(sig_dif)[1]<- "ASV"
 
+```
 ## ALDEx2
