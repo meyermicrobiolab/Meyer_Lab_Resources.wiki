@@ -95,4 +95,47 @@ mcav.da <- differentialTest(formula = ~ healthstate + reef_site,
 ```
 ## DESeq2
 
+DESeq2 is a widely used tool in microbiome analyses to determine differentially abundant taxa. This method is based on the negative binomial distribution of the data. Some positives aspects of the tool: 
+* It works on phyloseq objects with raw counts for easy application
+* Lots of docomentation, support, and tutorials available
+* Tends to output more results than other tools
+
+Some of the cons of DESeq2:
+* It was originally developed to test differences in gene expression in RNA-Seq data
+* Can only be used to compare abundance between two categorical variables
+
+Citation: [https://genomebiology.biomedcentral.com/counter/pdf/10.1186/gb-2010-11-10-r106.pdf](https://genomebiology.biomedcentral.com/counter/pdf/10.1186/gb-2010-11-10-r106.pdf)
+
+`##############################################
+## DESeq2 analysis
+##############################################
+# check to see that you are using the full dataset (ps), not the low abundance ASV filtered dataset (ps5)
+ps
+
+# Define the order of the conditions for testing
+# In this order, the positive fold change values are increased in Belize
+sample_data(ps)$Region<-factor(sample_data(ps)$Region,levels=c("Curaçao","Belize"))
+head(sample_data(ps)$Region, 10)
+
+# DESEQ2 analysis on Dcyl Samples
+dds = phyloseq_to_deseq2(ps, ~ Region)
+dds
+#filter rows with very few counts
+dds <- dds[ rowSums(counts(dds)) > 5, ]
+cts <- counts(dds)
+geoMeans <- apply(cts, 1, function(row) if (all(row == 0)) 0 else exp(mean(log(row[row != 0]))))
+dds <- estimateSizeFactors(dds, geoMeans=geoMeans)
+dds <- DESeq(dds,test="Wald", fitType="parametric")
+res = results(dds, cooksCutoff = FALSE)
+alpha = 0.01
+sigtab = res[which(res$padj < alpha), ]
+sigtab = cbind(as(sigtab, "data.frame"), as(tax_table(ps)[rownames(sigtab), ], "matrix"))
+head(sigtab)
+dim(sigtab)
+#save table of results
+sig = as(sigtab, "matrix")
+write.table(sig,"DESeq2_results.txt",sep="\t",col.names=NA)
+sig_dif<- read.table("DESeq2_results.txt", header = TRUE)
+colnames(sig_dif)[1]<- "ASV"`
+
 ## ALDEx2
