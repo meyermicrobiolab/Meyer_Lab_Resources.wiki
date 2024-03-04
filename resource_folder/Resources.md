@@ -64,7 +64,7 @@
 
 ### 16S Amplicon Library Analysis
 * [How To: Cut-Adapt for 16S Analysis](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-To:-Cut-Adapt-for-16S-Analysis)
-* [Start here with Amplicons](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-to-get-started-with-Amplicon-Analysis-in-R)
+* [Installing ALDEx, CoDaSeq, dada2, phyloseq with devtools and BiocManager](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Installing-ALDEx,-CoDaSeq,-dada2,-phyloseq-with-devtools-and-BiocManager)
 * [Sorting Samples by Metadata (get rid of default alphabetical-order)](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata-(get-rid-of-default-alphabetical-order))
 * [Subset samples in a phyloseq object by metadata](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Subsetting-Samples-from-a-Phyloseq-Object)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
