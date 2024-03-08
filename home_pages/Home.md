@@ -10,9 +10,9 @@ In addition to the resources listed here, also look into the repositories to see
 
 All of the other wiki pages are open for development. Also feel free to add new topics or useful tools as you find them. The goal of this wiki is to share our successful coding tricks.
 
-# [RESOURCES page](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
+# [RESOURCES](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Resources)
 
-# [PROJECTS and DATA page](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
+# [PROJECTS and DATA](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Projects-&-Data)
 
 
 
