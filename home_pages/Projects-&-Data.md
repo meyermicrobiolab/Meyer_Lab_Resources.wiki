@@ -48,7 +48,7 @@
 * [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
 
 # OFAV Resilience (RRC)
-* [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892/)
+* [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892)
 
 # Hypoxia and coral microbiome
 ## Pilot tent experiment (2019 collections)
