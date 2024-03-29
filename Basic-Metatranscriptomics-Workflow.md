@@ -1,4 +1,4 @@
-For each bash script, it must be saved as a **.bash** file and placed into the Hipergator directory you wish to perform the job in. From the terminal, you must run the following to start a job: 
+For each bash script, it must be saved as a **.bash** file [_NOTE from JLM: THIS IS NOT TRUE - it just needs to a text file. The file ending is flexible. I prefer .txt for ease in opening the script to edit. Other possible endings are .sh and .bash. I avoid those because if I download the script and click on it to open, the default on my mac asks me if I want to run the script, which I don't._] and placed into the Hipergator directory you wish to perform the job in. From the terminal, you must run the following to start a job: 
 ```
  sbatch [path to script]
 ```
