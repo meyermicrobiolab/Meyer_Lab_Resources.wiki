@@ -6,7 +6,10 @@ Type "devtools" into the "Package" blank and click "Install." devtools will allo
 devtools allows packages to be pulled from the github:
 
 ```R
-devtools::install_github("ggloor/ALDEx_bioc")
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("ALDEx2")
 ```
 ```R
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
