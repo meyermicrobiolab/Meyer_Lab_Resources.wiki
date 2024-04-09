@@ -20,7 +20,7 @@ Once you’re in the directory with all of the sequencing files you want to uplo
 
 You should get a confirmation that you have remotely connected to the server. Each new line of code that you enter will start with this: lftp ftp-private.ncbi.nlm.nih.gov:~>. Next, you will enter the username that NCBI assigns to you during the submission process.
 
-`user ncbi_username `
+`user [ncbi username]`
 
 You will then be prompted to provide the password. Again, this is a unique password that NCBI provides you with in the submission portal. Note that it will not appear as you type it. Once you’ve entered the password, click enter. Again, you will get a confirmation that you’ve successfully logged into your individual submission portal. Each new line of code that you enter will start with: username @ftp-private.ncbi.nlm.nih.gov :~> 
 You then need to navigate to your submission directory. The Submission portal provides a unique account folder pathway for all of your individual submissions. You will type the following command:
