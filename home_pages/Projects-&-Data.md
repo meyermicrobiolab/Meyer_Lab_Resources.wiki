@@ -36,8 +36,7 @@
 * SRA data
 * [Project Code](https://github.com/meyermicrobiolab/McH1-7_Probiotics_Field_Trials)
 
-## Other Probiotic strains - TBD
-* SRA Data - sequencing reads (TBD)
+## DEP Probiotic strains
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
 
 # Probiotics & Comparative Genomics of Coral Epibionts
