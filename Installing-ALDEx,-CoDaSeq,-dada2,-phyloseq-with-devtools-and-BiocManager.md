@@ -12,6 +12,7 @@ if (!require("BiocManager", quietly = TRUE))
 BiocManager::install("ALDEx2")
 ```
 ```R
+library(devtools)
 devtools::install_github('ggloor/CoDaSeq/CoDaSeq')
 ```
 
