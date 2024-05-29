@@ -70,10 +70,30 @@ dos2unix script.txt
 ```
 
 ### UFRC investment limits
-Our research computing investment has limits on the amount of memory we can use. If one member is using the full memory ~60gb allotted for our investment on a running script, no new jobs for our lab group will start until the first job is finished. Thus, communication and collaboration among the lab members is important. The maximum wall time (on one script) for our group investment is 31 days. 
+Our research computing investment has limits on the amount of memory we can use. If one member is using the full memory ~800gb allotted for our investment on a running script, no new jobs for our lab group will start until the first job is finished. Thus, communication and collaboration among the lab members is important. The maximum wall time (on one script) for our group investment is 31 days. 
 
-If you need to run scripts and the full investment allocation is being used OR if you have memory intensive jobs like metagenome assembly with >50 million reads and binning MAGs on merged assemblies, you can use "burst", which allows you up to 100gb of memory, but a max wall time of 4 days. For more information, see [UFRC page on quality of service](https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM). ***I have found that I can submit multiple jobs using 100gb memory on the burst QOS and they will run simultaneously as long as there isn't high demand at the time. To date, I have only ever had to wait a few minutes for burst scripts to start.
+To check the qos limits our lab group pays for, use `showQos`. As of writing (May 2024), the output is:
+```
+Name                 Descr                          GrpTRES                                        GrpCPUs 
+-------------------- ------------------------------ --------------------------------------------- -------- 
+juliemeyer           juliemeyer qos                 cpu=100,gres/gpu=0,mem=800000M                     100 
+```
 
+If you need to run scripts and the full investment allocation is being used OR if you have memory intensive jobs like metagenome assembly with >50 million reads and binning MAGs on merged assemblies, you can use "burst", which allows you up to 7,000 gb (!!) of memory, but a max wall time of 4 days. For more information, see [UFRC page on quality of service](https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM). ***I have found that I can submit multiple jobs using 100gb memory on the burst QOS and they will run simultaneously as long as there isn't high demand at the time. To date, I have only ever had to wait a few minutes for burst scripts to start.    
+
+To check our subscription to burst, use `showQos juliemeyer-b`. Right now (May 2024) it is:
+```
+Name                 Descr                          GrpTRES                                        GrpCPUs 
+-------------------- ------------------------------ --------------------------------------------- -------- 
+juliemeyer-b         juliemeyer burst qos           cpu=900,gres/gpu=0,mem=7200000M                    900 
+```
+
+It is important to communicate with your peers about usage, and a quick way to check who is using what from our lab group is with the code:
+```
+slurmInfo -pu -g juliemeyer
+```
+
+With that information, you can help allocate resources for your given job.   
 An example of SLURM script header for using our regular investment with maximum memory and wall time is below. You can customize the job-name to fit the task that you are performing (here it is "map_". The "%j" will insert the unique jobid so each of your output files (the log and error files) with have the jobid. Replace the user email with your email. You can choose getting emails when scripts begin, end, and/or fail. Take out notifications that you aren't interested in.
 
 ```
@@ -105,15 +125,42 @@ An example of SLURM script header for using the "burst" quality of service with 
 #SBATCH --qos=juliemeyer-b
 
 ```
+Sometimes, like for **co-assemblies**, they may require an enormous amount of memory, so to make them go more quickly, you can request the `bigmem` partition on hipergator. You do this by adding:
+```
+#SBATCH --partition=bigmem
+```
+An example of resources for a large metagenome co-assembly Cynthia did with MegaHit is below. Note, this used 112 days of CPU wall hours in only a day and a half! It can be a huge time saver to request large amounts of memory/cpus on the burst. 
+```
+#!/bin/bash
+#SBATCH --job-name=megahit_%j                # add the name of a job. %j will add the job ID
+#SBATCH --output=megahit_%j.log              # add the log output
+#SBATCH --error=megahit_%j.err               # add a file name for anything printed to standard error
+#SBATCH --mail-type=BEGIN,END,FAIL           # when you get an email
+#SBATCH --mail-user=[username]@ufl.edu       # add your personal email
+#SBATCH --mem-per-cpu=10gb                   # How much RAM you want for each CPU
+#SBATCH --cpus-per-task=100                  # How many CPUs, often referred to as "threads" you request
+#SBATCH --partition=bigmem                   # For 1000 gb of ram, you have to request bigmem
+#SBATCH --time=4-00:00:00                    # The burst has a limit of 4 days
+#SBATCH --account=juliemeyer                 # Lab account
+#SBATCH --qos=juliemeyer-b                   # Request the "burst" with juliemeyer-b
+
+export OMP_NUM_THREADS=100                   # You need this if you request multiple cpus (threads)
+```
+Above, this script requests a total of 1000 gb (1 TB) of computer memory (10 gb per cpu, 100 cpus). That is way over what is typically requested, so the automatic computer partitions will not work. Hence, why you must request bigmem.     
 
 # HPG storage limits
-We have a storage limit on HiPerGator of **8 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.
+We have a storage limit on HiPerGator of **8 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.     
+
 
 ## How much storage is being used by our group?
 The following script will give a summary of the storage being used by the group, our total storage allotment, and the percentage of storage being used.
 ```
 module load dibig_tools
 qu juliemeyer
+```
+For a quick look at your and the group's usage, use:
+```
+blue_quota
 ```
 
 # What are your "wall hours"?
