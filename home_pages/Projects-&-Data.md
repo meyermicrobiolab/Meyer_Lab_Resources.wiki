@@ -15,7 +15,7 @@
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
 
-## Time Series - disease transmission 2023-2024 Bioproject PRJNA1120034
+## Time Series - disease transmission 2023-2024 [Bioproject PRJNA1120034](https://www.ncbi.nlm.nih.gov/bioproject/1120034)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/1120034)
 
 ## Antimicrobial Resistance
