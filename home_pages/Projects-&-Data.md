@@ -5,7 +5,6 @@
 * [SRA Data and metagenome assembled genomes (MAGs)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA875070)
 * [Project code](https://github.com/meyermicrobiolab/SCTLD_metagenomes)
 
-
 ## _In situ_ Microbiome survey, Florida, [Bioproject PRJNA521988](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2019.02244/abstract)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA521988)
@@ -15,6 +14,9 @@
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2020.569354/full)
 * [SRA Data](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=625269) - _Vibrio coralliilyticus_ sequencing reads
 * [Genome Assembly](https://www.ncbi.nlm.nih.gov/assembly?LinkName=bioproject_assembly_all&from_uid=625269) - _Vibrio coralliilyticus_ isolates assembled genomes
+
+## Time Series - disease transmission 2023-2024 Bioproject PRJNA1120034
+* [SRA Data](https://www.ncbi.nlm.nih.gov/bioproject/1120034)
 
 ## Antimicrobial Resistance
 * SRA Data for RNAseq and Amplicons [Bioproject PRJNA931253](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA931253)
