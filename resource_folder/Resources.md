@@ -90,6 +90,7 @@
 
 ### Genomics/MetaGenomics/MetaTranscriptomics
 
+* [How to multiQC - summarize fastQC files](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/How-to:-multiQC-%E2%80%90-summarize-fastQC-files)
 * [Basic Genomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Genomics-Workflow)
 * [Basic Metagenomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metagenomics-Workflow)
 * [Basic Metatranscriptomics Workflow](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Basic-Metatranscriptomics-Workflow)
