@@ -44,8 +44,8 @@ The field trials spanned multiple years of DEP funding.
 * FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control [PRJNA1123927](https://www.ncbi.nlm.nih.gov/sra/PRJNA1123927)
 
 Anticipated papers:
-1. BS2 field trials, MCAV/McH1-7, probiotics vs control
-2. CNAT/Cnat2-18.1 field trials, with genome description
+1. BS2 field trial, MCAV/McH1-7, probiotics vs control
+2. MK48-5 field trial, CNAT/Cnat2-18.1, probiotics vs control, with genome description
 3. MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control, through bleaching event - story may be bleaching rather than treatments
 
 ## DEP Probiotic strains
