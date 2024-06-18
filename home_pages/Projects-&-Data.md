@@ -33,10 +33,15 @@
 * Potential pathogenic strain _Leisingera_ McT4-56 Genome: [Bioproject PRJNA769041](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769041)
 * Potential pathogenic strain _Alteromonas_ McT4-15 Genome: [Bioproject PRJNA769042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769042)
 
-### Fields Trials
-* spaceholder for paper on field site trials: BS1, BS2, BS3, and Keys 
-* SRA data
-* [Project Code](https://github.com/meyermicrobiolab/McH1-7_Probiotics_Field_Trials)
+### Probiotic Field Trials
+The field trials spanned multiple years of DEP funding.
+* FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023
+* FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023
+* FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023
+* FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control)
+* FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control [PRJNA1123712](https://www.ncbi.nlm.nih.gov/sra/PRJNA1123712)
+* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control [PRJNA1123927](https://www.ncbi.nlm.nih.gov/sra/PRJNA1123927)
+
 
 ## DEP Probiotic strains
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
