@@ -24,6 +24,11 @@
 ## Metatranscriptomics of SCTLD impacted colonies FL Keys 2022
 * SRA Data [Bioproject PRJNA950916](https://submit.ncbi.nlm.nih.gov/subs/sra/SUB12991834/overview)
 
+## Time Series - SCTLD disease progression (Ushijima lead)
+* SRA Data [Bioproject PRNA1120034](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1120034)
+
+# Probiotics
+
 ## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin
 
 ### Tank trials (original description of McH1-7 as probiotic treatment for SCTLD)
@@ -51,12 +56,13 @@ Anticipated papers:
 ## DEP Probiotic strains
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
 
-# Probiotics & Comparative Genomics of Coral Epibionts
+## Other Probiotic strains (Meyer Lab) & Comparative Genomics of Coral Epibionts
 * [Sweet et al meta-analysis of cultured coral-associated bacteria with 74 genomes](https://journals.asm.org/doi/10.1128/mSystems.01249-20#B90)
 * [Paper in SIGS - Genome of Halomonas R1t3](https://environmentalmicrobiome.biomedcentral.com/)
 * [SRA Data, Bioproject PRJNA269585 - Halomonas R1t3 genome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
 * [SRA Data, Bioproject PRJNA343499 - other isolate genomes](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA343499)
 * [SRA Data, Bioproject PRJNA388052 - Mcav metagenome](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA388052)
+
 
 # OFAV Resilience (RRC)
 * [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892/)
