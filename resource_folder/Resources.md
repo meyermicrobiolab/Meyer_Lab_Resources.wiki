@@ -67,7 +67,6 @@
 * [Installing ALDEx, CoDaSeq, dada2, phyloseq with devtools and BiocManager](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Installing-ALDEx,-CoDaSeq,-dada2,-phyloseq-with-devtools-and-BiocManager)
 * [Sorting Samples by Metadata (get rid of default alphabetical-order)](https://github.com/meyermicrobiolab/R-Resources/wiki/Sorting-Samples-by-Metadata-(get-rid-of-default-alphabetical-order))
 * [Subset samples in a phyloseq object by metadata](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Subsetting-Samples-from-a-Phyloseq-Object)
-* [REORDER a variable in ggplot2 - in other words, changing the order of samples on x-axis](https://r-graph-gallery.com/267-reorder-a-variable-in-ggplot2.html#:~:text=The%20first%20use%20arrange(),the%20levels%20one%20by%20one.)
 * [Get abundant Taxa](https://github.com/meyermicrobiolab/R-Resources/wiki/Getting-the-most-Abundant-Taxa)
 * [Indicator Species analysis with indicspecies R pkg](https://jkzorz.github.io/2019/07/02/Indicator-species-analysis.html)
 * [DADA2 Tutorial](https://benjjneb.github.io/dada2/tutorial.html)
