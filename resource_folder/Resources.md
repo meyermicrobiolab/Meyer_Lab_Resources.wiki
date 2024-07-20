@@ -28,6 +28,7 @@
 * [patchwork](https://github.com/thomasp85/patchwork) (also for multi-panel ggplot2 figures)
 * [RStudio Cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 * [Julie's R tricks](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-R-tricks)
+* [REORDER a variable on for ggplot2 - in other words, changing the order of samples on x-axis](https://r-graph-gallery.com/267-reorder-a-variable-in-ggplot2.html#:~:text=The%20first%20use%20arrange(),the%20levels%20one%20by%20one.)
 * **Help, I've got way too many amplicon sequences to run on my laptop** [run an R script on hipergator](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Run-an-R-script-on-Hipergator)
 * [Riffomonas on YouTube](https://www.youtube.com/c/RiffomonasProject)
 * [Importing Many Data Files Simultaneously](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Importing-Many-Data-Files-at-Once)
