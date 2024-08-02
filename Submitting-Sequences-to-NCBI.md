@@ -13,7 +13,7 @@ Once you’re in the directory with all of the sequencing files you want to uplo
 `lftp ftp-private.ncbi.nlm.nih.gov`
 
 
-You should get a confirmation that you have remotely connected to the server. Each new line of code that you enter will start with this: lftp ftp-private.ncbi.nlm.nih.gov:~>. Next, you will enter the username that NCBI assigns to you during the submission process.
+You should get a confirmation that you have remotely connected to the server. Each new line of code that you enter will start with this: lftp ftp-private.ncbi.nlm.nih.gov:~>. Next, you will enter the username that NCBI assigns to you during the submission process - you find this by expanding the "FTP Instructions" section in the SRA submission portal.
 
 `user [ncbi username]`
 
