@@ -39,7 +39,7 @@
 ### Probiotic Field Trials
 The field trials spanned multiple years of DEP funding.
 * FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT)
-* FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS)
+* FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/1143377)
 * FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR)
 * FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)
 * FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ)
