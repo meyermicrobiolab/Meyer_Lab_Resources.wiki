@@ -39,12 +39,12 @@
 ### Probiotic Field Trials
 The field trials spanned multiple years of DEP funding.
 * FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT)
-* FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/?term=(PRJNA1123927))
+* FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1143377)
 * FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR)
 * FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)
 * FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ)
-* FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control [PRJNA1123712](https://www.ncbi.nlm.nih.gov/sra/PRJNA1123712) [Project Code](https://github.com/meyermicrobiolab/DEP_FY24_MK48) (tech = KJ)
-* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control [PRJNA1123927](https://www.ncbi.nlm.nih.gov/sra/PRJNA1123927) (tech = KJ)
+* FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) [PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) [Project Code](https://github.com/meyermicrobiolab/DEP_FY24_MK48) 
+* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control (tech = KJ) [PRJNA1123927](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123927) 
 
 Anticipated papers:
 1. BS2 field trial, MCAV/McH1-7, probiotics vs control
