@@ -24,7 +24,7 @@ Your prompt will now look something like:
 You are now connected to a "login" node. From the login node, you can change directories, look at lists of files, and submit jobs to the SLURM scheduler. You are not allowed to do computational work on the login nodes -- for that you will need to switch to a development node.
 
 ### Switching to the development node
-The development node is for trying out new code line by line. I also switch to it if I have jobs in SLURM and I just need to do something relatively simple, like fastqc, quast, or gzipping. You must be logged into a login node first. Then:
+The development node is for trying out new code line by line. **This is NOT for the submission of bash scripts.** I also switch to it if I have jobs in SLURM and I just need to do something relatively simple, like fastqc, quast, or gzipping. You must be logged into a login node first. Then:
 
 ```
 module load ufrc
