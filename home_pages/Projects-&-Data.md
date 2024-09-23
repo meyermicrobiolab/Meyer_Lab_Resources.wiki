@@ -76,8 +76,8 @@ Anticipated papers:
 ## Tent & transplant experiments (2022 collections)
 * SRA Data
 ## Tank experiments (2022 collections)
-* [SRA Data, BioProject PRJNA1041355- SSID only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1041355?reviewer=mc26oio46t78otosq4m0e2eltp)
-* [SRA Data, BioProject PRJNA1098207 - ATEN only, reviewer link] (https://dataview.ncbi.nlm.nih.gov/object/PRJNA1098207?reviewer=umk9s9fjbf1l55hot58ubbpmq9)
+* [SRA Data, BioProject PRJNA1041355 - SSID only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1041355?reviewer=mc26oio46t78otosq4m0e2eltp)
+* [SRA Data, BioProject PRJNA1098207 - ATEN only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1098207?reviewer=umk9s9fjbf1l55hot58ubbpmq9)
 
 
 # Aiptasia
