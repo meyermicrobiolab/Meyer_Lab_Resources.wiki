@@ -3,13 +3,14 @@
 * [HiPer Gator Cheat Sheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/HiPerGator-Cheat-Sheet)
 * [GitHub Cheat Sheet/Resources](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/GitHub-Cheat-Sheet)
 * [Trainings and Quick Start Videos for help with HiPer Gator](https://help.rc.ufl.edu/doc/Training)
+* **[Submitting Sequences to NCBI through FTP](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Submitting-Sequences-to-NCBI)**
 * [Julie's command line cheatsheet](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Julie's-command-line-cheatsheet)
 * [Using command line to change the name of your files in HiPerGator.](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Using-command-line-to-change-the-name-of-your-files-in-HiPerGator.)
 * [Bioinformatics Workbook - covers many areas](https://bioinformaticsworkbook.org/)
 * [Happy Belly Bioinformatics (resource for beginners)](https://astrobiomike.github.io/)
 * [Five things I wish I knew when I started bioinformatics](https://astrobiomike.github.io/about/#five-things-i-wish-i-knew-when-i-started-getting-into-bioinformatics) 
 * [How to Learn Coding as a Biologist](https://medium.com/dev-genius/how-to-learn-coding-as-a-biologist-95032b67c971)
-* [Submitting Sequences to NCBI](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Submitting-Sequences-to-NCBI)
+
 
 ### Statistics
 
