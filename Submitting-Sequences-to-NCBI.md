@@ -1,5 +1,7 @@
 ## Transferring files from HiperGator to GenBank
-You are going to want to do this on the Mac lab computer or from your laptop at home so you don’t lose the internet connection. First, you want to login to HiperGator. You can do this by entering in the following code into the terminal:
+First, make sure you have a stable internet connection, wifi in the lab is not recommended for large datasets. You can use the Mac lab computer that has a physical ethernet connection to the internet.
+
+Login to HiperGator. You can do this by entering in the following code into the terminal:
 
 `ssh gatorlink@hpg.rc.ufl.edu`
 
