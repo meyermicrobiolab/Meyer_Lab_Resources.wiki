@@ -49,6 +49,7 @@
 
 ### Graphics
 * [IAN symbol library - free academic resource for icons related to ecology, landscapes, organisms](https://ian.umces.edu/symbols/#_Overview)
+* [free icons - NIH bioart](https://bioart.niaid.nih.gov/)
 * [free icons - bioicons](https://bioicons.com/)
 * [free icons - healthicons](https://healthicons.org/)
 * [free icons - reactome](https://reactome.org/icon-lib)
