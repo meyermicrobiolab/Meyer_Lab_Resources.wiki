@@ -69,6 +69,8 @@ Anticipated papers:
 
 # OFAV Resilience (RRC)
 * [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892/)
+* [Zenodo repository: Florida Keys samples](https://zenodo.org/records/11493776)
+* [Zenodo repository: ECA (Broward Co.) samples](https://zenodo.org/records/11493752)
 
 
 # Hypoxia and coral microbiome
