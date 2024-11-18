@@ -78,11 +78,18 @@ Anticipated papers:
 * [Project code](https://github.com/meyermicrobiolab/Panama_Hypoxia)
 ## Field Survey (2021 collections)
 * [SRA Data, BioProject PRJNA939210](https://www.ncbi.nlm.nih.gov/bioproject/939210)
-## Tent & transplant experiments (2022 collections)
+* [project code](https://github.com/meyermicrobiolab/Panama_Field_Survey)
+## Tent experiment (2022 collections)
 * SRA Data
-## Tank experiments (2022 collections)
-* [SRA Data, BioProject PRJNA1041355 - SSID only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1041355?reviewer=mc26oio46t78otosq4m0e2eltp)
-* [SRA Data, BioProject PRJNA1098207 - ATEN only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1098207?reviewer=umk9s9fjbf1l55hot58ubbpmq9)
+## Transplant experiment (2022 collections)
+* SRA Data
+## Tank experiment with RNAseq (2022 collections)
+* [RNAseq raw reads, BioProject PRJNA1041355 - SSID only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1041355?reviewer=mc26oio46t78otosq4m0e2eltp)
+* [RNAseq raw reads, BioProject PRJNA1098207 - ATEN only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1098207?reviewer=umk9s9fjbf1l55hot58ubbpmq9)
+* Zenodo repository with RNAseq assemblies and annotated transcript count files
+* 16S amplicons from tank experiments
+## Tank experiments, 6 coral species ("HTACS")
+* SRA data
 
 
 # Aiptasia
