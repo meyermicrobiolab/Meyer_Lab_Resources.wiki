@@ -30,6 +30,9 @@
 ## Healthy Coral Microbiomes (pre-SCTLD)
 * SRA data [Bioproject PRJNA1164037](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164037/)
 
+## _Dendrogyra_ Microbiomes (pre-SCTLD)
+* SRA data Bioproject PRJNA1189597 - not released
+
 # Probiotics
 
 ## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin
