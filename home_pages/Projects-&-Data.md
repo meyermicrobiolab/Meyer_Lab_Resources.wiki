@@ -85,8 +85,8 @@ Anticipated papers:
 * [SRA Data, BioProject PRJNA939210](https://www.ncbi.nlm.nih.gov/bioproject/939210)
 * [project code](https://github.com/meyermicrobiolab/Panama_Field_Survey)
 ## Tent experiment (2022 collections)
-* SRA Data - EQ
-* project code - EQ
+* [SRA Data, Bioproject PRJNA1197146](https://www.ncbi.nlm.nih.gov/bioproject/1197146)
+* [project code](https://github.com/meyermicrobiolab/Panama_Hypoxia_TentExperiment)
 ## Transplant experiment (2022 collections)
 * SRA Data - EQ
 * project code - EQ
