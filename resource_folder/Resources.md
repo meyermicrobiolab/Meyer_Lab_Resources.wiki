@@ -36,7 +36,7 @@
 
 
 ### Colors in R
-* [JM's go-to starting point: cookbook for R, jump down to "colorblind-friendly palette"](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/)
+* [JM's go-to starting point: cookbook for R/a colorblind-friendly palette](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/#a-colorblind-friendly-palette)
 * [R pkg with more colorblind-friendly palettes - up to 9 colors](https://github.com/JLSteenwyk/ggpubfigs)
 * [colorBlindness Guide](https://cran.r-project.org/web/packages/colorBlindness/vignettes/colorBlindness.html)
 * [What to consider when visualizing data for colorblind readers](https://blog.datawrapper.de/colorblindness-part2/)
