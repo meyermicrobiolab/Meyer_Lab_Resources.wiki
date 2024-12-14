@@ -36,15 +36,16 @@
 
 
 ### Colors in R
-* [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips)
-* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
-* [R Color Palettes: Paletteer](https://emilhvitfeldt.github.io/paletteer/)
-* [R Color Palettes: Woods Hole](https://github.com/shu251/PaletteWoodsHole)
+* [JM's go-to starting point: cookbook for R, jump down to "colorblind-friendly palette"](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/)
+* [R pkg with more colorblind-friendly palettes - up to 9 colors](https://github.com/JLSteenwyk/ggpubfigs)
 * [colorBlindness Guide](https://cran.r-project.org/web/packages/colorBlindness/vignettes/colorBlindness.html)
 * [What to consider when visualizing data for colorblind readers](https://blog.datawrapper.de/colorblindness-part2/)
 * [Coloring for Colorblindness - put in your own palette to see how others can see them](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40-%23107a86-%236581b2)
+* [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
+* [R Color Palettes: Paletteer](https://emilhvitfeldt.github.io/paletteer/)
+* [R Color Palettes: Woods Hole](https://github.com/shu251/PaletteWoodsHole)
 * [Mapping continuous variables to phylogenetic trees](http://blog.phytools.org/2023/03/mapping-value-of-continuous-trait-at.html)
-* [R pkg with more colorblind-friendly palettes - up to 9 colors](https://github.com/JLSteenwyk/ggpubfigs)
+* [R Color Palettes and Point Shapes](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/R-Color-Palettes-and-Point-Shapes) (JM's tips---older, but it shows how to create a custom palette that you can use with a colorblind-friendly palette)
 
 
 ### Graphics
