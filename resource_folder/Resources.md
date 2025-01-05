@@ -49,6 +49,9 @@
 
 
 ### Graphics
+* [**From Data to Viz** - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
+* **[The R Graph Gallery](https://r-graph-gallery.com/)**
+* **[Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)**
 * [IAN symbol library - free academic resource for icons related to ecology, landscapes, organisms](https://ian.umces.edu/symbols/#_Overview)
 * [free icons - NIH bioart](https://bioart.niaid.nih.gov/)
 * [free icons - bioicons](https://bioicons.com/)
@@ -56,8 +59,6 @@
 * [free icons - reactome](https://reactome.org/icon-lib)
 * [Making a Gantt Chart](https://meyermicrobiolab.github.io/Meyer_Lab_Resources/)
 * [Making a Bubbleplot](https://github.com/meyermicrobiolab/Meyer_Lab_Resources/wiki/Making-a-heatmap-presence-absence-table)
-* [From Data to Viz - gallery of visualizations and the code to make them, with suggestions for the type of data you have](https://www.data-to-viz.com/)
-* [Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)
 * [ggenes - plot gene clusters with customized gene lengths, colors](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
 
 ### Molecular Lab
