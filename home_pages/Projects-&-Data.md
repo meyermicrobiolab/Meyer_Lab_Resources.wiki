@@ -28,7 +28,7 @@
 * SRA Data spaceholder
 
 ## _Orbicella faveolata_ Fast Lesion Progression (Orbicella acute tissue loss)
-* SRA Data spaceholder
+* SRA Data [Bioproject PRJNA1120359](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1120359)
 
 ## Healthy Coral Microbiomes (pre-SCTLD)
 * SRA data [Bioproject PRJNA1164037](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164037/)
