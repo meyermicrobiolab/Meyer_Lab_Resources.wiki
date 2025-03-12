@@ -95,8 +95,8 @@ Anticipated papers:
 * project code - EQ
 ## Tank experiment with RNAseq (2022 collections)
 * [RNAseq raw reads, BioProject PRJNA1041355 - SSID only](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1041355)
-* [RNAseq raw reads, BioProject PRJNA1098207 - ATEN only, reviewer link](https://dataview.ncbi.nlm.nih.gov/object/PRJNA1098207?reviewer=umk9s9fjbf1l55hot58ubbpmq9)
-* Zenodo repository with RNAseq assemblies and annotated transcript count files
+* [RNAseq raw reads, BioProject PRJNA1098207 - ATEN only](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1098207)
+* [Zenodo repository with RNAseq assemblies and annotated transcript count files - SSID only](https://zenodo.org/records/14422266)
 * 16S amplicons from tank experiments -JM
 * project code for 16S - JM
 * project code for RNAseq - wiki style?
