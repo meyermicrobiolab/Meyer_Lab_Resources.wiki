@@ -38,10 +38,10 @@
 
 # Microbial Sharing
 ## Urchins
-* SRA data spaceholder
+* SRA data spaceholder - MS
 
 ## Crabs
-* SRA data spaceholder
+* SRA data spaceholder - MS
 
 # Probiotics
 
@@ -91,6 +91,8 @@ Anticipated papers:
 * [Paper published in ASM AEM](https://doi.org/10.1128/aem.00577-23)
 * [SRA Data, BioProject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 * [Project code](https://github.com/meyermicrobiolab/Panama_Hypoxia)
+## Project in BCO-DMO
+* [BCO-DMO](https://www.bco-dmo.org/project/838054)
 ## Field Survey (2021 collections)
 * [SRA Data, BioProject PRJNA939210](https://www.ncbi.nlm.nih.gov/bioproject/939210)
 * [project code](https://github.com/meyermicrobiolab/Panama_Field_Survey)
@@ -113,10 +115,10 @@ Anticipated papers:
 
 
 # Panama Gorgonians
-* SRA Data spaceholder
+* SRA Data spaceholder - EQ
 
 # Aiptasia
-* SRA Data spaceholder
+* SRA Data spaceholder - DD
 
 # Black Band Disease
 * [SRA Data, BioProject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
