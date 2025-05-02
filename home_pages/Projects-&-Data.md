@@ -112,8 +112,11 @@ Anticipated papers:
 * project code - JM
 
 
+# Panama Gorgonians
+* SRA Data spaceholder
+
 # Aiptasia
-* SRA Data
+* SRA Data spaceholder
 
 # Black Band Disease
 * [SRA Data, BioProject PRJNA269585 - Microbiome Shifts/Comparative Metagenomics/looekeyolide papers](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269585)
