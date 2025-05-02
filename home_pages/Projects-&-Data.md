@@ -27,14 +27,14 @@
 ## Microbiome changes with antibiotics - with UNCW
 * SRA Data spaceholder
 
-## _Orbicella faveolata_ Fast Lesion Progression (Orbicella acute tissue loss)
+## _Orbicella faveolata_ Fast Lesion Progression (Orbicella acute tissue loss disease)
 * SRA Data [Bioproject PRJNA1120359](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1120359)
 
 ## Healthy Coral Microbiomes (pre-SCTLD)
 * SRA data [Bioproject PRJNA1164037](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164037/)
 
 ## _Dendrogyra_ Microbiomes (pre-SCTLD)
-* SRA data Bioproject PRJNA1189597 - not released
+* SRA data [Bioproject PRJNA1189597](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1189597/)
 
 # Probiotics
 
