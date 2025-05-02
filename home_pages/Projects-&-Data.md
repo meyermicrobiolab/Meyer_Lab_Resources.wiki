@@ -36,6 +36,16 @@
 ## _Dendrogyra_ Microbiomes (pre-SCTLD)
 * SRA data [Bioproject PRJNA1189597](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1189597/)
 
+# Nursery Corals
+##  FWC Land-based Coral Nursery: boulder corals
+* SRA data spaceholder
+
+## CCMI Ocean Nursery: _Acropora cervicornis_
+* [Paper in PeerJ](https://peerj.com/articles/9635/)
+* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
+* [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
+
+
 # Microbial Sharing
 ## Urchins
 * SRA data spaceholder - MS
@@ -133,11 +143,6 @@ Anticipated papers:
 
 # Cyanobacterial Genomes
 * [SRA Data, Bioproject PRJNA394723](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA394723)
-
-# Nursery Acropora
-* [Paper in PeerJ](https://peerj.com/articles/9635/)
-* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
-* [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
 
 # Dark Spot
 * [Paper in Frontiers in Microbiology](https://www.frontiersin.org/articles/10.3389/fmicb.2016.00893/full)
