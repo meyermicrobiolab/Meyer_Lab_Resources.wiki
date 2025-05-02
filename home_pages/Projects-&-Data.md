@@ -91,7 +91,7 @@ Anticipated papers:
 * [Paper published in ASM AEM](https://doi.org/10.1128/aem.00577-23)
 * [SRA Data, BioProject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 * [Project code](https://github.com/meyermicrobiolab/Panama_Hypoxia)
-## Project in BCO-DMO
+## NSF-funded Hypoxia Project in BCO-DMO
 * [BCO-DMO](https://www.bco-dmo.org/project/838054)
 ## Field Survey (2021 collections)
 * [SRA Data, BioProject PRJNA939210](https://www.ncbi.nlm.nih.gov/bioproject/939210)
