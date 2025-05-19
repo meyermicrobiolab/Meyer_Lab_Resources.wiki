@@ -38,7 +38,7 @@
 
 # Nursery Corals
 ##  FWC Land-based Coral Nursery: boulder corals
-* SRA data spaceholder
+* [SRA data Bioproject PRJNA1265147](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1265147)
 
 ## CCMI Ocean Nursery: _Acropora cervicornis_
 * [Paper in PeerJ](https://peerj.com/articles/9635/)
