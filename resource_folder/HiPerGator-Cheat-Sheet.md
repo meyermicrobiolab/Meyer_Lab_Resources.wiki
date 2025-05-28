@@ -23,24 +23,6 @@ Your prompt will now look something like:
 
 You are now connected to a "login" node. From the login node, you can change directories, look at lists of files, and submit jobs to the SLURM scheduler. You are not allowed to do computational work on the login nodes -- for that you will need to switch to a development node.
 
-### Switching to the development node
-The development node is for trying out new code line by line. **This is NOT for the submission of bash scripts.** I also switch to it if I have jobs in SLURM and I just need to do something relatively simple, like fastqc, quast, or gzipping. You must be logged into a login node first. Then:
-
-```
-module load ufrc
-srundev --time=1:00:00
-```
-
-You will get a message like this:
-```
-srun: job 37521830 queued and waiting for resources
-srun: job 37521830 has been allocated resources
-[juliemeyer@dev1 ~]$
-```
-You will now see "@dev" next to your name in the prompt. The default time for a development node is **10 minutes**. The example here shows 1 hour. You should set the time to something reasonable for your task. I have set it for as much as 10 hours and just stayed logged in all day to run misc tasks. Now that you are logged into the dev node, load the module you want and submit commands line by line (not a whole script). You can also do tasks like gzip, gunzip, mv, sed, grep, awk from the terminal in the dev node.
-
-If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
-
 ### Getting data onto HiPerGator. 
 1) Raw sequencing reads from ICBR: the sequencing center sends the lab's data to our directory on hipergator - I usually select /blue/juliemeyer/share. This directory will accessible to everyone in the lab. Be aware that other people may have data on the same run as you so don't delete anything from /ufrc/juliemeyer/share without checking with them first. I will backup all raw sequencing reads on an external hard drive. 
 
@@ -154,6 +136,14 @@ We have a storage limit on HiPerGator of **8 TB for the entire group**. It is ve
 
 ## How much storage is being used by our group?
 The following script will give a summary of the storage being used by the group, our total storage allotment, and the percentage of storage being used.
+
+To see our group's allocation of both computing cores and storage:
+```
+showAllocation
+```
+
+To see what storage we are using as a group:
+
 ```
 module load dibig_tools
 qu juliemeyer
@@ -186,3 +176,23 @@ hipergat+      juliemeyer ewelinar+   Ewelina Rubin    23054        0
 hipergat+      juliemeyer juliemey+     Julie Meyer       75        0
 ```
 
+
+
+
+### Switching to the development node
+The development node is for trying out new code line by line. **This is NOT for the submission of bash scripts.** I also switch to it if I have jobs in SLURM and I just need to do something relatively simple, like fastqc, quast, or gzipping. You must be logged into a login node first. Then:
+
+```
+module load ufrc
+srundev --time=1:00:00
+```
+
+You will get a message like this:
+```
+srun: job 37521830 queued and waiting for resources
+srun: job 37521830 has been allocated resources
+[juliemeyer@dev1 ~]$
+```
+You will now see "@dev" next to your name in the prompt. The default time for a development node is **10 minutes**. The example here shows 1 hour. You should set the time to something reasonable for your task. I have set it for as much as 10 hours and just stayed logged in all day to run misc tasks. Now that you are logged into the dev node, load the module you want and submit commands line by line (not a whole script). You can also do tasks like gzip, gunzip, mv, sed, grep, awk from the terminal in the dev node.
+
+If you are done with the dev node and want to go back to the login node, just type "exit" and hit enter and you should now see "@login" next to your user name in the prompt.
