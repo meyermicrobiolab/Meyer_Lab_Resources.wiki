@@ -20,7 +20,7 @@ You should get a confirmation that you have remotely connected to the server. Ea
 `user [ncbi username]`
 
 You will then be prompted to provide the password. Again, this is a unique password that NCBI provides you with in the submission portal. Note that it will not appear as you type it. Once you’ve entered the password, click enter. Again, you will get a confirmation that you’ve successfully logged into your individual submission portal. Each new line of code that you enter will start with: username @ftp-private.ncbi.nlm.nih.gov :~> 
-You then need to navigate to your submission directory. The Submission portal provides a unique account folder pathway for all of your individual submissions. You will type the following command:
+You then need to navigate to your submission directory. The Submission portal provides a unique account folder pathway for all of your individual submissions(again, you find this by expanding the "FTP Instructions" section in the SRA submission portal). You will type the command from the instruction portal to navigate to your submission account folder, which will look something like this (with email and identifier that will change each time):
 
 `cd uploads/gatorlink_ufl.edu_uniqueid`
 
