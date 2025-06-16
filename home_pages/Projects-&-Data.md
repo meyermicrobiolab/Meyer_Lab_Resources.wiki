@@ -120,7 +120,7 @@ Anticipated papers:
 * project code for 16S - JM
 * project code for RNAseq - wiki style?
 ## Tank experiments, 6 coral species ("HTACS")
-* SRA data - JM
+* [SRA data, Bioproject PRJNA1277205](https://www.ncbi.nlm.nih.gov/bioproject/1277205)
 * project code - JM
 
 
