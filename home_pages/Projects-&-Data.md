@@ -27,7 +27,7 @@
 ## Microbiome changes with antibiotics - with UNCW
 * SRA Data spaceholder
 
-## _Orbicella faveolata_ Fast Lesion Progression (Orbicella acute tissue loss disease)
+## _Orbicella faveolata_ acute tissue loss disease
 * SRA Data [Bioproject PRJNA1120359](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1120359)
 
 ## Healthy Coral Microbiomes (pre-SCTLD)
@@ -55,29 +55,32 @@
 
 # Probiotics
 
-## Probiotic _Pseudoalteromonas_ str. McH1-7, producer of korormicin
-
-### Tank trials (original description of McH1-7 as probiotic treatment for SCTLD)
+## Probiotic _Pseudoalteromonas_ str. McH1-7 Tank trials
 * [paper on McH1-7 genome and tank trials](https://www.nature.com/articles/s42003-023-04590-y)
 * Tank trials 16S sequencing reads: [Bioproject PRJNA801145](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA801145)
 * Probiotic strain _Pseudoalteromonas_ McH1-7 Genome: [Bioproject PRJNA639770](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA639770)
 * Potential pathogenic strain _Leisingera_ McT4-56 Genome: [Bioproject PRJNA769041](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769041)
 * Potential pathogenic strain _Alteromonas_ McT4-15 Genome: [Bioproject PRJNA769042](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA769042)
 
-### Probiotic Field Trials
+## Probiotic Field Trials
 The field trials spanned multiple years of DEP funding.
-* FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT)
-* FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1143377)
-* FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR)
-* FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)
-* FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ)
-* FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) [PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) [Project Code](https://github.com/meyermicrobiolab/DEP_FY24_MK48) 
-* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control (tech = KJ) [PRJNA1123927](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123927) 
+* FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT), no paper currently planned
 
-Anticipated papers:
-1. BS2 field trial, MCAV/McH1-7, probiotics vs control
-2. MK48-5 field trial, CNAT/Cnat2-18.1, probiotics vs control, with genome description
-3. MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control, through bleaching event - story may be bleaching rather than treatments
+### FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1143377)
+* [paper on Field trial at BS2 site (Broward County), MCAV/McH1-7, probiotics vs control](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1480966/full)
+* [project code](https://github.com/meyermicrobiolab/McH1-7_field_trials_BS2)
+
+* FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR), no paper currently planned
+
+### FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)
+* paper in prep: MK48-5 field trial, CNAT/Cnat2-18.1, probiotics vs control, with genome description
+
+* FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ), no paper currently planned
+
+### FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) [PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) [Project Code](https://github.com/meyermicrobiolab/DEP_FY24_MK48)
+* paper in prep: MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control, through 2023 bleaching event - story may be bleaching rather than treatments
+
+* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control (tech = KJ) [PRJNA1123927](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123927) 
 
 ## DEP Probiotic strains
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
