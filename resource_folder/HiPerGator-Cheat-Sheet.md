@@ -54,20 +54,20 @@ dos2unix script.txt
 ### UFRC investment limits
 Our research computing investment has limits on the amount of memory we can use. If one member is using the full memory ~800gb allotted for our investment on a running script, no new jobs for our lab group will start until the first job is finished. Thus, communication and collaboration among the lab members is important. The maximum wall time (on one script) for our group investment is 31 days. 
 
-To check the qos limits our lab group pays for, use `showQos`. As of writing (May 2024), the output is:
+To check the qos limits our lab group pays for, use `showQos`. As of writing (July 2025), the output is:
 ```
 Name                 Descr                          GrpTRES                                        GrpCPUs 
 -------------------- ------------------------------ --------------------------------------------- -------- 
-juliemeyer           juliemeyer qos                 cpu=100,gres/gpu=0,mem=800000M                     100 
+juliemeyer           juliemeyer qos                 cpu=25,gres/gpu=0,mem=200000M                     25 
 ```
 
 If you need to run scripts and the full investment allocation is being used OR if you have memory intensive jobs like metagenome assembly with >50 million reads and binning MAGs on merged assemblies, you can use "burst", which allows you up to 7,000 gb (!!) of memory, but a max wall time of 4 days. For more information, see [UFRC page on quality of service](https://help.rc.ufl.edu/doc/Account_and_QOS_limits_under_SLURM). ***I have found that I can submit multiple jobs using 100gb memory on the burst QOS and they will run simultaneously as long as there isn't high demand at the time. To date, I have only ever had to wait a few minutes for burst scripts to start.    
 
-To check our subscription to burst, use `showQos juliemeyer-b`. Right now (May 2024) it is:
+To check our subscription to burst, use `showQos juliemeyer-b`. Right now (July 2025) it is:
 ```
 Name                 Descr                          GrpTRES                                        GrpCPUs 
 -------------------- ------------------------------ --------------------------------------------- -------- 
-juliemeyer-b         juliemeyer burst qos           cpu=900,gres/gpu=0,mem=7200000M                    900 
+juliemeyer-b         juliemeyer burst qos           cpu=225,gres/gpu=0,mem=1800000M                   225 
 ```
 
 It is important to communicate with your peers about usage, and a quick way to check who is using what from our lab group is with the code:
@@ -131,7 +131,7 @@ export OMP_NUM_THREADS=100                   # You need this if you request mult
 Above, this script requests a total of 1000 gb (1 TB) of computer memory (10 gb per cpu, 100 cpus). That is way over what is typically requested, so the automatic computer partitions will not work. Hence, why you must request bigmem.     
 
 # HPG storage limits
-We have a storage limit on HiPerGator of **8 TB for the entire group**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.     
+We have a storage limit on HiPerGator of **6 TB for the entire group** until November 2025, after that the storage will be **2 TB**. It is very important not to use the hpg as long term storage! When we get raw sequencing data from ICBR, it will be backed up on the lab's external hard-drive and on dropbox. If you need to keep important intermediate files, please back them up on dropbox and an external hard drive when you no longer need immediate access to them. The best way to move large files is with globus. You can set up an external hard drive as a globus endpoint and transfer files directly from hpg to the external hard drive, without downloading to your computer. See UFRC wiki on [how to use globus](https://help.rc.ufl.edu/doc/Globus) (you get a free account with your gatorlink id). It is fine to keep files on hpg if you are still working on them, but use compression whenever possible. Many bioinformatics tools will use .fastq.gz files as both input and output, so don't gunzip if you don't need to do so.     
 
 
 ## How much storage is being used by our group?
