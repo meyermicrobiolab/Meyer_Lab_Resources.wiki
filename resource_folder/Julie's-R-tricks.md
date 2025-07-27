@@ -5,6 +5,12 @@
 ```R
 dis.treat2<-dis.treat[which(dis.treat$Coral=='Montastraea cavernosa'),]
 ```
+Conversely, if I want to remove all rows with "Montastrea cavernosa", simply use "!="
+
+```R
+dis.treat2<-dis.treat[which(dis.treat$Coral!='Montastraea cavernosa'),]
+```
+
 OR
 ```R
 dis.treat2<-dis.treat[grepl("Montastraea cavernosa",dis.treat$Coral),]
