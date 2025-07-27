@@ -5,18 +5,13 @@
 ```R
 dis.treat2<-dis.treat[which(dis.treat$Coral=='Montastraea cavernosa'),]
 ```
-Conversely, if I want to remove all rows with "Montastrea cavernosa", simply use "!="
-
-```R
-dis.treat2<-dis.treat[which(dis.treat$Coral!='Montastraea cavernosa'),]
-```
-
 OR
+
 ```R
 dis.treat2<-dis.treat[grepl("Montastraea cavernosa",dis.treat$Coral),]
 ```
 
-Subset more than one group at a time
+Keeping more than one group at a time
 ```R
 psHighLow<-subset_samples(ps5acer2, treatment %in% c("0.5","6"))
 ```
@@ -28,7 +23,11 @@ psHighLow<-subset_samples(ps5acer2, treatment %in% c("0.5","6"))
 dis.treat3<-dis.treat[!grepl("Orbicella faveolata",dis.treat$Coral),]
 ```
 
+OR 
 
+```R
+dis.treat2<-dis.treat[which(dis.treat$Coral!='Orbicella faveolata'),]
+```
 
 
 **How do I change names of samples within a matrix?**
