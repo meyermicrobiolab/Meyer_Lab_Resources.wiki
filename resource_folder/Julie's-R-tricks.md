@@ -19,15 +19,15 @@ psHighLow<-subset_samples(ps5acer2, treatment %in% c("0.5","6"))
 
 
 **I want to create a new dataframe (dis.treat3), getting rid of the rows with "Orbicella faveolata"**
-```R
-dis.treat3<-dis.treat[!grepl("Orbicella faveolata",dis.treat$Coral),]
-```
-
-OR 
 
 ```R
 dis.treat2<-dis.treat[which(dis.treat$Coral!='Orbicella faveolata'),]
 ```
+OR
+```R
+dis.treat3<-dis.treat[!grepl("Orbicella faveolata",dis.treat$Coral),]
+```
+
 
 
 **How do I change names of samples within a matrix?**
