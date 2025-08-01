@@ -22,7 +22,7 @@
 * SRA Data for RNAseq and Amplicons [Bioproject PRJNA931253](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA931253)
 
 ## Metatranscriptomics of SCTLD impacted colonies FL Keys 2022
-* SRA Data [Bioproject PRJNA950916](https://submit.ncbi.nlm.nih.gov/subs/sra/SUB12991834/overview)
+* SRA Data [Bioproject PRJNA950916](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950916/)
 
 ## Microbiome changes with antibiotics - with UNCW
 * SRA Data spaceholder
