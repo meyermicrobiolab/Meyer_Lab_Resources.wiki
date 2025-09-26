@@ -11,14 +11,14 @@ This is an example config file. Change the "project_name" to your sample name an
 
 ```
 [general]
-project_name = 14-73
-researcher_email = stephaniemiller1294@gmail.com
-input_directory = /blue/juliemeyer/stephlei/ToxicCyanos/
-output_directory = /blue/juliemeyer/stephlei/ToxicCyanos/
+project_name = MM17-34
+researcher_email = juliemeyer@ufl.edu
+input_directory = /blue/juliemeyer/juliemeyer/
+output_directory = /blue/juliemeyer/juliemeyer/
 
 [files]
-pair_1 = 14-73_S9_L001_R1_001.fastq.gz, 14-73_S9_L002_R1_001.fastq.gz
-pair_2 = 14-73_S9_L001_R2_001.fastq.gz, 14-73_S9_L002_R2_001.fastq.gz
+pair_1 = MM17-34_S10_L001_R1_001.fastq.gz
+pair_2 = MM17-34_S10_L001_R2_001.fastq.gz
 ```
 
 
@@ -34,7 +34,7 @@ The memory per cpu in this example is the maximum values for our research subscr
 #SBATCH --output=QC_%j.log
 #SBATCH --error=QC_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user juliemeyer@ufl.edu
+#SBATCH --mail-user=juliemeyer@ufl.edu
 #SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
@@ -43,17 +43,16 @@ The memory per cpu in this example is the maximum values for our research subscr
 module load fastqc
 fastqc *.fastq.gz
 
-### don't forget to first create config files for each library; put the config files in the same directory as your reads
+### create config files for each library
 
 module load illumina-utils/2.11
-iu-filter-quality-minoche --visualize-quality-curves config_14-73.txt
-iu-filter-quality-minoche --visualize-quality-curves config_16-8.txt
+iu-filter-quality-minoche config_iu_MM17-34.txt
+
 gzip *.fastq
 
 #remove illumina adaptors
 module load trimmomatic
-trimmomatic PE -phred33 -summary 14-73_trim_stats.txt 14-73-QUALITY_PASSED_R1.fastq.gz 14-73-QUALITY_PASSED_R2.fastq.gz 14-73_trimmed_paired_R1.fastq.gz 14-73_trimmed_unpaired_R1.fastq.gz 14-73_trimmed_paired_R2.fastq.gz 14-73_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
-trimmomatic PE -phred33 -summary 16-8_trim_stats.txt 16-8-QUALITY_PASSED_R1.fastq.gz 16-8-QUALITY_PASSED_R2.fastq.gz 16-8_trimmed_paired_R1.fastq.gz 16-8_trimmed_unpaired_R1.fastq.gz 16-8_trimmed_paired_R2.fastq.gz 16-8_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+trimmomatic PE -phred33 -summary trim_stats.txt MM17-34-QUALITY_PASSED_R1.fastq.gz MM17-34-QUALITY_PASSED_R2.fastq.gz MM17-34_trimmed_paired_R1.fastq.gz MM17-34_trimmed_unpaired_R1.fastq.gz MM17-34_trimmed_paired_R2.fastq.gz MM17-34_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 fastqc *trimmed_paired_R*.fastq.gz
 
