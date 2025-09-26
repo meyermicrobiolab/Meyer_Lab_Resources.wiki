@@ -11,14 +11,14 @@ This is an example config file. Change the "project_name" to your sample name an
 
 ```
 [general]
-project_name = MM17-34
+project_name = 14-73
 researcher_email = juliemeyer@ufl.edu
 input_directory = /blue/juliemeyer/juliemeyer/
 output_directory = /blue/juliemeyer/juliemeyer/
 
 [files]
-pair_1 = MM17-34_S10_L001_R1_001.fastq.gz
-pair_2 = MM17-34_S10_L001_R2_001.fastq.gz
+pair_1 = 14-73_S10_L001_R1_001.fastq.gz
+pair_2 = 14-73_S10_L001_R2_001.fastq.gz
 ```
 
 
@@ -46,13 +46,13 @@ fastqc *.fastq.gz
 ### create config files for each library
 
 module load illumina-utils/2.11
-iu-filter-quality-minoche config_iu_MM17-34.txt
+iu-filter-quality-minoche config_iu_14-73.txt
 
 gzip *.fastq
 
 #remove illumina adaptors
 module load trimmomatic
-trimmomatic PE -phred33 -summary trim_stats.txt MM17-34-QUALITY_PASSED_R1.fastq.gz MM17-34-QUALITY_PASSED_R2.fastq.gz MM17-34_trimmed_paired_R1.fastq.gz MM17-34_trimmed_unpaired_R1.fastq.gz MM17-34_trimmed_paired_R2.fastq.gz MM17-34_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+trimmomatic PE -phred33 -summary trim_stats.txt 14-73-QUALITY_PASSED_R1.fastq.gz 14-73-QUALITY_PASSED_R2.fastq.gz 14-73_trimmed_paired_R1.fastq.gz 14-73_trimmed_unpaired_R1.fastq.gz 14-73_trimmed_paired_R2.fastq.gz 14-73_trimmed_unpaired_R2.fastq.gz ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/TruSeq3-PE.fa:2:30:10 ILLUMINACLIP:${HPC_TRIMMOMATIC_ADAPTER}/NexteraPE-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
 
 fastqc *trimmed_paired_R*.fastq.gz
 
@@ -64,7 +64,7 @@ Use the program nonpareil with quality-filtered reads (and after mapping to host
 ```
 gunzip *.fastq.gz
 module load nonpareil/3.3.4
-nonpareil -s McAH_nonclad_1.fastq -T kmer -f fastq -b McAH
+nonpareil -s 14-73_nonclad_1.fastq -T kmer -f fastq -b 14-73
 gzip *.fastq
 ```
 
@@ -92,8 +92,6 @@ module load quast
 megahit -1 14-73_trimmed_paired_R1.fastq.gz -2 14-73_trimmed_paired_R2.fastq.gz -o 14-73_megahit_out/ --min-contig-len 1000
 quast.py -o quast_14-73_Megahit 14-73_megahit_out/final.contigs.fa
 
-megahit -1 16-8_trimmed_paired_R1.fastq.gz -2 16-8_trimmed_paired_R2.fastq.gz -o 16-8_megahit_out/ --min-contig-len 1000
-quast.py -o quast_16-8_Megahit 16-8_megahit_out/final.contigs.fa
 ```
 
 # Files to keep for publication and posterity:
@@ -103,23 +101,14 @@ quast.py -o quast_16-8_Megahit 16-8_megahit_out/final.contigs.fa
 * fastqc of final quality-filtered reads used for assembly
 * nonpareil estimates of sequencing coverage
 * quast report (pdf)
-* fasta of assembled genome (rename it with strain name, for example, "MM17-34_contigs.fasta" instead of "contigs.fasta")
+* fasta of assembled genome (rename it with metagenome name, for example, "14-73_contigs.fasta" instead of "contigs.fasta")
 
 
 # Step 3 Pull genomes out of assembled metagenomes
 There are many ways to analyze metagenomic data, but the most likely first thing you will want to do with the assemblies is pull out MAGs. This will complement analysis of assembled metagenomes. Hopefully you will get a few high quality MAGs for each metagenome, from the most dominant organisms in your sample.
 
 ### Sample script for using MetaBAT to bin MAGs from metagenomes.
-(FYI, I tried binsanity extensively and it takes a much longer time than metabat, with more confusing output). So, for now my favorite binner is MetaBAT. The first step will be to simplify the definition line of the fasta file containing the assembled metagenome **before the mapping** - the mapping may be used for several downstream analyses, including anvi'o, so **keep the sorted bam file**.
-
-If you are using **IMG annotated fastas** for mapping, you can simplify the definition lines with this simple sed command in place of the binsanity simplify-fasta command in the script below (THUS preserving the IMG contig numbers for future reference). Here, I am fixing the definition lines of the fasta nucleic acid (fna) file from the IMG download to a more informative name (to me) ending with .fa (which is needed for anvi'o). **Do this for each fasta file:**
-
-### SED one-liner to change definition lines of IMG annotated fastas
-```
-sed 's/>.*: />/g' 2574179787.fna > E_2574179787.fa
-```
-
-Then, you are mapping the reads to the assembled metagenome so that MetaBAT will have coverage data to help parse out MAGs. Additional information on MetaBAT here: https://bitbucket.org/berkeleylab/metabat/wiki/Best%20Binning%20Practices
+You are mapping the reads to the assembled metagenome so that MetaBAT will have coverage data to help parse out MAGs. Additional information on MetaBAT here: https://bitbucket.org/berkeleylab/metabat/wiki/Best%20Binning%20Practices
 
 ```
 #!/bin/bash
@@ -133,16 +122,12 @@ Then, you are mapping the reads to the assembled metagenome so that MetaBAT will
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
 
-# simplify the definition lines of the fasta file
-module load binsanity
-simplify-fasta -i /blue/juliemeyer/stephlei/ToxicCyanos/14-73_contigs.fa -o /blue/juliemeyer/stephlei/ToxicCyanos/14-73_simple.fasta
-
-# map sequencing reads to assembly with simplified definition line
+# map sequencing reads to assembly fasta
 module load bowtie2
 mkdir 14-73_map/
 
 cd 14-73_map/
-bowtie2-build -f ../14-73_simple.fasta map_14-73
+bowtie2-build -f ../14-73_contigs.fasta map_14-73
 bowtie2 -q --phred33 -x map_14-73 -1 ../14-73_trimmed_paired_R1.fastq.gz -2 ../14-73_trimmed_paired_R2.fastq.gz -S map_14-73.sam
 
 module load samtools
@@ -153,21 +138,21 @@ samtools index map_14-73_sort.bam
 cd ../
 
 module load metabat/2.13
-jgi_summarize_bam_contig_depths --outputDepth 14-73_depth.txt blue/juliemeyer/stephlei/ToxicCyanos/14-73_map/*sort.bam
+jgi_summarize_bam_contig_depths --outputDepth 14-73_depth.txt blue/juliemeyer/juliemeyer/14-73_map/*sort.bam
 
-metabat2 -i 14-73_contigs.fa -o metabat_14-73 -a 14-73_depth.txt -t 24
+metabat2 -i 14-73_contigs.fasta -o metabat_14-73 -a 14-73_depth.txt -t 24
 
 mkdir metabat_14-73_fastas
 mv metabat*fa metabat_14-73_fastas
 
 module load checkm
-checkm lineage_wf -t 8 -x fa /blue/juliemeyer/stephlei/ToxicCyanos/metabat_14-73_fastas/ /blue/juliemeyer/stephlei/ToxicCyanos/metabat_14-73_fastas/checkm/
+checkm lineage_wf -t 8 -x fa /blue/juliemeyer/juliemeyer/metabat_14-73_fastas/ /blue/juliemeyer/juliemeyer/metabat_14-73_fastas/checkm/
 ```
 
 *Keep the sorted bam file from the mapping. You will also have a directory of the fasta files for each MAG (bin). The checkm summary will tell you the broad taxonomy of each MAG, plus the completeness and contamination of the genome (a population genome). The map_bin_[jobid].log is the summary of the checkm process, I copy this file into something more meaningful. This works from the command line, but doesn't seem to work within the script.
 
 ```
-cp map_bin_*.log HH0818_checkm.txt
+cp map_bin_*.log 14-73_checkm.txt
 ```
 ## Now what do I do with my MAGs?
 A very useful resource for confirming the quality and taxonomy of the MAGs beyond what checkm tells you is the MiGA Online tool. Create a free account to save your results. [http://enve-omics.ce.gatech.edu:3000/](MiGA)
