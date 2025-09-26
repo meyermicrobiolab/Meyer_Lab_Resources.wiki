@@ -20,8 +20,8 @@ This is an example config file. Change the "project_name" to your sample name an
 [general]
 project_name = MM17-34
 researcher_email = juliemeyer@ufl.edu
-input_directory = /blue/juliemeyer/share/March2021_genome_assembly_party/
-output_directory = /blue/juliemeyer/share/March2021_genome_assembly_party/
+input_directory = /blue/juliemeyer/juliemeyer/
+output_directory = /blue/juliemeyer/juliemeyer/
 
 [files]
 pair_1 = MM17-34_S10_L001_R1_001.fastq.gz
@@ -49,6 +49,8 @@ fastqc *.fastq.gz
 
 module load illumina-utils/2.11
 iu-filter-quality-minoche config_iu_MM17-34.txt
+
+gzip *.fastq
 
 #remove illumina adaptors
 module load trimmomatic
