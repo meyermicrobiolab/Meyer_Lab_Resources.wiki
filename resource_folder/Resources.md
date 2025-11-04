@@ -53,6 +53,7 @@
 * **[The R Graph Gallery](https://r-graph-gallery.com/)**
 * **[Beyond Bar and Line Graphs ](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128)**
 * [IAN symbol library - free academic resource for icons related to ecology, landscapes, organisms](https://ian.umces.edu/symbols/#_Overview)
+* [free icons - silhouette images of most life forms](https://www.phylopic.org/)
 * [free icons - NIH bioart](https://bioart.niaid.nih.gov/)
 * [free icons - bioicons](https://bioicons.com/)
 * [free icons - healthicons](https://healthicons.org/)
