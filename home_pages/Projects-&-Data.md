@@ -105,25 +105,31 @@ The field trials spanned multiple years of DEP funding.
 * [SRA Data, BioProject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 * [Project code](https://github.com/meyermicrobiolab/Panama_Hypoxia)
 ## NSF-funded Hypoxia Project in BCO-DMO
-* [BCO-DMO](https://www.bco-dmo.org/project/838054)
+* [BCO-DMO project 838054](https://www.bco-dmo.org/project/838054)
 ## Field Survey (2021 collections)
 * [SRA Data, BioProject PRJNA939210](https://www.ncbi.nlm.nih.gov/bioproject/939210)
 * [project code](https://github.com/meyermicrobiolab/Panama_Field_Survey)
+* [BCO-DMO dataset 966488](https://www.bco-dmo.org/dataset/966488)
 ## Tent experiment (2022 collections)
 * [SRA Data, Bioproject PRJNA1197146](https://www.ncbi.nlm.nih.gov/bioproject/1197146)
 * [project code](https://github.com/meyermicrobiolab/Panama_Hypoxia_TentExperiment)
+* [BCO-DMO dataset 986518](https://www.bco-dmo.org/dataset/986518)
 ## Transplant experiment (2022 collections)
 * SRA Data - EQ
 * project code - EQ
+* BCO-DMO dataset - JM will link to SRA once generated
 ## Tank experiment with RNAseq (2022 collections)
 * [RNAseq raw reads, BioProject PRJNA1041355 - SSID only](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1041355)
 * [RNAseq raw reads, BioProject PRJNA1098207 - ATEN only](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1098207)
+* [BCO-DMO dataset 986522 with RNAseq raw reads of both coral species](https://www.bco-dmo.org/dataset/986522)
 * [Zenodo repository with RNAseq assemblies and annotated transcript count files - SSID only](https://zenodo.org/records/14422266)
-* 16S amplicons from tank experiments -JM
+* SRA data for 16S amplicons from tank experiments -JM
+* BCO-DMO dataset for 16S amplicons - JM
 * project code for 16S - JM
 * project code for RNAseq - wiki style?
 ## Tank experiments, 6 coral species ("HTACS")
 * [SRA data, Bioproject PRJNA1277205](https://www.ncbi.nlm.nih.gov/bioproject/1277205)
+* BCO-DMO dataset - JM
 * project code - JM
 
 
