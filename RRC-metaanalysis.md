@@ -40,8 +40,15 @@ There were 669,135 prokaryotic contigs in the ECA coassembly. (80%)
 Now do the same for the FLK coassembly.
 
 `EukRep -i FLK_OFAV_MG_coassembly_final.contigs.fa -o FLK_euk.fa --prokarya FLK_prok.fa`
+
 `grep -c "^>" FLK_euk.fa`
+
+There were 179,352 eukaryotic contigs in the FLK coassembly. (22%)
+
 `grep -c "^>" FLK_prok.fa`
+
+There were 641,290 prokaryotic contigs in the FLK coassembly. (78%)
+
 
 ## Step 2: Mapping the original "noneuk" reads to the eukaryotic contigs from EukRep and generating "noneuk2" reads from the reads that do not match to eukaryotic contigs.
 
@@ -49,7 +56,7 @@ This step will be conducted on hipergator. Starting files to upload to hipergato
 * ECA_euk.fa
 * FLK_euk.fa
 * directory of "noneuk" reads - sequencing reads that were previously mapped against the genomes of _Orbicella faveolata_ and algal symbiont genomes (_Breviolum_, _Cladicopium_, _Durisdinium_)
-
+* bash script below
 
 
 ```
@@ -59,12 +66,11 @@ This step will be conducted on hipergator. Starting files to upload to hipergato
 #SBATCH --error=bt2_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
-#SBATCH --nodes=1
-#SBATCH --ntasks=1
-#SBATCH --cpus-per-task=50
-#SBATCH --mem-per-cpu=4gb
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
 
-export OMP_NUM_THREADS=50
 
 # first make one eukaryotic fasta for the bowtie index
 cat ECA_euk.fa FLK_euk.fa > euk.fa
