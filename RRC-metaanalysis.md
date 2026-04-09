@@ -87,9 +87,9 @@ do
     CORAL=$(echo "$read1" | awk -F'/' '{split($7, a, "_"); print a[1]}')
     bowtie2 -q --phred33 -x ./output/bowtie2/indices/${CORAL}_build \
         -1 ${read1} \
-        -2 /path/to/the/hostclean_reads/data/${CORAL}_*_2.fastq.gz \
+        -2 /blue/juliemeyer/RRC_metaanalysis/noneuk1/${CORAL}_*_2.fastq.gz \
         -S ${CORAL}_noneuk.sam \
-        --un-conc-gz /path/to/noneuk_reads/${CORAL}_noneuk_%.fastq.gz \
+        --un-conc-gz /blue/juliemeyer/RRC_metaanalysis/noneuk2/${CORAL}_noneuk2_%.fastq.gz \
         -p 50
     rm ${CORAL}_noneuk.sam
 done
