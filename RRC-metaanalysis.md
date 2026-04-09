@@ -25,17 +25,17 @@ Navigate to the main directory containing the coassemblies and execute EukRep. T
 
 `EukRep -i ECA_OFAV_MG_coassembly.final.contigs.fa -o ECA_euk.fa --prokarya ECA_prok.fa`
 
-This coassembly was 2.9 GB. The EukRep took about ## to run.
+This coassembly was 2.9 GB. The EukRep took about 1 hour to run.
 
 Count the number of contigs in each of the new fastas that EukRep created.
 
 `grep -c "^>" ECA_euk.fa`
 
-There were ## eukaryotic contigs in the ECA coassembly.
+There were 167,184 eukaryotic contigs in the ECA coassembly. (20%)
 
 `grep -c "^>" ECA_prok.fa`
 
-There were ## prokaryotic contigs in the ECA coassembly.
+There were 669,135 prokaryotic contigs in the ECA coassembly. (80%)
 
 Now do the same for the FLK coassembly.
 
