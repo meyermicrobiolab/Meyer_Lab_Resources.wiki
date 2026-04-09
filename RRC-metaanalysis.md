@@ -39,7 +39,7 @@ There were 669,135 prokaryotic contigs in the ECA coassembly. (80%)
 
 Now do the same for the FLK coassembly.
 
-`EukRep -i FLK_OFAV_MG_coassembly.final.contigs.fa -o FLK_euk.fa --prokarya FLK_prok.fa`
+`EukRep -i FLK_OFAV_MG_coassembly_final.contigs.fa -o FLK_euk.fa --prokarya FLK_prok.fa`
 `grep -c "^>" FLK_euk.fa`
 `grep -c "^>" FLK_prok.fa`
 
