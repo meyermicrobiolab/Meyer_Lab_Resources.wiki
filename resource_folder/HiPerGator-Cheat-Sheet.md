@@ -54,7 +54,7 @@ dos2unix script.txt
 ### UFRC investment limits
 Our research computing investment has limits on the amount of memory we can use. If one member is using the full memory allotted for our investment on a running script, no new jobs for our lab group will start until the first job is finished. Thus, communication and collaboration among the lab members is important. The maximum wall time (on one script) for our group investment is 31 days. 
 
-To check the qos limits our lab group pays for, use `showQos`. As of November 2025, the output is:
+To check the qos limits our lab group pays for, use `showQos`. In 2026, the output is:
 ```
 Name                 Descr                          GrpTRES                                        GrpCPUs 
 -------------------- ------------------------------ --------------------------------------------- -------- 
