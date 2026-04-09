@@ -1,6 +1,6 @@
 # Analytical pipeline to prepare Resistance Research Consortium _Orbicella faveolata_ bacterial metagenomes for meta-analysis
 
-## Starting files
+## Starting files needed
 * co-assembly of 45 coral colonies from the Coral ECA (ECA) - now called the Kristin Jacobs Coral Reef Ecosystem Conservation Area
 * co-assembly of 44 coral colonies from the Lower Keys (FLK) - 3 of these colonies are _Orbicella franksi_
 * directory of "noneuk" reads - sequencing reads that were previously mapped against the genomes of _Orbicella faveolata_ and algal symbiont genomes (_Breviolum_, _Cladicopium_, _Durisdinium_)
@@ -43,5 +43,65 @@ Now do the same for the FLK coassembly.
 `grep -c "^>" FLK_euk.fa`
 `grep -c "^>" FLK_prok.fa`
 
-## Step 2: Mapping the original "noneuk" reads to the eukaryotic contigs from EukRep and remove the eukaryotic-mapping reads.
+## Step 2: Mapping the original "noneuk" reads to the eukaryotic contigs from EukRep and generating "noneuk2" reads from the reads that do not match to eukaryotic contigs.
+
+This step will be conducted on hipergator. Starting files to upload to hipergator:
+* ECA_euk.fa
+* FLK_euk.fa
+* directory of "noneuk" reads - sequencing reads that were previously mapped against the genomes of _Orbicella faveolata_ and algal symbiont genomes (_Breviolum_, _Cladicopium_, _Durisdinium_)
+
+
+
+```
+#!/bin/bash
+#SBATCH --job-name=bt2_%j
+#SBATCH --output=bt2_%j.log
+#SBATCH --error=bt2_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=50
+#SBATCH --mem-per-cpu=4gb
+
+export OMP_NUM_THREADS=50
+
+# first make one eukaryotic fasta for the bowtie index
+cat ECA_euk.fa FLK_euk.fa > euk.fa
+
+module load bowtie2
+bowtie2-build -f euk.fa euk
+
+# I am using Cynthia's loop
+
+bowtie2
+
+for read1 in $(cat scripts/FLK_1_reads.txt)
+do 
+    CORAL=$(echo "$read1" | awk -F'/' '{split($7, a, "_"); print a[1]}')
+    bowtie2 -q --phred33 -x ./output/bowtie2/indices/${CORAL}_build \
+        -1 ${read1} \
+        -2 /path/to/the/hostclean_reads/data/${CORAL}_*_2.fastq.gz \
+        -S ${CORAL}_noneuk.sam \
+        --un-conc-gz /path/to/noneuk_reads/${CORAL}_noneuk_%.fastq.gz \
+        -p 50
+    rm ${CORAL}_noneuk.sam
+done
+
+#### PARAMETER EXPLANATION ####
+# -q reads are fastq
+# -phred33 is the quality scoring
+# --un-conc-gz makes the paired-end reads that DID NOT align write to the specified file. % will be replaced with either 1 or 2 for the corresponding read
+
+#### FOR LOOP EXPLANATION ####
+# I am looping through each line in a file "FLK_1_reads.txt", which lists the full paths to read1 files used for metagenome assemblies for Florida Keys samples. 
+# These files paths are to the host/symbiont cleaned reads
+# For each file path, I extract a variable, "CORAL", that corresponds to the coral ID. This happens by printing the file path and parsing it by "/", taking the 7th part of it (the file name), parsing that by an underscore and taking the first bit
+# I then start using bowtie2 on each sample, providing the path to the basename of the bowtie2-build index "CORAL_build"
+# I tell bowtie to use both the forward and reverse reads. THe forward reads are specified with "read1"
+# The reverse reads are specified as the file path and regular expressions (*) that fill in variable bits except the CORAL ID
+# bowtie also outputs a sam file, that I will name based on the CORAL ID, but this isn't needed for downstream applications, so remove it
+# Bowtie uses the --un-conc-gz flag to save paired end reads that did NOT align. I will include that flag and save all files to the same folder for ease of doing the co-assembly analyses. 
+```
+
 
