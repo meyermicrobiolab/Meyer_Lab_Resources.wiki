@@ -56,7 +56,7 @@ This step will be conducted on hipergator. Starting files to upload to hipergato
 * ECA_euk.fa
 * FLK_euk.fa
 * fastas of genomes from the host and symbionts (used in first round): _Orbicella faveolata_ (GCA_001896105.1), _Breviolum_ (GCA_000507305.1), _Cladicopium_ (GCA_003297045.1), _Durisdinium_ (GCA_936970005.1, GCA_963969995.1)
-* directory of "noneuk" reads - sequencing reads that were previously mapped against the genomes of _Orbicella faveolata_ and algal symbiont genomes (_Breviolum_, _Cladicopium_, _Durisdinium_)
+* directory of "noneuk" reads - sequencing reads that were previously mapped against the genomes of _Orbicella faveolata_ and algal symbiont genomes (_Breviolum_, _Cladicopium_, _Durisdinium_) [Side quest: 5 samples were not in my dropbox folder for noneuk reads: 679, 1655, 1801, 2032, 2126]
 * bash script below
 
 
