@@ -82,11 +82,23 @@ bowtie2-build -f euk.fa euk
 # I am using Cynthia's loop
 
 bowtie2
-
 for read1 in $(cat scripts/FLK_1_reads.txt)
 do 
     CORAL=$(echo "$read1" | awk -F'/' '{split($7, a, "_"); print a[1]}')
-    bowtie2 -q --phred33 -x ./output/bowtie2/indices/${CORAL}_build \
+    bowtie2 -q --phred33 -x euk \
+        -1 ${read1} \
+        -2 /blue/juliemeyer/RRC_metaanalysis/noneuk1/${CORAL}_*_2.fastq.gz \
+        -S ${CORAL}_noneuk.sam \
+        --un-conc-gz /blue/juliemeyer/RRC_metaanalysis/noneuk2/${CORAL}_noneuk2_%.fastq.gz \
+        -p 50
+    rm ${CORAL}_noneuk.sam
+done
+
+bowtie2
+for read1 in $(cat scripts/ECA_1_reads.txt)
+do 
+    CORAL=$(echo "$read1" | awk -F'/' '{split($7, a, "_"); print a[1]}')
+    bowtie2 -q --phred33 -x euk \
         -1 ${read1} \
         -2 /blue/juliemeyer/RRC_metaanalysis/noneuk1/${CORAL}_*_2.fastq.gz \
         -S ${CORAL}_noneuk.sam \
@@ -99,12 +111,12 @@ done
 # -q reads are fastq
 # -phred33 is the quality scoring
 # --un-conc-gz makes the paired-end reads that DID NOT align write to the specified file. % will be replaced with either 1 or 2 for the corresponding read
+# -x is the index for the eukaryotic contigs
 
 #### FOR LOOP EXPLANATION ####
 # I am looping through each line in a file "FLK_1_reads.txt", which lists the full paths to read1 files used for metagenome assemblies for Florida Keys samples. 
 # These files paths are to the host/symbiont cleaned reads
 # For each file path, I extract a variable, "CORAL", that corresponds to the coral ID. This happens by printing the file path and parsing it by "/", taking the 7th part of it (the file name), parsing that by an underscore and taking the first bit
-# I then start using bowtie2 on each sample, providing the path to the basename of the bowtie2-build index "CORAL_build"
 # I tell bowtie to use both the forward and reverse reads. THe forward reads are specified with "read1"
 # The reverse reads are specified as the file path and regular expressions (*) that fill in variable bits except the CORAL ID
 # bowtie also outputs a sam file, that I will name based on the CORAL ID, but this isn't needed for downstream applications, so remove it
