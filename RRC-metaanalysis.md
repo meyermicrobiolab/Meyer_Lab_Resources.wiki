@@ -124,3 +124,47 @@ done
 ```
 
 
+## Step 3: Gene-calling with Prodigal 
+
+```
+#!/bin/bash
+#SBATCH --job-name=prodigal_%j
+#SBATCH --output=prodigal_%j.log
+#SBATCH --error=prodigal_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+module load prodigal/2.6.3
+prodigal -v
+ 
+mkdir /blue/juliemeyer/RRC_metaanalysis/prodigal_output
+cd /blue/juliemeyer/RRC_metaanalysis/prodigal_output
+
+prodigal -i /blue/juliemeyer/RRC_metaanalysis/FLK_OFAV_MG_coassembly_final.contigs.fa \
+    -o FLK_OFAV_MG_coords.gff \
+    -a FLK_OFAV_MG_pred.faa \
+    -d FLK_OFAV_MG_pred.fna \
+    -f gff \
+    -p meta 
+
+### PARAMETERS ###
+# -i is input fasta file
+# -o is output file
+# -f gff is needed to make sure the output file is a gff not gbk
+# -a is the output predicted protein translations
+# -d is the nucleotide sequences of the predicted genes
+# -p meta indicates that the input is a metagenome
+
+prodigal -i /blue/juliemeyer/RRC_metaanalysis/ECA_OFAV_MG_coassembly.final.contigs.fa \
+    -o ECA_OFAV_MG_coords.gff \
+    -a ECA_OFAV_MG_pred.faa \
+    -d ECA_OFAV_MG_pred.fna \
+    -f gff \
+    -p meta
+```
+
+
