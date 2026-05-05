@@ -210,5 +210,46 @@ Taking a look at the cd-hit output:
 
 `grep -c "^>" RRC90'
 
-#3645171 clusters
+# 3645171 clusters when clustered at 90%
+
+Repeat at 100% identity to keep all unique proteins
+`cd-hit -i bothcoassemblyproteins.faa -o RRC90 -c 0.9 -n 5 –d 0 -M 16000`
+
+# 4004798 clusters when clustered at 100%
+
+
+
+
+## Step 5: Assign taxonomy with mmseqs2
+
+See mmseq2 options [here](https://github.com/soedinglab/MMseqs2)
+
+```
+#!/bin/bash
+#SBATCH --job-name=mmseqs_%j
+#SBATCH --output=mmseqs_%j.log
+#SBATCH --error=mmseqs_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=1-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+# one day limit to accomodate upcoming hipergator shutdown
+
+module load mmseqs2/14
+mkdir /blue/juliemeyer/RRC_metaanalysis/mmseqs_output/
+
+mmseqs easy-taxonomy /blue/juliemeyer/RRC_metaanalysis/RRC100.faa \
+    /data/reference/mmseqs/14/GTDB/GTDB \
+    /blue/juliemeyer/RRC_metaanalysis/mmseqs_output/RRC100_tax \
+    tempdir \
+    --search-type 1 --tax-lineage 1 --threads 50 --compressed 1
+
+
+# --search-type 1 indicates to do an amino acid search which matches the input file (.faa)
+# --tax-lineage 1 will add a column with the full lineage names, prefixed with the first letter of the rank 
+# --compressed 1 compresses the output, which can take up SO MANY GB
+```
 
