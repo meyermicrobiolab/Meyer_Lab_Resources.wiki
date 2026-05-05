@@ -168,3 +168,42 @@ prodigal -i /blue/juliemeyer/RRC_metaanalysis/ECA_OFAV_MG_coassembly.final.conti
 ```
 
 
+## Step 4: Create a non-redundant set of protein sequences from the two co-assemblies
+
+First, I prepared the input file for cd-hit on the command line. I'm going to edit the fasta headers (definition lines) to add the co-assembly name since they may have duplicate names. I did this in real time on the command line, rather than running it in the script to check that it was doing what I wanted.
+
+`sed 's/>/>FLK_/g' FLK_OFAV_MG_pred.faa > FLK.faa`
+
+Check that sed did what you wanted
+
+`head FLK.faa`
+
+Repeat for the ECA proteins
+
+`sed 's/>/>ECA_/g' ECA_OFAV_MG_pred.faa > ECA.faa`
+
+Combine the two annotated co-assemblies into one file for cd-hit
+
+`cat prodigal_output/FLK.faa prodigal_output/ECA.faa > bothcoassemblyproteins.faa`
+
+Now the protein file is ready for cd-hit as a bash script. See cd-hit usage options [here](https://github.com/weizhongli/cdhit/wiki/3.-User's-Guide).
+
+```
+#!/bin/bash
+#SBATCH --job-name=cdhit_%j
+#SBATCH --output=cdhit_%j.log
+#SBATCH --error=cdhit_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=1-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+# one day limit to accomodate upcoming hipergator shutdown
+
+
+module load cdhit/4.6.8
+cd-hit -i bothcoassemblyproteins.faa -o RRC90.faa -c 0.9 -n 5 -M 16000 –d 0 -T 8 
+```
+
