@@ -182,9 +182,9 @@ Repeat for the ECA proteins
 
 `sed 's/>/>ECA_/g' ECA_OFAV_MG_pred.faa > ECA.faa`
 
-Combine the two annotated co-assemblies into one file for cd-hit
+Combine the two annotated co-assemblies into one file for cd-hit - file must end in ".fasta" for cd-hit
 
-`cat prodigal_output/FLK.faa prodigal_output/ECA.faa > bothcoassemblyproteins.faa`
+`cat prodigal_output/FLK.faa prodigal_output/ECA.faa > bothcoassemblyproteins.fasta`
 
 Now the protein file is ready for cd-hit as a bash script. See cd-hit usage options [here](https://github.com/weizhongli/cdhit/wiki/3.-User's-Guide).
 
@@ -202,8 +202,8 @@ Now the protein file is ready for cd-hit as a bash script. See cd-hit usage opti
 
 # one day limit to accomodate upcoming hipergator shutdown
 
-
 module load cdhit/4.6.8
-cd-hit -i bothcoassemblyproteins.faa -o RRC90.faa -c 0.9 -n 5 -M 16000 –d 0 -T 8 
+# cd-hit input file must be ".fasta"; do not use file extensions for input (-i) and output (-o) options 
+cd-hit -i bothcoassemblyproteins -o RRC90 -c 0.9 -n 5 -M 16000 –d 0 -T 8 
 ```
 
