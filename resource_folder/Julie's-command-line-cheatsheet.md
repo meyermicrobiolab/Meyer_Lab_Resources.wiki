@@ -30,6 +30,15 @@
 [You MUST type this in, not cut and paste. To get ^M, hold down CTRL then hit V then M]
 
 
+### Change the definition lines within a fasta file
+`sed 's/pattern-to-match/replacement/g' original.fasta > new.fasta`
+
+Specific example to add "FLK_" to the beginning of each definition line:
+
+`sed 's/>/>FLK_/g'`
+
+
+
 ### Rename a directory of fastq.gz files
 I wanted to add a suffix (here "-A") to my amplicon files after cutadapt. Use command line to navigate to the directory containing files to be edited then copy and paste in the following for forward reads:
 
