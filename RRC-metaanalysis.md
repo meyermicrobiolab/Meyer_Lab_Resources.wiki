@@ -204,6 +204,6 @@ Now the protein file is ready for cd-hit as a bash script. See cd-hit usage opti
 
 module load cdhit/4.6.8
 # cd-hit input file must be ".fasta"; do not use file extensions for input (-i) and output (-o) options 
-cd-hit -i bothcoassemblyproteins -o RRC90 -c 0.9 -n 5 -M 16000 –d 0 -T 8 
+cd-hit -i bothcoassemblyproteins -o RRC90 -c 0.9 -n 5 -M 25000 –d 0 -T 4 
 ```
 
