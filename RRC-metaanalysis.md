@@ -208,14 +208,15 @@ cd-hit -i bothcoassemblyproteins.faa -o RRC90 -c 0.9 -n 5 –d 0 -M 16000
 
 Taking a look at the cd-hit output:
 
-`grep -c "^>" RRC90'
+`grep -c "^>" RRC90`
 
-# 3645171 clusters when clustered at 90%
+3645171 clusters when clustered at 90%
 
 Repeat at 100% identity to keep all unique proteins
-`cd-hit -i bothcoassemblyproteins.faa -o RRC90 -c 0.9 -n 5 –d 0 -M 16000`
 
-# 4004798 clusters when clustered at 100%
+`cd-hit -i bothcoassemblyproteins.faa -o RRC100 -c 1 -n 5 –d 0 -M 16000`
+
+4004798 clusters when clustered at 100%
 
 
 
