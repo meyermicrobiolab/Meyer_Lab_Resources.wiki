@@ -206,3 +206,9 @@ module load cdhit/4.6.8
 cd-hit -i bothcoassemblyproteins.faa -o RRC90 -c 0.9 -n 5 –d 0 -M 16000
 ```
 
+Taking a look at the cd-hit output:
+
+`grep -c "^>" RRC90'
+
+#3645171 clusters
+
