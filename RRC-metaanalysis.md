@@ -233,13 +233,11 @@ See mmseq2 options [here](https://github.com/soedinglab/MMseqs2)
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
 #SBATCH --partition=bigmem
-#SBATCH --mem-per-cpu=100gb
-#SBATCH --time=1-00:00:00
+#SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
 
 # NOTE: need to use BIGMEM partion
-# one day limit to accomodate upcoming hipergator shutdown
 
 module load mmseqs2/14
 mkdir /blue/juliemeyer/RRC_metaanalysis/mmseqs_output/
