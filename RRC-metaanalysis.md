@@ -256,16 +256,41 @@ mmseqs easy-taxonomy /blue/juliemeyer/RRC_metaanalysis/RRC100.faa \
 # --compressed 1 compresses the output, which can take up SO MANY GB
 ```
 
-I used R to on the output from mmseqs2 to select only contigs classified as Bacteria
+I used R to on the output from mmseqs2 to select only proteins classified as Bacteria
 
 ```
 mmseqs<-read.table("RRC100_tax_lca.tsv",sep="\t",header=FALSE,quote="") #read in taxonomy output
-names(mmseqs)<- c("contig_id", "taxonomy_id", "rank","taxonomy","lineage") #add header row
+names(mmseqs)<- c("protein_id", "taxonomy_id", "rank","taxonomy","lineage") #add header row
 mmseqs2<-mmseqs[which(mmseqs$rank!='no rank'),] #remove rows with no assigned taxonomy
-bacteria<-mmseqs2$contig_id #select only the column of contig ids
-write.table(bacteria, "bacteria_contigs.txt",sep="\t",row.names=FALSE, col.names=FALSE) #write out list of bacterial contig ids
+bacteria<-mmseqs2$protein_id #select only the column of contig ids
+write.table(bacteria, "bacteria_proteins.txt",sep="\t",row.names=FALSE, col.names=FALSE) #write out list of bacterial protein ids
 
 ```
+
+Open the file "bacteria_proteins.txt" with TextEdit and remove the quotations marks. Now use this list with seqtk to generate a new fasta file with only bacterial proteins
+
+
+
+
+```
+#!/bin/bash
+#SBATCH --job-name=prodigal_%j
+#SBATCH --output=prodigal_%j.log
+#SBATCH --error=prodigal_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+
+module load seqtk
+
+#Extract sequences with names in file name.list, one sequence name per line:
+seqtk subseq RRC100.faa bacteria_proteins.txt > RRC100_bacteria.faa
+```
+
 
 
 
