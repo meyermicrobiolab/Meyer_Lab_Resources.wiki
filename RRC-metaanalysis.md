@@ -256,3 +256,16 @@ mmseqs easy-taxonomy /blue/juliemeyer/RRC_metaanalysis/RRC100.faa \
 # --compressed 1 compresses the output, which can take up SO MANY GB
 ```
 
+I used R to on the output from mmseqs2 to select only contigs classified as Bacteria
+
+```
+mmseqs<-read.table("RRC100_tax_lca.tsv",sep="\t",header=FALSE,quote="") #read in taxonomy output
+names(mmseqs)<- c("contig_id", "taxonomy_id", "rank","taxonomy","lineage") #add header row
+mmseqs2<-mmseqs[which(mmseqs$rank!='no rank'),] #remove rows with no assigned taxonomy
+bacteria<-mmseqs2$contig_id #select only the column of contig ids
+write.table(bacteria, "bacteria_contigs.txt",sep="\t",row.names=FALSE, col.names=FALSE) #write out list of bacterial contig ids
+
+```
+
+
+
