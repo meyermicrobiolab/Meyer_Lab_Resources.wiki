@@ -292,5 +292,30 @@ seqtk subseq RRC100.faa bacteria_proteins.txt > RRC100_bacteria.faa
 ```
 
 
+## Step 6: Annotate the bacterial proteins with METABOLIC
+
+See METABOLIC options [here](https://github.com/AnantharamanLab/METABOLIC/wiki/METABOLIC-Usage#Metabolic_usage)
+
+```
+#!/bin/bash
+#SBATCH --job-name=metabolic
+#SBATCH --output=metab_%j.log
+#SBATCH --error=metab_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+
+# input files are .fasta or .faa
+
+module load metabolic/4.0
+METABOLIC-G.pl -in /blue/juliemeyer/RRC_metaanalysis/ -o metabolic_G_results 
+
+```
+
+
 
 
