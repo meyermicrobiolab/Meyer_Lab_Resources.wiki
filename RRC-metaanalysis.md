@@ -318,4 +318,94 @@ METABOLIC-G.pl -in /blue/juliemeyer/RRC_metaanalysis/ -o metabolic_G_results
 
 
 
+## Step 7: Calculate coverage of annotated proteins with coverM
+
+I have to do some prep work first because I used the amino acid sequences (.faa) for cd-hit, mmseqs2, and METABOLIC and for mapping reads to get coverage, I will need the nucleotide sequences of just the nonredundant, bacterial genes. From the prodigal output, add the coassembly prefix (ECA, FLK) to each definition line in the nucleotide sequence file of predicted genes (file ending in "pred.fna"). I copied each file and used TextEdit to find and replace (find ">k" and replace with ">ECA_k") for each coassembly. I then used the command line to combine the nucleotide sequences for the two coassemblies as follows:
+`cat ECA_OFAV_MG_pred_copy.fna FLK_OFAV_MG_pred_copy.fna > bothcoassemblygenes.fna`
+
+Now I need to reduce the nucleotide sequences down to the subset of only non-redundant, bacterial genes using seqtk again.
+
+```
+#!/bin/bash
+#SBATCH --job-name=prodigal_%j
+#SBATCH --output=prodigal_%j.log
+#SBATCH --error=prodigal_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+
+module load seqtk
+
+#Extract sequences with names in file name.list, one sequence name per line:
+seqtk subseq bothcoassemblygenes.fna bacteria_proteins.txt > RRC100_bacteria.fna
+```
+
+I also created lists of the full paths of the forward and reverse reads similar to the lists used for step 2. Below is a snippet of the list as an example.
+
+```
+/blue/juliemeyer/RRC_metaanalysis/noneuk2/617_noneuk2_1.fastq.gz
+/blue/juliemeyer/RRC_metaanalysis/noneuk2/663_noneuk2_1.fastq.gz
+/blue/juliemeyer/RRC_metaanalysis/noneuk2/675_noneuk2_1.fastq.gz
+/blue/juliemeyer/RRC_metaanalysis/noneuk2/679_noneuk2_1.fastq.gz
+/blue/juliemeyer/RRC_metaanalysis/noneuk2/689_noneuk2_1.fastq.gz
+/blue/juliemeyer/RRC_metaanalysis/noneuk2/693_noneuk2_1.fastq.gz
+...
+```
+
+Now we are ready to start coverM. See [here](https://github.com/wwood/CoverM#usage) for coverM options.
+
+```
+#!/bin/bash
+#SBATCH --job-name=coverm_%j
+#SBATCH --output=coverm_%j.log
+#SBATCH --error=coverm_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+
+export OMP_NUM_THREADS=5
+
+module load coverm
+
+
+# Save a file path to the cleaned fastqs needed for mapping to the genomes
+# Base this on the file that contains a list of all the file paths. 
+PATH_TO_R1=$(tr '\n' ' ' < /blue/juliemeyer/RRC_metaanalysis/coverM/F_reads.txt)
+PATH_TO_R2=$(tr '\n' ' ' < /blue/juliemeyer/RRC_metaanalysis/coverM/R_reads.txt)
+
+# Run coverM to map all reads to the fasta of unique bacterial genes (RRC100_bacteria.fna)
+# Generate separate output files for each method
+
+coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
+    --genome-fasta-directory /blue/juliemeyer/RRC_metaanalysis/ \
+    --methods relative_abundance --output-file /blue/juliemeyer/RRC_metaanalysis/coverM/output_relabund.tsv --threads 5
+
+coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
+    --genome-fasta-directory /blue/juliemeyer/RRC_metaanalysis/coverM/ \
+    --methods rpkm --output-file /blue/juliemeyer/RRC_metaanalysis/coverM/output_rpkm.tsv --threads 5
+
+coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
+    --genome-fasta-directory /blue/juliemeyer/RRC_metaanalysis/coverM/ \
+    --methods mean --output-file /blue/juliemeyer/RRC_metaanalysis/coverM/output_avg_cov.tsv --threads 5
+
+####### PARAMETERS
+# -1 is a list of all forward reads, formatted as full paths with a single space between each path
+# -2 is a list of all reverse reads, formatted as full paths with a single space between each path
+# --genome-fasta-directory provides a directory where fasta file exists
+# --methods provides the methods to calculate. Relative_abundance, rpkm, and mean coverage are chosen.
+# --output-file is the file to write the abundances to 
+# --threads is the number of threads or CPUs to use, where the default is 1 
+
+```
+
+
+
 
