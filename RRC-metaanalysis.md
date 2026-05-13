@@ -168,7 +168,7 @@ prodigal -i /blue/juliemeyer/RRC_metaanalysis/ECA_OFAV_MG_coassembly.final.conti
 ```
 
 
-## Step 4: Create a non-redundant set of protein sequences from the two co-assemblies
+## Step 4: Create a non-redundant set of protein sequences from the two co-assemblies with cd-hit
 
 First, I prepared the input file for cd-hit on the command line. I'm going to edit the fasta headers (definition lines) to add the co-assembly name since they may have duplicate names. I did this in real time on the command line, rather than running it in the script to check that it was doing what I wanted.
 
@@ -318,7 +318,7 @@ METABOLIC-G.pl -in /blue/juliemeyer/RRC_metaanalysis/ -o metabolic_G_results
 
 
 
-## Step 7: Calculate coverage of annotated proteins with coverM
+## Step 7: Calculate coverage of the non-redundant coassembly across all metagenomic libraries with coverM
 
 I have to do some prep work first because I used the amino acid sequences (.faa) for cd-hit, mmseqs2, and METABOLIC and for mapping reads to get coverage, I will need the nucleotide sequences of just the nonredundant, bacterial genes. From the prodigal output, add the coassembly prefix (ECA, FLK) to each definition line in the nucleotide sequence file of predicted genes (file ending in "pred.fna"). I copied each file and used TextEdit to find and replace (find ">k" and replace with ">ECA_k") for each coassembly. I then used the command line to combine the nucleotide sequences for the two coassemblies as follows:
 `cat ECA_OFAV_MG_pred_copy.fna FLK_OFAV_MG_pred_copy.fna > bothcoassemblygenes.fna`
@@ -376,12 +376,12 @@ export OMP_NUM_THREADS=5
 module load coverm
 
 
-# Save a file path to the cleaned fastqs needed for mapping to the genomes
+# Save a file path to the noneuk2 reads needed for mapping
 # Base this on the file that contains a list of all the file paths. 
 PATH_TO_R1=$(tr '\n' ' ' < /blue/juliemeyer/RRC_metaanalysis/coverM/F_reads.txt)
 PATH_TO_R2=$(tr '\n' ' ' < /blue/juliemeyer/RRC_metaanalysis/coverM/R_reads.txt)
 
-# Run coverM to map all reads to the fasta of unique bacterial genes (RRC100_bacteria.fna)
+# Run coverM to map all noneuk2 reads to the fasta of unique bacterial genes (RRC100_bacteria.fna)
 # Generate separate output files for each method
 
 coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
@@ -406,6 +406,57 @@ coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
 
 ```
 
+
+## Step 8: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
+
+```
+#!/bin/bash
+#SBATCH --job-name=coverm_%j
+#SBATCH --output=coverm_%j.log
+#SBATCH --error=coverm_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=5gb
+#SBATCH --cpus-per-task=36
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+export OMP_NUM_THREADS=36
+
+module load salmon/1.11.4
+
+## Start by indexing the nucleotide fasta file for mapping
+salmon index -t /blue/juliemeyer/RRC_metaanalysis/RRC100_bacteria.fna \
+    -i MG_index \
+    -k 31
+
+## Next, run the main salmon command in a for loop to quantify all samples
+PATH_TO_READS="/blue/juliemeyer/RRC_metaanalysis/noneuk2"
+
+for file in $PATH_TO_READS/*1.fastq.gz
+do
+        fastq=$(basename $file)
+        tail1=_1.fastq.gz
+        tail2=_2.fastq.gz
+        coral_id=${fastq%$tail1}
+        echo "Processing sample ${coral_id}"
+        salmon quant --meta -i MG_index --libType A \
+                -1 ${PATH_TO_READS}/${coral_id}${tail1} \
+                -2 ${PATH_TO_READS}/${coral_id}${tail2} \
+                -o ${coral_id}.quant \
+                -p 36
+done
+
+## INFO ON FLAGS
+## -k is length of kmers
+## -i is index name
+## Salmon quant info:
+## --meta changes the salmon quant command to be more specific for metagenomic data rather than transcriptomic data
+##  --libType A tells the program to automatically decide the library type 
+## -o is the output name
+## -p is the nubmer of threads/cpus
+```
 
 
 
