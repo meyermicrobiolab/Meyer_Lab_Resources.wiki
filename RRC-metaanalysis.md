@@ -420,7 +420,7 @@ export OMP_NUM_THREADS=36
 module load salmon/1.11.4
 
 ## Start by indexing the nucleotide fasta file for mapping
-salmon index -t /blue/juliemeyer/RRC_metaanalysis/RRC100_bacteria.fna \
+salmon index -t /blue/juliemeyer/RRC_metaanalysis/salmon/RRC100_bacteria.fna \
     -i MG_index \
     -k 31
 
