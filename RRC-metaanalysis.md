@@ -388,13 +388,6 @@ coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
     --genome-fasta-directory /blue/juliemeyer/RRC_metaanalysis/coverM/ \
     --methods relative_abundance --output-file /blue/juliemeyer/RRC_metaanalysis/coverM/output_relabund.tsv --threads 5
 
-coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
-    --genome-fasta-directory /blue/juliemeyer/RRC_metaanalysis/coverM/ \
-    --methods rpkm --output-file /blue/juliemeyer/RRC_metaanalysis/coverM/output_rpkm.tsv --threads 5
-
-coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
-    --genome-fasta-directory /blue/juliemeyer/RRC_metaanalysis/coverM/ \
-    --methods mean --output-file /blue/juliemeyer/RRC_metaanalysis/coverM/output_avg_cov.tsv --threads 5
 
 ####### PARAMETERS
 # -1 is a list of all forward reads, formatted as full paths with a single space between each path
