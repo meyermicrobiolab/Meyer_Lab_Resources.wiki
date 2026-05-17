@@ -402,9 +402,9 @@ coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
 
 ```
 #!/bin/bash
-#SBATCH --job-name=coverm_%j
-#SBATCH --output=coverm_%j.log
-#SBATCH --error=coverm_%j.err
+#SBATCH --job-name=salmon_%j
+#SBATCH --output=salmon_%j.log
+#SBATCH --error=salmon_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
 #SBATCH --mem-per-cpu=5gb
