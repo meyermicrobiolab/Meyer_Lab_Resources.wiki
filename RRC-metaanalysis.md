@@ -6,9 +6,7 @@
 * directory of "noneuk" reads - sequencing reads that were previously mapped against the genomes of _Orbicella faveolata_ and algal symbiont genomes (_Breviolum_, _Cladicopium_, _Durisdinium_)
 
 ## Step 1: Classify and separate prokaryotic versus eukaryotic contigs in the co-assemblies
-I installed EukRep on my mac
-
-First via conda following the instructions at https://github.com/patrickwest/EukRep
+I installed EukRep on my mac first via conda following the instructions at https://github.com/patrickwest/EukRep
 
 After successful installation, activate the conda environment PRIOR to executing the script
 From your command line app (I use iTerm2):
