@@ -449,6 +449,7 @@ done
 ## -p is the nubmer of threads/cpus
 ```
 
-The salmon output is in a series of subdirectories. Export these subdirectories to analyze in R.
+The salmon output is in a series of subdirectories. Download these subdirectories from hipergator to analyze in R. The R code to determine differentially abundant genes using corncob and the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
+
 
 
