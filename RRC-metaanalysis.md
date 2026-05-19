@@ -292,7 +292,7 @@ seqtk subseq RRC100.faa bacteria_proteins.txt > RRC100_bacteria.faa
 
 ## Step 6: Annotate the bacterial proteins with eggnogg mapper
 
-* My preferred annotation for KEGG orthology is GhostKOALA available only as a [web tool](https://www.kegg.jp/ghostkoala/)*, but it is currently unavailable May 17-22 
+**My preferred annotation for KEGG orthology is GhostKOALA** available only as a [web tool](https://www.kegg.jp/ghostkoala/), but it is currently unavailable May 17-22. Eggnogg-mapper will also provide KO annotations, but it is mapping to orthologous proteins that do not always correspond 1-to-1 with KO numbers, so the results will not be identical.  
 
 See eggnogg-mapper options [here](https://github.com/eggnogdb/eggnog-mapper/wiki/eggNOG-mapper-v2.1.5-to-v2.1.13)
 
