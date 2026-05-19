@@ -314,10 +314,66 @@ module load eggnog-mapper/2.1.13
 emapper.py -i RRC100_bacteria.faa -o RRC100_bacteria --output_dir RRC100_bacteria_eggnogg/
 
 ```
+## Step 8: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
+
+```
+#!/bin/bash
+#SBATCH --job-name=salmon_%j
+#SBATCH --output=salmon_%j.log
+#SBATCH --error=salmon_%j.err
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=5gb
+#SBATCH --cpus-per-task=36
+#SBATCH --time=4-00:00:00
+#SBATCH --account=juliemeyer
+#SBATCH --qos=juliemeyer-b
+
+export OMP_NUM_THREADS=36
+
+module load salmon/1.11.4
+
+## Start by indexing the nucleotide fasta file for mapping
+salmon index -t /blue/juliemeyer/RRC_metaanalysis/salmon/RRC100_bacteria.fna \
+    -i MG_index \
+    -k 31
+
+## Next, run the main salmon command in a for loop to quantify all samples
+PATH_TO_READS="/blue/juliemeyer/RRC_metaanalysis/noneuk2"
+
+for file in $PATH_TO_READS/*1.fastq.gz
+do
+        fastq=$(basename $file)
+        tail1=_1.fastq.gz
+        tail2=_2.fastq.gz
+        coral_id=${fastq%$tail1}
+        echo "Processing sample ${coral_id}"
+        salmon quant --meta -i MG_index --libType A \
+                -1 ${PATH_TO_READS}/${coral_id}${tail1} \
+                -2 ${PATH_TO_READS}/${coral_id}${tail2} \
+                -o ${coral_id}.quant \
+                -p 36
+done
+
+## INFO ON FLAGS
+## -k is length of kmers
+## -i is index name
+## Salmon quant info:
+## --meta changes the salmon quant command to be more specific for metagenomic data rather than transcriptomic data
+##  --libType A tells the program to automatically decide the library type 
+## -o is the output name
+## -p is the nubmer of threads/cpus
+```
+
+The salmon output is in a series of subdirectories. Download these subdirectories from hipergator to analyze in R. The R code to determine differentially abundant genes using corncob and the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
 
 
 
-## Step 7: Calculate coverage of the non-redundant coassembly across all metagenomic libraries with coverM
+
+
+# Other steps outside of data prep for RRC metaanalysis
+
+## Calculate coverage of the non-redundant coassembly across all metagenomic libraries with coverM
 
 I have to do some prep work first because I used the amino acid sequences (.faa) for cd-hit, mmseqs2, and eggnogg-mapper and for mapping reads to get coverage, I will need the nucleotide sequences of just the nonredundant, bacterial genes. From the prodigal output, add the coassembly prefix (ECA, FLK) to each definition line in the nucleotide sequence file of predicted genes (file ending in "pred.fna"). I copied each file and used TextEdit to find and replace (find ">k" and replace with ">ECA_k") for each coassembly. I then used the command line to combine the nucleotide sequences for the two coassemblies as follows:
 `cat ECA_OFAV_MG_pred_copy.fna FLK_OFAV_MG_pred_copy.fna > bothcoassemblygenes.fna`
@@ -399,58 +455,34 @@ coverm genome -1 ${PATH_TO_R1} -2 ${PATH_TO_R2} \
 ```
 
 
-## Step 8: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
+## Annotation of non-redundant bacterial proteins with METABOLIC
+See options for METABOLIC [here](https://github.com/AnantharamanLab/METABOLIC/wiki/METABOLIC-Usage#Metabolic_usage)
 
 ```
 #!/bin/bash
-#SBATCH --job-name=salmon_%j
-#SBATCH --output=salmon_%j.log
-#SBATCH --error=salmon_%j.err
+#SBATCH --job-name=metabolic
+#SBATCH --output=metab_%j.log
+#SBATCH --error=metab_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
-#SBATCH --mail-user=juliemeyer@ufl.edu
-#SBATCH --mem-per-cpu=5gb
-#SBATCH --cpus-per-task=36
+#SBATCH --mail-user juliemeyer@ufl.edu
+#SBATCH --mem-per-cpu=100gb
 #SBATCH --time=4-00:00:00
 #SBATCH --account=juliemeyer
 #SBATCH --qos=juliemeyer-b
 
-export OMP_NUM_THREADS=36
 
-module load salmon/1.11.4
+# input files are .fasta or .faa
 
-## Start by indexing the nucleotide fasta file for mapping
-salmon index -t /blue/juliemeyer/RRC_metaanalysis/salmon/RRC100_bacteria.fna \
-    -i MG_index \
-    -k 31
+module load metabolic/4.0
+METABOLIC-G.pl -in /blue/juliemeyer/RRC_metaanalysis/ -o metabolic_G_results 
 
-## Next, run the main salmon command in a for loop to quantify all samples
-PATH_TO_READS="/blue/juliemeyer/RRC_metaanalysis/noneuk2"
 
-for file in $PATH_TO_READS/*1.fastq.gz
-do
-        fastq=$(basename $file)
-        tail1=_1.fastq.gz
-        tail2=_2.fastq.gz
-        coral_id=${fastq%$tail1}
-        echo "Processing sample ${coral_id}"
-        salmon quant --meta -i MG_index --libType A \
-                -1 ${PATH_TO_READS}/${coral_id}${tail1} \
-                -2 ${PATH_TO_READS}/${coral_id}${tail2} \
-                -o ${coral_id}.quant \
-                -p 36
-done
-
-## INFO ON FLAGS
-## -k is length of kmers
-## -i is index name
-## Salmon quant info:
-## --meta changes the salmon quant command to be more specific for metagenomic data rather than transcriptomic data
-##  --libType A tells the program to automatically decide the library type 
-## -o is the output name
-## -p is the nubmer of threads/cpus
+# if you want metabolic to do the gene-calling with prodigal, the fasta files must end in ".fasta"
+# if using unannotated fastas the input option is "-in-gn"; if using protein files the input option is "-in"
 ```
 
-The salmon output is in a series of subdirectories. Download these subdirectories from hipergator to analyze in R. The R code to determine differentially abundant genes using corncob and the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
+
+
 
 
 
