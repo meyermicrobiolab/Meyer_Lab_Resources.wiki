@@ -17,9 +17,8 @@
 * No gloves in the regular trash.
 * Only tips and gloves in the black trash can. No paper trash.
 * After sequencing data is received, throw away all cleaned 16S rRNA PCR products. KEEP all original DNA and RNA extractions, cDNA preps, metagenomic/metatranscriptomic libraries.
-* Autoclave old cultures and pieces of diseased coral since they are dense growth, but recognize that this isn't required.
-* There should be no red bags on the benchtop - we do not have any BS2 level microbes in the lab. You do not need to autoclave the tips from DNA extractions, etc.
-* Absolutely no food dishes in the lab area. Use the kitchenette down the hall to clean your dishes. This is a safety violation.
+* Autoclave old cultures and pieces of diseased coral since they have dense bacterial growth, but these are not classified as biohazard waste.
+* Absolutely no food dishes in the lab area. This is a safety violation.
 * Do not put any soft trash (kimwipes, paper, etc) in the sharps disposal.
 * Do not store anything in the biosafety cabinet. This is a safety violation.
 
@@ -28,15 +27,14 @@
 * fill EtOH wash bottles
 * wash dishes
 * put dishes away
-* replace full autoclave waste bags
-* autoclave waste
+* autoclave culture waste
 * wipe down apparently dirty/dusty surfaces
 
 
 # Contamination in the lab:
 * 70% ethanol kills cells – it does not remove DNA; bleach destroys everything (cells, nucleic acids, proteins)
 * RNAses are everywhere – if you are working with RNA, clean gloves and surfaces with RNAse Away and use only RNAse/DNAse-free water and tubes.
-* When we are doing projects with illumina sequencing, contamination will easily enter your samples. Dust and spores floating in the air will contaminate media, solutions, tubes, tips, etc. An open container is a contaminated container unless you are using an open flame (which causes the air to flow up and away from your samples) or if you are using a laminar flow or PCR hood (neither of which we have). We can use the biosafety cabinet, but it is designed to keep air from flowing out of it, it is **not specifically designed to keep your items contamination free**. To use the biosafety cabinet to diminish the chance of contamination, it must first be thoroughly sterilized (spray down with bleach, let it sit a few minutes, then spray down with ethanol to remove the leftover bleach which has the potential to destroy your sample’s DNA). Similarly, wipe down your pipettors, tips boxes, and tube racks with bleach and then ethanol. Do not soak the pipettors in any type of liquid – put the bleach on a paper towel and use that to wipe the pipettor clean. You can then turn on the UV light to sterilize the outside of your supplies. Do not UV enzymes, dNTPs, master mix, or primers as this will damage them. You may UV water. **Do not depend on the UV for all sterilization, as it cannot reach all surfaces.** Once everything is sterile inside the cabinet, you can use the blower to keep the air inside the cabinet separate from air inside the lab.
+* When we are doing projects with illumina sequencing, contamination will easily enter your samples. Dust and spores floating in the air will contaminate media, solutions, tubes, tips, etc. An open container is a contaminated container unless you are using an open flame (which causes the air to flow up and away from your samples) or if you are using a laminar flow or PCR hood (neither of which we have). We can use the biosafety cabinet, but it is designed to keep air from flowing out of it, it is **not specifically designed to keep your items contamination free**. To use the biosafety cabinet to diminish the chance of contamination, it must first be thoroughly sterilized (spray down with bleach, let it sit a few minutes, then spray down with ethanol to remove the leftover bleach which has the potential to destroy your sample’s DNA). Similarly, wipe down your pipettors, tips boxes, and tube racks with bleach and then ethanol. Do not soak the pipettors in any type of liquid – put the bleach on a paper towel and use that to wipe the pipettor clean. You can then turn on the UV light to sterilize the outside of your supplies. Do not expose enzymes, dNTPs, master mix, or primers to UV as this will damage them. You may UV water. **Do not depend on the UV for all sterilization, as it cannot reach all surfaces.** Once everything is sterile inside the cabinet, you can use the blower to keep the air inside the cabinet separate from air inside the lab.
 * Make sure you process an extraction blank for each project and each Qiagen/Zymo extraction kit. This means you take out an extra tube and process it alongside your samples - it just doesn't get any biomass at the beginning.
 * **Do not carry extra solutions from one kit to the next**. When you open a new kit, use all the new kit components. Label the box and bottles with opened date. The kits should already have a received date too.
 * For all work bound for illumina sequencing, use the T3 tubes. Take one 50-pack for your own use and keep it sterile (don’t reach in with gloves, don’t leave it open).
