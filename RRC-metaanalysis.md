@@ -290,15 +290,15 @@ seqtk subseq RRC100.faa bacteria_proteins.txt > RRC100_bacteria.faa
 ```
 
 
-## Step 6: Annotate the bacterial proteins with METABOLIC
+## Step 6: Annotate the bacterial proteins with eggnogg mapper
 
-See METABOLIC options [here](https://github.com/AnantharamanLab/METABOLIC/wiki/METABOLIC-Usage#Metabolic_usage)
+See eggnogg-mapper options [here](https://github.com/eggnogdb/eggnog-mapper/wiki/eggNOG-mapper-v2.1.5-to-v2.1.13)
 
 ```
 #!/bin/bash
-#SBATCH --job-name=metabolic
-#SBATCH --output=metab_%j.log
-#SBATCH --error=metab_%j.err
+#SBATCH --job-name=eggnog
+#SBATCH --output=eggnog_%j.log
+#SBATCH --error=eggnog_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user juliemeyer@ufl.edu
 #SBATCH --mem-per-cpu=100gb
@@ -307,10 +307,11 @@ See METABOLIC options [here](https://github.com/AnantharamanLab/METABOLIC/wiki/M
 #SBATCH --qos=juliemeyer-b
 
 
-# input files are .fasta or .faa
+mkdir RRC100_bacteria_eggnogg/
 
-module load metabolic/4.0
-METABOLIC-G.pl -in /blue/juliemeyer/RRC_metaanalysis/ -o metabolic_G_results 
+module load eggnog-mapper/2.1.13
+
+emapper.py -i RRC100_bacteria.faa -o RRC100_bacteria --output_dir RRC100_bacteria_eggnogg/
 
 ```
 
@@ -318,16 +319,16 @@ METABOLIC-G.pl -in /blue/juliemeyer/RRC_metaanalysis/ -o metabolic_G_results
 
 ## Step 7: Calculate coverage of the non-redundant coassembly across all metagenomic libraries with coverM
 
-I have to do some prep work first because I used the amino acid sequences (.faa) for cd-hit, mmseqs2, and METABOLIC and for mapping reads to get coverage, I will need the nucleotide sequences of just the nonredundant, bacterial genes. From the prodigal output, add the coassembly prefix (ECA, FLK) to each definition line in the nucleotide sequence file of predicted genes (file ending in "pred.fna"). I copied each file and used TextEdit to find and replace (find ">k" and replace with ">ECA_k") for each coassembly. I then used the command line to combine the nucleotide sequences for the two coassemblies as follows:
+I have to do some prep work first because I used the amino acid sequences (.faa) for cd-hit, mmseqs2, and eggnogg-mapper and for mapping reads to get coverage, I will need the nucleotide sequences of just the nonredundant, bacterial genes. From the prodigal output, add the coassembly prefix (ECA, FLK) to each definition line in the nucleotide sequence file of predicted genes (file ending in "pred.fna"). I copied each file and used TextEdit to find and replace (find ">k" and replace with ">ECA_k") for each coassembly. I then used the command line to combine the nucleotide sequences for the two coassemblies as follows:
 `cat ECA_OFAV_MG_pred_copy.fna FLK_OFAV_MG_pred_copy.fna > bothcoassemblygenes.fna`
 
 Now I need to reduce the nucleotide sequences down to the subset of only non-redundant, bacterial genes using seqtk again.
 
 ```
 #!/bin/bash
-#SBATCH --job-name=prodigal_%j
-#SBATCH --output=prodigal_%j.log
-#SBATCH --error=prodigal_%j.err
+#SBATCH --job-name=seqtk_%j
+#SBATCH --output=seqtk_%j.log
+#SBATCH --error=seqtk_%j.err
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=juliemeyer@ufl.edu
 #SBATCH --mem-per-cpu=100gb
