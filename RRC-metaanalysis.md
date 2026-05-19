@@ -314,7 +314,7 @@ module load eggnog-mapper/2.1.13
 emapper.py -i RRC100_bacteria.faa -o RRC100_bacteria --output_dir RRC100_bacteria_eggnogg/
 
 ```
-## Step 8: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
+## Step 7: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
 
 ```
 #!/bin/bash
@@ -365,7 +365,10 @@ done
 ## -p is the nubmer of threads/cpus
 ```
 
-The salmon output is in a series of subdirectories. Download these subdirectories from hipergator to analyze in R. The R code to determine differentially abundant genes using corncob and the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
+The salmon output is in a series of subdirectories. Download these subdirectories from hipergator to analyze in R. 
+
+## Step 8: Determine differentially abundant bacterial genes in R
+The R code to determine differentially abundant genes using corncob and the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
 
 
 
