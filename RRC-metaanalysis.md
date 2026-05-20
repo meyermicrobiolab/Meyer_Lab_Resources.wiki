@@ -316,6 +316,9 @@ module load eggnog-mapper/2.1.13
 emapper.py -i RRC100_bacteria.faa -o RRC100_bacteria --output_dir RRC100_bacteria_eggnogg/
 
 ```
+The output from eggnogg mapper includes a text file called "RRC100_bacteria.emapper.annotations". I opened this with excel and removed a few header lines and a few footer lines, saved it as a tab-limited text file ending in ".txt" for use in the R script later.
+
+
 ## Step 7: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
 
 ```
