@@ -290,9 +290,14 @@ seqtk subseq RRC100.faa bacteria_proteins.txt > RRC100_bacteria.faa
 ```
 
 
-## Step 6: Annotate the bacterial proteins with eggnogg mapper
+## Step 6: Annotate the bacterial proteins
 
-**My preferred annotation for KEGG orthology is GhostKOALA** available only as a [web tool](https://www.kegg.jp/ghostkoala/), but it is currently unavailable May 17-22. Eggnogg-mapper will also provide KO annotations, but it is mapping to orthologous proteins that do not always correspond 1-to-1 with KO numbers, so the results will not be identical.  
+### GhostKOALA for KEGG Orthology
+**My preferred annotation for KEGG orthology is GhostKOALA** available only as a [web tool](https://www.kegg.jp/ghostkoala/). Submit .faa protein file using your academic email address.
+
+
+### Eggnogg-mapper
+will also provide KO annotations, but it is mapping to orthologous proteins that do not always correspond 1-to-1 with KO numbers, so the results will not be identical. Other annotation types from eggnogg-mapper are PFAMs, COG categories, CAZymes, EC numbers. The output is a text file with one row for each protein and columns for different annotation types.  
 
 See eggnogg-mapper options [here](https://github.com/eggnogdb/eggnog-mapper/wiki/eggNOG-mapper-v2.1.5-to-v2.1.13)
 
@@ -317,6 +322,7 @@ emapper.py -i RRC100_bacteria.faa -o RRC100_bacteria --output_dir RRC100_bacteri
 
 ```
 The output from eggnogg mapper includes a text file called "RRC100_bacteria.emapper.annotations". This file can be read as a table in R with no modifications.
+
 
 
 ## Step 7: Use salmon to generate gene counts of each non-redundant bacterial gene in each metagenomic library
