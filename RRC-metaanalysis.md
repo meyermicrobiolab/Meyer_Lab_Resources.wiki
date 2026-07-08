@@ -379,7 +379,7 @@ done
 The salmon output is in a series of subdirectories. Download these subdirectories from hipergator to analyze in R. 
 
 ## Step 8: Determine differentially abundant bacterial genes in R
-The R code to determine differentially abundant genes using corncob and the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
+The R code to determine differentially abundant genes from the salmon counts is in [this repository](https://github.com/meyermicrobiolab/RRC_metaanalysis).
 
 
 
