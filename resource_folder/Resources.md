@@ -41,6 +41,7 @@
 * [colorBlindness Guide](https://cran.r-project.org/web/packages/colorBlindness/vignettes/colorBlindness.html)
 * [What to consider when visualizing data for colorblind readers](https://blog.datawrapper.de/colorblindness-part2/)
 * [Coloring for Colorblindness - put in your own palette to see how others can see them](https://davidmathlogic.com/colorblind/#%23D81B60-%231E88E5-%23FFC107-%23004D40-%23107a86-%236581b2)
+* [R Color Palettes: National Parks - tells you which palettes are colorblind-friendly, also has option for gradients with user-defined number of shades](https://github.com/kevinsblake/NatParksPalettes)
 * [R Color Palettes: National Park Posters version](https://github.com/katiejolly/nationalparkcolors)
 * [R Color Palettes: Paletteer](https://emilhvitfeldt.github.io/paletteer/)
 * [R Color Palettes: Woods Hole](https://github.com/shu251/PaletteWoodsHole)
