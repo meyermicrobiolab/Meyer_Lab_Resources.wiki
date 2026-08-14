@@ -20,6 +20,7 @@
 
 ## Antimicrobial Resistance
 * SRA Data for RNAseq and Amplicons [Bioproject PRJNA931253](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA931253)
+* [Paper in Coral Reefs](https://link.springer.com/article/10.1007/s00338-026-02832-z)
 
 ## Metatranscriptomics of SCTLD impacted colonies FL Keys 2022
 * SRA Data [Bioproject PRJNA950916](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950916/)
@@ -29,22 +30,25 @@
 
 ## _Orbicella faveolata_ acute tissue loss disease
 * SRA Data [Bioproject PRJNA1120359](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1120359)
+* [project code](https://github.com/meyermicrobiolab/OATLD_Data_Analysis)
+* [Preprint](https://www.biorxiv.org/content/10.64898/2025.12.10.693521v1)
 
 ## Healthy Coral Microbiomes (pre-SCTLD)
 * SRA data [Bioproject PRJNA1164037](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164037/)
 
 ## _Dendrogyra_ Microbiomes (pre-SCTLD)
 * SRA data [Bioproject PRJNA1189597](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1189597/)
+* [project code](https://github.com/meyermicrobiolab/Dendrogyra)
 
 # Nursery Corals
 ##  FWC Land-based Coral Nursery: boulder corals
 * [SRA data Bioproject PRJNA1265147](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1265147)
+* [project code](https://github.com/meyermicrobiolab/Coral_Nursery_CNAT_DLAB)
 
 ## CCMI Ocean Nursery: _Acropora cervicornis_
-* [Paper in PeerJ](https://peerj.com/articles/9635/)
-* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis) 
 * [SRA Data, Bioproject PRJNA495377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA495377)
-
+* [Project Code](https://github.com/meyermicrobiolab/Microbiomes-of-nursery-reared-Acropora-cervicornis)
+* [Paper in PeerJ](https://peerj.com/articles/9635/)
 
 # Microbial Sharing
 ## Urchins
