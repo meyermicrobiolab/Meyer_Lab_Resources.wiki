@@ -72,9 +72,8 @@ The field trials spanned multiple years of DEP funding.
 
 * FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR), no paper currently planned
 
-### FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)
+### FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)  Bioproject PRJNA1512994
 * paper in prep: MK48-5 field trial, CNAT/Cnat2-18.1, probiotics vs control, with genome description
-* Bioproject PRJNA1512994
 
 * FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ), no paper currently planned
 
