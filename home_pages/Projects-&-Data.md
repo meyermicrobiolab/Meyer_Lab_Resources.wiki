@@ -80,7 +80,7 @@ The field trials spanned multiple years of DEP funding.
 
 * FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ), no paper currently planned
 
-### FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) [PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) 
+### FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) [BioProject PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) 
 * [Project Code](https://github.com/meyermicrobiolab/DEP_FY24_MK48)
 * paper in prep: MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control, through 2023 bleaching event - story may be bleaching rather than treatments
 
