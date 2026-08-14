@@ -66,9 +66,11 @@
 The field trials spanned multiple years of DEP funding.
 * FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT), no paper currently planned
 
-### FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1143377)
-* [paper on Field trial at BS2 site (Broward County), MCAV/McH1-7, probiotics vs control](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1480966/full)
+### FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) 
+* [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1143377)
 * [project code](https://github.com/meyermicrobiolab/McH1-7_field_trials_BS2)
+* [paper on Field trial at BS2 site (Broward County), MCAV/McH1-7, probiotics vs control](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1480966/full)
+
 
 * FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR), no paper currently planned
 
@@ -80,11 +82,13 @@ The field trials spanned multiple years of DEP funding.
 
 * FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ), no paper currently planned
 
-### FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) [BioProject PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) 
+### FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) 
+* [BioProject PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) 
 * [Project Code](https://github.com/meyermicrobiolab/DEP_FY24_MK48)
 * paper in prep: MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control, through 2023 bleaching event - story may be bleaching rather than treatments
 
-* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control (tech = KJ) [PRJNA1123927](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123927) 
+* FY23-24: Keys Cheeca Rocks site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics+antibiotics vs control (tech = KJ) 
+* [BioProject PRJNA1123927](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123927) 
 
 ## DEP Probiotic strains
 * Genome Assemblies - assembled genomes [Bioproject PRJNA795563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795563)
@@ -101,13 +105,16 @@ The field trials spanned multiple years of DEP funding.
 * [SRA Data: Metagenomes BioProject PRJNA925892](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925892/)
 * [Zenodo repository: Florida Keys samples](https://zenodo.org/records/11493776)
 * [Zenodo repository: ECA (Broward Co.) samples](https://zenodo.org/records/11493752)
+* Paper 1: Florida Keys samples [project code](https://github.com/meyermicrobiolab/FLK_SCTLD_Resistance_OFAV/)
+* Paper 1: Florida Keys samples [Preprint](https://www.biorxiv.org/content/10.64898/2025.12.21.695810v1)
+
 
 
 # Hypoxia and coral microbiome
 ## Pilot tent experiment (2019 collections)
-* [Paper published in ASM AEM](https://doi.org/10.1128/aem.00577-23)
 * [SRA Data, BioProject PRJNA641080](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA641080)
 * [Project code](https://github.com/meyermicrobiolab/Panama_Hypoxia)
+* [Paper published in ASM AEM](https://doi.org/10.1128/aem.00577-23)
 ## NSF-funded Hypoxia Project in BCO-DMO
 * [BCO-DMO project 838054](https://www.bco-dmo.org/project/838054)
 ## Field Survey (2021 collections)
