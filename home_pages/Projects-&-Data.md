@@ -68,7 +68,8 @@
 
 ## Probiotic Field Trials
 The field trials spanned multiple years of DEP funding.
-* FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT), no paper currently planned
+
+### FY19-20: Broward County BS1 site, MCAV/McH1-7, initial setup completed but experiment halted because of COVID (tech=JT), no paper currently planned
 
 ### FY20-21: Broward County BS2 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = MS) 
 * [Bioproject PRJNA1143377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1143377)
@@ -76,15 +77,14 @@ The field trials spanned multiple years of DEP funding.
 * [paper on Field trial at BS2 site (Broward County), MCAV/McH1-7, probiotics vs control](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1480966/full)
 
 
-* FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR), no paper currently planned
+### FY21-22: Broward County BS3 site, MCAV/McH1-7, probiotics vs control, monitoring through March 2023 (tech = SR), no paper currently planned
 
 ### FY21-22: Keys MK48-5 site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs control, monitoring through March 2023 (tech = SR)
 * [Bioproject PRJNA1512994](https://www.ncbi.nlm.nih.gov/search/all/?term=PRJNA1512994)
 * [Project Code](https://github.com/meyermicrobiolab/CNAT2-18_fieldtrials)
 * paper in prep: MK48-5 field trial, CNAT/Cnat2-18.1, probiotics vs control, with genome description
 
-
-* FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ), no paper currently planned
+### FY22-23: Keys Frank's point site, MCAV/McH1-7 and CNAT/Cnat2-18.1, probiotics vs antibiotics (no control) (techs = SR, KJ), no paper currently planned
 
 ### FY23-24: Keys MK48-6 site, MCAV/McH1-7, probiotics vs antibiotics vs control (tech = KJ) 
 * [BioProject PRJNA1123712](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1123712) 
