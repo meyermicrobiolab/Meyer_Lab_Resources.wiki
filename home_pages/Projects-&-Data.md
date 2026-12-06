@@ -111,7 +111,7 @@ The field trials spanned multiple years of DEP funding.
 * [Zenodo repository: ECA (Broward Co.) samples](https://zenodo.org/records/11493752)
 * Paper 1: Florida Keys samples [project code](https://github.com/meyermicrobiolab/FLK_SCTLD_Resistance_OFAV/)
 * Paper 1: Florida Keys samples [Preprint](https://www.biorxiv.org/content/10.64898/2025.12.21.695810v1)
-* Paper 1: (Becker et al. 2026 in ISME Communications)[https://academic.oup.com/ismecommun/article/6/1/ycag278/8859178]
+* Paper 1: [Becker et al. 2026 in ISME Communications](https://academic.oup.com/ismecommun/article/6/1/ycag278/8859178)
 
 
 
